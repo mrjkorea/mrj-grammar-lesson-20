@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,560;9..144,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="lesson.css?v=20261216b">
+<link rel="stylesheet" href="lesson.css?v=20261216c">
 </head>
 <body>
 
@@ -36,7 +36,7 @@
   <section id="watch" class="section">
     <div class="wrap">
       <div class="kicker">1 · First, watch</div>
-      <h2>Real life first. Watch the 5-second clip.</h2>
+      <h2>Real life first. Watch the clip.</h2>
       <p class="lead">Two cats. One tiny car. Listen for the <strong>s</strong> at the end.</p>
       <div class="video-card">
         <div class="video-shell">
@@ -46,7 +46,7 @@
           </video>
           <button class="video-play" id="introPlay" type="button">▶ Watch the clip</button>
         </div>
-        <div class="video-note"><span class="live-dot"></span> 5 seconds · 1 sentence · “Two cats drive a car.”</div>
+        <div class="video-note"><span class="live-dot"></span> Sample 5-second clip · final opener: a 15-second real-life video with the grammar spoken.</div>
       </div>
     </div>
   </section>
@@ -54,15 +54,15 @@
   <section id="comic" class="section alt">
     <div class="wrap">
       <div class="kicker">2 · Comic</div>
-      <h2>Cats, dogs, and moon cake.</h2>
-      <p class="lead">A short, strange story. English only. Look for the extra <strong>s</strong>.</p>
+      <h2>Fifty Cats and One Dog.</h2>
+      <p class="lead">One cat. Two cats. Three cats. Ten cats. Fifty cats! Then one dog. Look for the extra <strong>s</strong> and look what happens to all the cats.</p>
       <div class="comic-strip">
-        <button class="comic-page" type="button" data-n="0" aria-label="Open comic page 1"><img src="comic/web/comic-01.webp" alt="Comic page 1: One cat." loading="lazy"></button>
-        <button class="comic-page" type="button" data-n="1" aria-label="Open comic page 2"><img src="comic/web/comic-02.webp" alt="Comic page 2: Two cats." loading="lazy"></button>
-        <button class="comic-page" type="button" data-n="2" aria-label="Open comic page 3"><img src="comic/web/comic-03.webp" alt="Comic page 3: Two cats eat pizza." loading="lazy"></button>
-        <button class="comic-page" type="button" data-n="3" aria-label="Open comic page 4"><img src="comic/web/comic-04.webp" alt="Comic page 4: Two cats drive a car." loading="lazy"></button>
-        <button class="comic-page" type="button" data-n="4" aria-label="Open comic page 5"><img src="comic/web/comic-05.webp" alt="Comic page 5: Three dogs." loading="lazy"></button>
-        <button class="comic-page" type="button" data-n="5" aria-label="Open comic page 6"><img src="comic/web/comic-06.webp" alt="Comic page 6: Five friends eat cake." loading="lazy"></button>
+        <button class="comic-page" type="button" data-n="0" aria-label="Open comic page 1"><img src="comic/web/comic-01.webp?v=20261216v2" alt="Comic page 1: One cat." loading="lazy"></button>
+        <button class="comic-page" type="button" data-n="1" aria-label="Open comic page 2"><img src="comic/web/comic-02.webp?v=20261216v2" alt="Comic page 2: Two cats." loading="lazy"></button>
+        <button class="comic-page" type="button" data-n="2" aria-label="Open comic page 3"><img src="comic/web/comic-03.webp?v=20261216v2" alt="Comic page 3: Three cats. Ten cats." loading="lazy"></button>
+        <button class="comic-page" type="button" data-n="3" aria-label="Open comic page 4"><img src="comic/web/comic-04.webp?v=20261216v2" alt="Comic page 4: Fifty cats!" loading="lazy"></button>
+        <button class="comic-page" type="button" data-n="4" aria-label="Open comic page 5"><img src="comic/web/comic-05.webp?v=20261216v2" alt="Comic page 5: One dog." loading="lazy"></button>
+        <button class="comic-page" type="button" data-n="5" aria-label="Open comic page 6"><img src="comic/web/comic-06.webp?v=20261216v2" alt="Comic page 6: Zero cats." loading="lazy"></button>
       </div>
       <p class="hint">Tap a page to read it bigger.</p>
     </div>
@@ -148,8 +148,8 @@
 /* Comic lightbox */
 (function () {
   var pages = [
-    "comic/web/comic-01.webp", "comic/web/comic-02.webp", "comic/web/comic-03.webp",
-    "comic/web/comic-04.webp", "comic/web/comic-05.webp", "comic/web/comic-06.webp"
+    "comic/web/comic-01.webp?v=20261216v2", "comic/web/comic-02.webp?v=20261216v2", "comic/web/comic-03.webp?v=20261216v2",
+    "comic/web/comic-04.webp?v=20261216v2", "comic/web/comic-05.webp?v=20261216v2", "comic/web/comic-06.webp?v=20261216v2"
   ];
   var box = document.getElementById("lightbox"), img = document.getElementById("lbImg");
   var count = document.getElementById("lbCount"), cur = 0;
