@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Unit 20 slide shot</title><style>
+:root { --ink:#241d15; --muted:#6f6252; --cream:#fff8ea; --card:#fffdf7; --orange:#f26a1b; --orange-dark:#b34205; --green:#247a45; --green-soft:#def7d8; --red:#c8372d; --blue:#2f6f9e; }
+* { box-sizing:border-box; }
+html,body { margin:0; width:1470px; height:754px; overflow:hidden; background:linear-gradient(145deg,#fffdf7,#fff2d8); color:var(--ink); font-family:"Arial Rounded MT Bold","Arial","Apple SD Gothic Neo",sans-serif; }
+body { display:flex; align-items:center; justify-content:center; padding:34px 70px; }
+.shot { width:100%; text-align:center; }
+h1 { margin:0 0 18px; font-size:70px; line-height:1.04; letter-spacing:-.03em; }
+h1.big { font-size:94px; color:var(--orange-dark); }
+.hero-badge { width:112px; height:112px; border-radius:50%; background:var(--orange); color:#fff; display:flex; align-items:center; justify-content:center; font-size:50px; font-weight:900; margin:0 auto 22px; box-shadow:0 8px 0 #b34205; }
+.sub { font-size:31px; font-weight:800; color:#463a2e; margin-top:6px; }
+.rule-row { display:flex; gap:28px; justify-content:center; align-items:stretch; margin-top:12px; }
+.rule-card { flex:1; max-width:430px; background:#fff; border:3px solid #ebdcc2; border-radius:26px; padding:32px 24px; }
+.rule-card.good { border-color:#8ccf7d; background:var(--green-soft); }
+.rule-card .n { font-size:20px; color:var(--muted); font-weight:800; text-transform:uppercase; letter-spacing:.08em; }
+.rule-card .word { font-size:62px; font-weight:900; margin-top:8px; }
+.rule-card .arrow { font-size:35px; color:var(--orange-dark); font-weight:900; margin:8px 0; }
+.plus { color:var(--green); }
+.multi { display:flex; gap:12px; justify-content:center; align-items:flex-end; margin:8px 0 4px; }
+.multi .cat, .single .cat { width:178px; height:178px; }
+.single { display:flex; justify-content:center; }
+.example-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:12px; }
+.example { background:#fff; border:2px solid #eadbc2; border-radius:22px; padding:18px 10px; }
+.example .cat { width:112px; height:112px; }
+.example .word { font-size:32px; font-weight:900; margin-top:4px; }
+.example .from { color:var(--muted); font-size:20px; font-weight:700; }
+.sentence { font-size:64px; font-weight:900; line-height:1.15; background:#fff; border:2px solid #eadbc2; border-radius:26px; padding:30px 36px; display:inline-block; }
+mark { background:#d7ffcf; color:#0c6b2f; padding:0 9px; border-radius:10px; }
+.words-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:12px; }
+.word-pair { background:#fff; border:2px solid #eadbc2; border-radius:22px; padding:20px; font-size:35px; font-weight:900; }
+.word-pair span { color:var(--orange-dark); }
+.careful-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:8px; }
+.careful-item { border-radius:24px; padding:24px 20px; font-size:40px; font-weight:900; border:3px solid; background:#fff; }
+.careful-item.bad { border-color:#efb2ac; background:#fff1ef; color:#9d2a22; }
+.careful-item.ok { border-color:#9bd48e; background:#eefbe9; color:#1c6534; }
+.careful-item small { display:block; font-size:18px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:10px; }
+.check-card { background:#fff; border:3px solid #eadbc2; border-radius:28px; padding:32px 38px; max-width:1020px; margin:0 auto; }
+.check-card .q { font-size:56px; font-weight:900; line-height:1.2; }
+.opts-row { display:flex; justify-content:center; gap:22px; margin-top:24px; flex-wrap:wrap; }
+.opt { font-size:38px; font-weight:900; border:3px solid #cdbfa7; background:#fffaf0; border-radius:999px; padding:12px 42px; }
+.opt.right { border-color:#5fbf55; background:#def7d8; color:#145d2e; }
+.reveal { font-size:24px; font-weight:800; color:var(--green); margin-top:20px; }
+.remember-row { display:flex; justify-content:center; align-items:center; gap:36px; margin-top:8px; }
+.remember-box { background:#fff; border:3px solid #eadbc2; border-radius:26px; padding:22px 34px; font-size:50px; font-weight:900; }
+.remember-box span { color:var(--green); }
+.remember-arrow { font-size:58px; color:var(--orange-dark); font-weight:900; }
+.end-title { font-size:76px; font-weight:900; color:#247a45; margin-bottom:10px; }
+.end-sub { font-size:36px; font-weight:800; color:#463a2e; }
+.end-next { font-size:25px; font-weight:800; color:#8a5a2b; margin-top:22px; }
+</style></head><body>
+<div id="shot" class="shot"></div>
+<script>
+const cat=(color='#f6a23c',stripe='#d97b13')=>`<svg viewBox="0 0 140 140" class="cat"><path d="M30 52 L38 18 L62 40 Q70 37 78 40 L102 18 L110 52 Q118 74 112 94 Q100 122 70 122 Q40 122 28 94 Q22 74 30 52Z" fill="${color}" stroke="#3a2a18" stroke-width="5" stroke-linejoin="round"/><path d="M42 28 L48 44 L58 37Z" fill="#ffd9b0"/><path d="M98 28 L92 44 L82 37Z" fill="#ffd9b0"/><circle cx="52" cy="75" r="6" fill="#2a2118"/><circle cx="88" cy="75" r="6" fill="#2a2118"/><path d="M64 88 Q70 96 76 88" fill="none" stroke="#3a2a18" stroke-width="5" stroke-linecap="round"/><path d="M70 80 l-6 -5 M70 80 l6 -5" stroke="#3a2a18" stroke-width="4" stroke-linecap="round"/><path d="M26 80 L44 82 M24 92 L43 91 M114 80 L96 82 M116 92 L97 91" stroke="${stripe}" stroke-width="4" stroke-linecap="round"/></svg>`;
+const dog=()=>`<svg viewBox="0 0 140 140" class="cat"><path d="M35 48 Q18 28 34 22 Q50 20 52 44" fill="#b8753a" stroke="#3a2a18" stroke-width="5"/><path d="M105 48 Q122 28 106 22 Q90 20 88 44" fill="#b8753a" stroke="#3a2a18" stroke-width="5"/><ellipse cx="70" cy="75" rx="46" ry="46" fill="#d99a57" stroke="#3a2a18" stroke-width="5"/><circle cx="54" cy="68" r="5.5" fill="#2a2118"/><circle cx="86" cy="68" r="5.5" fill="#2a2118"/><ellipse cx="70" cy="88" rx="12" ry="9" fill="#3a2a18"/><path d="M70 97 Q62 108 54 100 M70 97 Q78 108 86 100" fill="none" stroke="#3a2a18" stroke-width="4" stroke-linecap="round"/></svg>`;
+const book=()=>`<svg viewBox="0 0 140 140" class="cat"><path d="M20 32 Q45 24 70 36 Q95 24 120 32 L120 110 Q95 102 70 114 Q45 102 20 110Z" fill="#62a8d8" stroke="#23425c" stroke-width="5" stroke-linejoin="round"/><path d="M70 36 L70 114" stroke="#23425c" stroke-width="5"/><path d="M32 48 Q48 42 60 50 M32 64 Q48 58 60 66 M80 50 Q92 42 108 48 M80 66 Q92 58 108 64" stroke="#e8f6ff" stroke-width="5" fill="none" stroke-linecap="round"/></svg>`;
+const apple=()=>`<svg viewBox="0 0 140 140" class="cat"><path d="M70 38 Q44 20 26 46 Q10 76 38 108 Q56 128 70 116 Q84 128 102 108 Q130 76 114 46 Q96 20 70 38Z" fill="#e8514b" stroke="#5e1d1b" stroke-width="5"/><path d="M70 38 Q72 18 86 14" fill="none" stroke="#5b3b20" stroke-width="6" stroke-linecap="round"/><path d="M72 26 Q92 12 108 22 Q96 42 72 30Z" fill="#51a85b" stroke="#24512a" stroke-width="4"/></svg>`;
+const pen=()=>`<svg viewBox="0 0 140 140" class="cat"><path d="M24 112 L38 76 L92 22 L118 48 L64 102Z" fill="#f5c84b" stroke="#4a3810" stroke-width="5" stroke-linejoin="round"/><path d="M38 76 L64 102" stroke="#4a3810" stroke-width="5"/><path d="M92 22 L118 48 L105 61 L79 35Z" fill="#e85a4f" stroke="#4a3810" stroke-width="5"/><path d="M24 112 L33 89 L47 102Z" fill="#333"/></svg>`;
+function renderVisual(v){
+ if(v==='title') return `<div class="hero-badge">20</div><h1>one cat / <span style="color:#b34205">two cats</span></h1><div class="sub">Add -s for more than one.</div>`;
+ if(v==='one-cat') return `<div class="single">${cat()}</div><div style="font-size:58px;font-weight:900;margin-top:10px">one cat</div>`;
+ if(v==='two-cats') return `<div class="multi">${cat()}${cat('#8d8d8d','#666')}</div><div style="font-size:58px;font-weight:900;margin-top:10px">two cat<mark>s</mark></div>`;
+ if(v==='rule') return `<div class="rule-row"><div class="rule-card"><div class="n">one</div><div class="word">cat</div><div class="arrow">no s</div></div><div class="rule-card good"><div class="n">two or more</div><div class="word">cats</div><div class="arrow">noun + <span class="plus">s</span></div></div></div>`;
+ if(v==='examples') return `<div class="example-grid"><div class="example"><div style="display:flex;justify-content:center">${dog()}</div><div class="word">two dogs</div><div class="from">one dog</div></div><div class="example"><div style="display:flex;justify-content:center">${book()}</div><div class="word">three books</div><div class="from">one book</div></div><div class="example"><div style="display:flex;justify-content:center">${apple()}</div><div class="word">four apples</div><div class="from">one apple</div></div></div>`;
+ if(v==='sentence') return `<div class="sentence">Two cat<mark>s</mark> sit on the sofa.</div>`;
+ if(v==='words') return `<div class="words-grid"><div class="word-pair">cat → <span>cats</span></div><div class="word-pair">pen → <span>pens</span></div><div class="word-pair">bag → <span>bags</span></div></div><div class="sub" style="margin-top:18px">Most nouns just add -s.</div>`;
+ if(v==='careful') return `<div class="careful-grid"><div class="careful-item bad"><small>Wrong</small>two cat ✗</div><div class="careful-item ok"><small>Right</small>two cats ✓</div><div class="careful-item bad"><small>Wrong</small>one cats ✗</div><div class="careful-item ok"><small>Right</small>one cat ✓</div></div>`;
+ if(v==='check1') return `<div class="check-card"><div class="q">I see two ______. <span style="color:#6f6252;font-size:28px">(dog)</span></div><div class="opts-row"><div class="opt">dog</div><div class="opt right">dogs ✓</div></div><div class="reveal">Answer: dogs</div></div>`;
+ if(v==='check2') return `<div class="check-card"><div class="q">Three ______ are on the desk. <span style="color:#6f6252;font-size:28px">(book)</span></div><div class="opts-row"><div class="opt">book</div><div class="opt right">books ✓</div></div><div class="reveal">Answer: books</div></div>`;
+ if(v==='remember') return `<div class="remember-row"><div class="remember-box">one cat</div><div class="remember-arrow">→</div><div class="remember-box">two cat<span>s</span></div></div><div class="sub" style="margin-top:22px">Look at the end of the noun.</div>`;
+ if(v==='end') return `<div class="end-title">Great job!</div><div class="end-sub">You learned: one cat, two cats.</div><div class="end-next">Next: Day 1 · Walk</div>`;
+ return '';
+}
+const v=new URLSearchParams(location.search).get('v')||'title';
+document.getElementById('shot').innerHTML=renderVisual(v);
+</script></body></html>
