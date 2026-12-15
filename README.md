@@ -1,6 +1,6 @@
 # MRJ Grammar · Lesson 20 — one cat / two cats
 
-Public lesson page: https://mrjkorea.github.io/MRJ-Zap-Grammar-Books/grammar-course/unit-20/
+Public lesson page: https://mrjkorea.github.io/mrj-grammar-lesson-20/
 
 One page with all five parts:
 1. First video — 5-second real-life clip, “Two cats drive a car.”
