@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lesson 20 — one cat / two cats | MRJ Grammar</title>
-<meta name="description" content="MRJ Grammar Lesson 20: plural -s. Video, comic, audio slideshow, Catchphrase game show and printable workbook.">
+<meta name="description" content="MRJ Grammar Lesson 20: plural -s. Video, comic, audio slideshow, Catchphrase game show and 5 days of online questions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,560;9..144,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="lesson.css?v=20261216a">
+<link rel="stylesheet" href="lesson.css?v=20261216b">
 </head>
 <body>
 
@@ -28,7 +28,7 @@
     <a href="#comic"><b>2</b> Comic</a>
     <a href="#lesson"><b>3</b> Audio slideshow</a>
     <a href="#game-show"><b>4</b> Game show</a>
-    <a href="#workbook"><b>5</b> Workbook</a>
+    <a href="#questions"><b>5</b> Questions</a>
   </nav>
 </header>
 
@@ -86,75 +86,34 @@
     <div class="wrap">
       <div class="kicker light">4 · Game show</div>
       <h2>Catchphrase: Shout the piece!</h2>
-      <p class="lead">Watch the picture. Shout the chunk. Then pick the right piece. 8 questions.</p>
-
-      <div class="show-shell" id="show">
-        <div class="show-topbar">
-          <div class="show-logo"><span class="show-name">CATCHPHRASE</span><span class="show-sub">Plural -s</span></div>
-          <div class="scoreboard">YOU <strong id="score">0</strong> / <span id="total">8</span></div>
+      <p class="lead">Watch the show. When the timer starts, shout the answer in your head. The contestants answer out loud. 8 questions.</p>
+      <div class="show-video-card">
+        <div class="video-shell">
+          <video id="showVideo" controls playsinline preload="metadata" poster="game-show/show_poster.jpg">
+            <source src="game-show/Lesson20_Catchphrase.mp4" type="video/mp4">
+            Your browser cannot play the show video.
+          </video>
+          <button class="video-play" id="showPlay" type="button">▶ Watch the show</button>
         </div>
-
-        <div class="show-grid">
-          <aside class="host-panel" aria-label="Host">
-            <video id="hostVideo" class="show-video" muted loop playsinline preload="metadata" poster="game-show/media/host_ask.jpg">
-              <source src="game-show/media/host_ask.mp4" type="video/mp4">
-            </video>
-            <div class="host-tag"><span class="live-dot"></span> Host</div>
-            <div class="speech" id="hostSpeech">Press Start. Shout the piece!</div>
-          </aside>
-
-          <div class="board-panel" id="boardPanel">
-            <div class="board-top"><span id="roundLabel">Ready to play</span><span class="pips" id="pips"></span></div>
-            <div class="board-picture count-2" id="boardPicture"></div>
-            <p class="board-q" id="boardQuestion">Catchphrase: Shout the piece!</p>
-            <div class="board-choices" id="boardChoices"></div>
-            <div class="board-feedback neutral" id="boardFeedback" aria-live="polite">8 questions. Press Start when you are ready.</div>
-            <div class="board-actions">
-              <button class="btn primary" id="showStart" type="button">▶ Start show</button>
-              <button class="btn primary" id="showNext" type="button" hidden>Next ›</button>
-              <button class="btn" id="showRestart" type="button" hidden>↻ Play again</button>
-            </div>
-          </div>
-
-          <aside class="cast-panel" aria-label="Contestants">
-            <div class="cast-card">
-              <video id="girlVideo" class="cast-video" muted playsinline preload="none" poster="game-show/media/girl_yes.jpg">
-                <source src="game-show/media/girl_yes.mp4" type="video/mp4">
-              </video>
-              <span>Contestant 1</span>
-            </div>
-            <div class="cast-card">
-              <video id="guyVideo" class="cast-video" muted playsinline preload="none" poster="game-show/media/guy_yes.jpg">
-                <source src="game-show/media/guy_yes.mp4" type="video/mp4">
-              </video>
-              <span>Contestant 2</span>
-            </div>
-          </aside>
-        </div>
+        <div class="video-note"><span class="live-dot"></span> 5 min 33 s · Watch only · Host, two contestants and audience</div>
       </div>
     </div>
   </section>
 
-  <section id="workbook" class="section">
+  <section id="questions" class="section">
     <div class="wrap">
-      <div class="kicker">5 · Workbook</div>
-      <h2>Print it. Work through the week.</h2>
-      <p class="lead">13 pages. One full week, then a 30-question test.</p>
-      <div class="workbook-grid">
-        <img class="workbook-cover" src="preview/workbook-cover.jpg" alt="Lesson 20 workbook cover">
-        <div class="workbook-copy">
-          <h3>one cat / two cats</h3>
-          <p>100 weekday questions, a 30-question unit test and a full answer key.</p>
-          <ul class="check-list">
-            <li>Day 1 Walk · Day 2 Run · Day 3 Jump · Day 4 Fly · Day 5 Write</li>
-            <li>100 daily questions + 30-question unit test</li>
-            <li>Answer key at the back</li>
-          </ul>
-          <div class="actions">
-            <a class="btn primary" href="workbook.pdf" target="_blank" rel="noopener">Open workbook PDF</a>
-            <a class="btn" href="workbook.pdf" download>Download PDF</a>
-          </div>
-        </div>
+      <div class="kicker">5 · Questions</div>
+      <h2>Twenty questions a day.</h2>
+      <p class="lead">Day 1: first watch the video, comic, audio slideshow and game show. Then do 20 questions. On Days 2, 3, 4 and 5, do 20 questions each day.</p>
+      <div class="day-grid">
+        <a class="day-card" href="questions.html#day1"><b>Day 1</b><span>Walk</span><small>Watch all 4 parts, then 20 questions</small></a>
+        <a class="day-card" href="questions.html#day2"><b>Day 2</b><span>Run</span><small>20 questions</small></a>
+        <a class="day-card" href="questions.html#day3"><b>Day 3</b><span>Jump</span><small>20 questions</small></a>
+        <a class="day-card" href="questions.html#day4"><b>Day 4</b><span>Fly</span><small>20 questions</small></a>
+        <a class="day-card" href="questions.html#day5"><b>Day 5</b><span>Write</span><small>20 questions</small></a>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="questions.html#day1">▶ Start Day 1 questions</a>
       </div>
     </div>
   </section>
@@ -221,6 +180,17 @@
   });
 })();
 </script>
-<script src="game-show/game.js?v=20261216a"></script>
+<script>
+/* Game show video play button */
+(function () {
+  var v = document.getElementById("showVideo");
+  var b = document.getElementById("showPlay");
+  if (!v || !b) return;
+  b.addEventListener("click", function () { b.hidden = true; v.play(); });
+  v.addEventListener("play", function () { b.hidden = true; });
+  v.addEventListener("pause", function () { if (v.currentTime < 2) b.hidden = false; });
+  v.addEventListener("ended", function () { b.hidden = false; });
+})();
+</script>
 </body>
 </html>

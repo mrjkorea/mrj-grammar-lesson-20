@@ -81,7 +81,7 @@ def main():
         out["ui"][lang] = ui
         for i, s in enumerate(SRC["slides"]):
             if len(out["slides"]) <= i:
-                out["slides"].append({"img": s["img"], "audio": "audio/s%02d.mp3" % (i + 1),
+                out["slides"].append({"img": s["img"], "audio": "audio/s%02d.mp3?v=20261216slow1" % (i + 1),
                                       "title": {}, "text": {}})
             out["slides"][i]["title"][lang] = vals[1 + i]
             out["slides"][i]["text"][lang] = vals[1 + n + i]

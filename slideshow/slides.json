@@ -1,0 +1,87 @@
+{
+  "lesson": 20,
+  "title": "one cat / two cats",
+  "languages": {
+    "en": "English"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "badge": "20",
+      "title": "one cat / two cats",
+      "subtitle": "Add -s for more than one.",
+      "line": "Today's job: one cat, two cats. Add s for more than one.",
+      "visual": "title"
+    },
+    {
+      "n": 2,
+      "title": "Start with one.",
+      "big": "one cat",
+      "line": "Start with one. One cat.",
+      "visual": "one-cat"
+    },
+    {
+      "n": 3,
+      "title": "More than one.",
+      "big": "two cats",
+      "line": "Now we have more than one. Two cats. Listen to the end: cats.",
+      "visual": "two-cats"
+    },
+    {
+      "n": 4,
+      "title": "The rule.",
+      "line": "The rule is simple. One: no s. Two or more: add s.",
+      "visual": "rule"
+    },
+    {
+      "n": 5,
+      "title": "Three quick examples.",
+      "line": "One dog, two dogs. One book, three books. One apple, four apples.",
+      "visual": "examples"
+    },
+    {
+      "n": 6,
+      "title": "Say the line.",
+      "big": "Two cats sit on the sofa.",
+      "line": "Say the line: Two cats sit on the sofa.",
+      "visual": "sentence"
+    },
+    {
+      "n": 7,
+      "title": "Most nouns just add -s.",
+      "line": "Most nouns just add s. Cat, cats. Pen, pens. Bag, bags.",
+      "visual": "words"
+    },
+    {
+      "n": 8,
+      "title": "Be careful.",
+      "line": "Be careful. Two cat is wrong. One cats is wrong. Say two cats. Say one cat.",
+      "visual": "careful"
+    },
+    {
+      "n": 9,
+      "title": "Quick check 1",
+      "line": "Quick check. I see two blank. Dog? Or dogs? The answer is dogs.",
+      "visual": "check1"
+    },
+    {
+      "n": 10,
+      "title": "Quick check 2",
+      "line": "Quick check. Three blank are on the desk. Book? Or books? The answer is books.",
+      "visual": "check2"
+    },
+    {
+      "n": 11,
+      "title": "Remember.",
+      "line": "Remember. One cat. Two cats. Look at the end of the noun.",
+      "visual": "remember"
+    },
+    {
+      "n": 12,
+      "title": "Great job!",
+      "big": "one cat / two cats",
+      "line": "Great job. You learned one cat, two cats. Now try Day 1 Walk.",
+      "visual": "end"
+    }
+  ]
+}

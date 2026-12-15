@@ -1,0 +1,131 @@
+﻿id,part,number,type,prompt,options,answer,rule
+u20-d1-q01,Day 1 Walk,1,mc,"One cat, two ____.",cats | cat,cats,plural -s
+u20-d1-q02,Day 1 Walk,2,mc,"One dog, two ____.",dog | dogs,dogs,plural -s
+u20-d1-q03,Day 1 Walk,3,mc,"One book, two ____.",books | book,books,plural -s
+u20-d1-q04,Day 1 Walk,4,mc,"One pen, two ____.",pen | pens,pens,plural -s
+u20-d1-q05,Day 1 Walk,5,mc,"One bag, two ____.",bags | bag,bags,plural -s
+u20-d1-q06,Day 1 Walk,6,mc,"One apple, two ____.",apples | apple,apples,plural -s
+u20-d1-q07,Day 1 Walk,7,mc,"One car, two ____.",car | cars,cars,plural -s
+u20-d1-q08,Day 1 Walk,8,mc,"One cup, two ____.",cup | cups,cups,plural -s
+u20-d1-q09,Day 1 Walk,9,mc,"One hat, two ____.",hats | hat,hats,plural -s
+u20-d1-q10,Day 1 Walk,10,mc,"One bird, two ____.",birds | bird,birds,plural -s
+u20-d1-q11,Day 1 Walk,11,mc,I see two ____.,trees | tree,trees,plural -s
+u20-d1-q12,Day 1 Walk,12,mc,I see two ____.,flower | flowers,flowers,plural -s
+u20-d1-q13,Day 1 Walk,13,mc,I see two ____.,table | tables,tables,plural -s
+u20-d1-q14,Day 1 Walk,14,mc,I see two ____.,chair | chairs,chairs,plural -s
+u20-d1-q15,Day 1 Walk,15,mc,I see two ____.,friend | friends,friends,plural -s
+u20-d1-q16,Day 1 Walk,16,mc,I see two ____.,teachers | teacher,teachers,plural -s
+u20-d1-q17,Day 1 Walk,17,mc,I see two ____.,students | student,students,plural -s
+u20-d1-q18,Day 1 Walk,18,mc,I see two ____.,boy | boys,boys,plural -s
+u20-d1-q19,Day 1 Walk,19,mc,I see two ____.,girl | girls,girls,plural -s
+u20-d1-q20,Day 1 Walk,20,mc,I see two ____.,toy | toys,toys,plural -s
+u20-d2-q01,Day 2 Run,1,fill,"One book, two ____. (book)",,books,plural -s
+u20-d2-q02,Day 2 Run,2,fill,"One pen, three ____. (pen)",,pens,plural -s
+u20-d2-q03,Day 2 Run,3,fill,"One pencil, four ____. (pencil)",,pencils,plural -s
+u20-d2-q04,Day 2 Run,4,fill,"One bag, five ____. (bag)",,bags,plural -s
+u20-d2-q05,Day 2 Run,5,fill,"One apple, six ____. (apple)",,apples,plural -s
+u20-d2-q06,Day 2 Run,6,fill,"One banana, two ____. (banana)",,bananas,plural -s
+u20-d2-q07,Day 2 Run,7,fill,"One orange, three ____. (orange)",,oranges,plural -s
+u20-d2-q08,Day 2 Run,8,fill,"One car, four ____. (car)",,cars,plural -s
+u20-d2-q09,Day 2 Run,9,fill,"One cup, five ____. (cup)",,cups,plural -s
+u20-d2-q10,Day 2 Run,10,fill,"One hat, six ____. (hat)",,hats,plural -s
+u20-d2-q11,Day 2 Run,11,fill,"One bird, two ____. (bird)",,birds,plural -s
+u20-d2-q12,Day 2 Run,12,fill,"One tree, three ____. (tree)",,trees,plural -s
+u20-d2-q13,Day 2 Run,13,fill,"One flower, four ____. (flower)",,flowers,plural -s
+u20-d2-q14,Day 2 Run,14,fill,"One table, five ____. (table)",,tables,plural -s
+u20-d2-q15,Day 2 Run,15,fill,"One chair, six ____. (chair)",,chairs,plural -s
+u20-d2-q16,Day 2 Run,16,fill,"One friend, two ____. (friend)",,friends,plural -s
+u20-d2-q17,Day 2 Run,17,fill,"One teacher, three ____. (teacher)",,teachers,plural -s
+u20-d2-q18,Day 2 Run,18,fill,"One student, four ____. (student)",,students,plural -s
+u20-d2-q19,Day 2 Run,19,fill,"One boy, five ____. (boy)",,boys,plural -s
+u20-d2-q20,Day 2 Run,20,fill,"One girl, six ____. (girl)",,girls,plural -s
+u20-d3-q01,Day 3 Jump,1,fill,I see four ____ on the table. (apple),,apples,plural -s
+u20-d3-q02,Day 3 Jump,2,fill,Three ____ sit on the sofa. (cat),,cats,plural -s
+u20-d3-q03,Day 3 Jump,3,fill,Two ____ run in the park. (dog),,dogs,plural -s
+u20-d3-q04,Day 3 Jump,4,fill,Five ____ are on the desk. (book),,books,plural -s
+u20-d3-q05,Day 3 Jump,5,fill,I have three ____ in my bag. (pen),,pens,plural -s
+u20-d3-q06,Day 3 Jump,6,fill,She has two ____ in her hand. (pencil),,pencils,plural -s
+u20-d3-q07,Day 3 Jump,7,fill,Four ____ are in the basket. (banana),,bananas,plural -s
+u20-d3-q08,Day 3 Jump,8,fill,We have six ____ in the fridge. (orange),,oranges,plural -s
+u20-d3-q09,Day 3 Jump,9,fill,Two ____ stop at the school. (car),,cars,plural -s
+u20-d3-q10,Day 3 Jump,10,fill,Three ____ are on the shelf. (cup),,cups,plural -s
+u20-d3-q11,Day 3 Jump,11,fill,The ____ are on the bed. (hat),,hats,plural -s
+u20-d3-q12,Day 3 Jump,12,fill,Five ____ sing in the tree. (bird),,birds,plural -s
+u20-d3-q13,Day 3 Jump,13,fill,Many ____ grow in the garden. (tree),,trees,plural -s
+u20-d3-q14,Day 3 Jump,14,fill,Four ____ are in the vase. (flower),,flowers,plural -s
+u20-d3-q15,Day 3 Jump,15,fill,There are two ____ in the kitchen. (table),,tables,plural -s
+u20-d3-q16,Day 3 Jump,16,fill,There are six ____ in the room. (chair),,chairs,plural -s
+u20-d3-q17,Day 3 Jump,17,fill,I play with two ____ after school. (friend),,friends,plural -s
+u20-d3-q18,Day 3 Jump,18,fill,The ____ read the books. (teacher),,teachers,plural -s
+u20-d3-q19,Day 3 Jump,19,fill,Ten ____ are in the classroom. (student),,students,plural -s
+u20-d3-q20,Day 3 Jump,20,fill,Three ____ play soccer. (boy),,boys,plural -s
+u20-d4-q01,Day 4 Fly,1,mc,Which is correct?,three cat | three cats,three cats,plural -s
+u20-d4-q02,Day 4 Fly,2,mc,Which is correct?,two dogs | two dog,two dogs,plural -s
+u20-d4-q03,Day 4 Fly,3,mc,Which is correct?,three book | three books,three books,plural -s
+u20-d4-q04,Day 4 Fly,4,mc,Which is correct?,two pen | two pens,two pens,plural -s
+u20-d4-q05,Day 4 Fly,5,mc,Which is correct?,three bags | three bag,three bags,plural -s
+u20-d4-q06,Day 4 Fly,6,mc,Which is correct?,two apples | two apple,two apples,plural -s
+u20-d4-q07,Day 4 Fly,7,mc,Which is correct?,three cars | three car,three cars,plural -s
+u20-d4-q08,Day 4 Fly,8,mc,Which is correct?,two cups | two cup,two cups,plural -s
+u20-d4-q09,Day 4 Fly,9,mc,Which is correct?,three hats | three hat,three hats,plural -s
+u20-d4-q10,Day 4 Fly,10,mc,Which is correct?,two birds | two bird,two birds,plural -s
+u20-d4-q11,Day 4 Fly,11,mc,Which is correct?,three trees | three tree,three trees,plural -s
+u20-d4-q12,Day 4 Fly,12,mc,Which is correct?,two flowers | two flower,two flowers,plural -s
+u20-d4-q13,Day 4 Fly,13,mc,Which is correct?,three table | three tables,three tables,plural -s
+u20-d4-q14,Day 4 Fly,14,mc,Which is correct?,two chair | two chairs,two chairs,plural -s
+u20-d4-q15,Day 4 Fly,15,mc,Which is correct?,three friend | three friends,three friends,plural -s
+u20-d4-q16,Day 4 Fly,16,mc,Which is correct?,two teacher | two teachers,two teachers,plural -s
+u20-d4-q17,Day 4 Fly,17,mc,Which is correct?,three students | three student,three students,plural -s
+u20-d4-q18,Day 4 Fly,18,mc,Which is correct?,two boys | two boy,two boys,plural -s
+u20-d4-q19,Day 4 Fly,19,mc,Which is correct?,three girls | three girl,three girls,plural -s
+u20-d4-q20,Day 4 Fly,20,mc,Which is correct?,two toy | two toys,two toys,plural -s
+u20-d5-q01,Day 5 Write,1,fill,A: How many cups?   B: Three ____. (cup),,cups,plural -s
+u20-d5-q02,Day 5 Write,2,fill,A: How many bags?   B: Four ____. (bag),,bags,plural -s
+u20-d5-q03,Day 5 Write,3,fill,A: What do you see?   B: I see six ____. (bird),,birds,plural -s
+u20-d5-q04,Day 5 Write,4,fill,A: How many apples?   B: Two ____. (apple),,apples,plural -s
+u20-d5-q05,Day 5 Write,5,fill,A: How many cats?   B: Five ____. (cat),,cats,plural -s
+u20-d5-q06,Day 5 Write,6,fill,A: How many books?   B: Three ____. (book),,books,plural -s
+u20-d5-q07,Day 5 Write,7,fill,A: What are those?   B: They are ____. (car),,cars,plural -s
+u20-d5-q08,Day 5 Write,8,fill,A: How many pens?   B: Six ____. (pen),,pens,plural -s
+u20-d5-q09,Day 5 Write,9,fill,A: How many boys?   B: Four ____. (boy),,boys,plural -s
+u20-d5-q10,Day 5 Write,10,fill,A: What do you have?   B: I have two ____. (hat),,hats,plural -s
+u20-d5-q11,Day 5 Write,11,write,two / cat / sit / on the sofa,,Two cats sit on the sofa.,plural -s
+u20-d5-q12,Day 5 Write,12,write,three / dog / run / in the park,,Three dogs run in the park.,plural -s
+u20-d5-q13,Day 5 Write,13,write,four / book / are / on the desk,,Four books are on the desk.,plural -s
+u20-d5-q14,Day 5 Write,14,write,five / apple / are / in the bag,,Five apples are in the bag.,plural -s
+u20-d5-q15,Day 5 Write,15,write,two / bird / fly / in the sky,,Two birds fly in the sky.,plural -s
+u20-d5-q16,Day 5 Write,16,write,three / girl / sing / a song,,Three girls sing a song.,plural -s
+u20-d5-q17,Day 5 Write,17,write,four / boy / play / a game,,Four boys play a game.,plural -s
+u20-d5-q18,Day 5 Write,18,write,six / flower / are / in the cup,,Six flowers are in the cup.,plural -s
+u20-d5-q19,Day 5 Write,19,write,two / toy / are / in the box,,Two toys are in the box.,plural -s
+u20-d5-q20,Day 5 Write,20,write,three / car / stop / at the school,,Three cars stop at the school.,plural -s
+u20-test-q01,Test A,1,mc,I see three ____.,cats | cat,cats,plural -s
+u20-test-q02,Test A,2,mc,One ____ is on the desk.,books | book,book,plural -s
+u20-test-q03,Test A,3,mc,She has two ____.,pens | pen,pens,plural -s
+u20-test-q04,Test A,4,mc,Four ____ are in the basket.,apples | apple,apples,plural -s
+u20-test-q05,Test A,5,mc,Two ____ run in the yard.,dogs | dog,dogs,plural -s
+u20-test-q06,Test A,6,mc,I have five ____ on my shelf.,book | books,books,plural -s
+u20-test-q07,Test A,7,mc,Three ____ fly in the sky.,bird | birds,birds,plural -s
+u20-test-q08,Test A,8,mc,We see six ____ in the tree.,cats | cat,cats,plural -s
+u20-test-q09,Test A,9,mc,One ____ is in my bag.,pencil | pencils,pencil,plural -s
+u20-test-q10,Test A,10,mc,There are two ____ on the table.,cup | cups,cups,plural -s
+u20-test-q11,Test B,11,fill,Two ____ eat pizza. (cat),,cats,plural -s
+u20-test-q12,Test B,12,fill,Three ____ are in the bag. (book),,books,plural -s
+u20-test-q13,Test B,13,fill,Five ____ play with a ball. (dog),,dogs,plural -s
+u20-test-q14,Test B,14,fill,Four ____ are on the tree. (bird),,birds,plural -s
+u20-test-q15,Test B,15,fill,Six ____ are in the box. (toy),,toys,plural -s
+u20-test-q16,Test B,16,fill,Two ____ sit on the chair. (boy),,boys,plural -s
+u20-test-q17,Test B,17,fill,Three ____ have pencils. (student),,students,plural -s
+u20-test-q18,Test B,18,fill,Four ____ are on the plate. (apple),,apples,plural -s
+u20-test-q19,Test B,19,fill,Five ____ are in the vase. (flower),,flowers,plural -s
+u20-test-q20,Test B,20,fill,Two ____ are in the garage. (car),,cars,plural -s
+u20-test-q21,Test C,21,mc,Choose the correct sentence.,Two cat play. | Two cats play.,Two cats play.,plural -s
+u20-test-q22,Test C,22,mc,Choose the correct sentence.,I see three dogs. | I see three dog.,I see three dogs.,plural -s
+u20-test-q23,Test C,23,mc,Choose the correct sentence.,One book is red. | One books is red.,One book is red.,plural -s
+u20-test-q24,Test C,24,mc,Choose the correct sentence.,Four apple are green. | Four apples are green.,Four apples are green.,plural -s
+u20-test-q25,Test C,25,mc,Choose the correct sentence.,Two bird fly. | Two birds fly.,Two birds fly.,plural -s
+u20-test-q26,Test D,26,write,two / cat / sleep / on the bed,,Two cats sleep on the bed.,plural -s
+u20-test-q27,Test D,27,write,three / boy / kick / the ball,,Three boys kick the ball.,plural -s
+u20-test-q28,Test D,28,write,four / girl / read / a book,,Four girls read a book.,plural -s
+u20-test-q29,Test D,29,write,five / dog / run / in the park,,Five dogs run in the park.,plural -s
+u20-test-q30,Test D,30,write,two / apple / are / on the plate,,Two apples are on the plate.,plural -s

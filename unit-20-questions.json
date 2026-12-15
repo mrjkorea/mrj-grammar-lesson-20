@@ -1,0 +1,2672 @@
+{
+  "unit": 20,
+  "title": "one cat / two cats",
+  "subtitle": "Add -s for more than one",
+  "lessonJob": "plural -s",
+  "days": {
+    "1": [
+      {
+        "id": "u20-d1-q01",
+        "day": 1,
+        "section": "Walk",
+        "number": 1,
+        "type": "mc",
+        "prompt": "One cat, two ____.",
+        "options": [
+          "cats",
+          "cat"
+        ],
+        "answer": "cats",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q02",
+        "day": 1,
+        "section": "Walk",
+        "number": 2,
+        "type": "mc",
+        "prompt": "One dog, two ____.",
+        "options": [
+          "dog",
+          "dogs"
+        ],
+        "answer": "dogs",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q03",
+        "day": 1,
+        "section": "Walk",
+        "number": 3,
+        "type": "mc",
+        "prompt": "One book, two ____.",
+        "options": [
+          "books",
+          "book"
+        ],
+        "answer": "books",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q04",
+        "day": 1,
+        "section": "Walk",
+        "number": 4,
+        "type": "mc",
+        "prompt": "One pen, two ____.",
+        "options": [
+          "pen",
+          "pens"
+        ],
+        "answer": "pens",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q05",
+        "day": 1,
+        "section": "Walk",
+        "number": 5,
+        "type": "mc",
+        "prompt": "One bag, two ____.",
+        "options": [
+          "bags",
+          "bag"
+        ],
+        "answer": "bags",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q06",
+        "day": 1,
+        "section": "Walk",
+        "number": 6,
+        "type": "mc",
+        "prompt": "One apple, two ____.",
+        "options": [
+          "apples",
+          "apple"
+        ],
+        "answer": "apples",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q07",
+        "day": 1,
+        "section": "Walk",
+        "number": 7,
+        "type": "mc",
+        "prompt": "One car, two ____.",
+        "options": [
+          "car",
+          "cars"
+        ],
+        "answer": "cars",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q08",
+        "day": 1,
+        "section": "Walk",
+        "number": 8,
+        "type": "mc",
+        "prompt": "One cup, two ____.",
+        "options": [
+          "cup",
+          "cups"
+        ],
+        "answer": "cups",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q09",
+        "day": 1,
+        "section": "Walk",
+        "number": 9,
+        "type": "mc",
+        "prompt": "One hat, two ____.",
+        "options": [
+          "hats",
+          "hat"
+        ],
+        "answer": "hats",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q10",
+        "day": 1,
+        "section": "Walk",
+        "number": 10,
+        "type": "mc",
+        "prompt": "One bird, two ____.",
+        "options": [
+          "birds",
+          "bird"
+        ],
+        "answer": "birds",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q11",
+        "day": 1,
+        "section": "Walk",
+        "number": 11,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "trees",
+          "tree"
+        ],
+        "answer": "trees",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q12",
+        "day": 1,
+        "section": "Walk",
+        "number": 12,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "flower",
+          "flowers"
+        ],
+        "answer": "flowers",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q13",
+        "day": 1,
+        "section": "Walk",
+        "number": 13,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "table",
+          "tables"
+        ],
+        "answer": "tables",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q14",
+        "day": 1,
+        "section": "Walk",
+        "number": 14,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "chair",
+          "chairs"
+        ],
+        "answer": "chairs",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q15",
+        "day": 1,
+        "section": "Walk",
+        "number": 15,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "friend",
+          "friends"
+        ],
+        "answer": "friends",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q16",
+        "day": 1,
+        "section": "Walk",
+        "number": 16,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "teachers",
+          "teacher"
+        ],
+        "answer": "teachers",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q17",
+        "day": 1,
+        "section": "Walk",
+        "number": 17,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "students",
+          "student"
+        ],
+        "answer": "students",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q18",
+        "day": 1,
+        "section": "Walk",
+        "number": 18,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "boy",
+          "boys"
+        ],
+        "answer": "boys",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q19",
+        "day": 1,
+        "section": "Walk",
+        "number": 19,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "girl",
+          "girls"
+        ],
+        "answer": "girls",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d1-q20",
+        "day": 1,
+        "section": "Walk",
+        "number": 20,
+        "type": "mc",
+        "prompt": "I see two ____.",
+        "options": [
+          "toy",
+          "toys"
+        ],
+        "answer": "toys",
+        "rule": "plural -s"
+      }
+    ],
+    "2": [
+      {
+        "id": "u20-d2-q01",
+        "day": 2,
+        "section": "Run",
+        "number": 1,
+        "type": "fill",
+        "prompt": "One book, two ____. (book)",
+        "answer": "books",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q02",
+        "day": 2,
+        "section": "Run",
+        "number": 2,
+        "type": "fill",
+        "prompt": "One pen, three ____. (pen)",
+        "answer": "pens",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q03",
+        "day": 2,
+        "section": "Run",
+        "number": 3,
+        "type": "fill",
+        "prompt": "One pencil, four ____. (pencil)",
+        "answer": "pencils",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q04",
+        "day": 2,
+        "section": "Run",
+        "number": 4,
+        "type": "fill",
+        "prompt": "One bag, five ____. (bag)",
+        "answer": "bags",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q05",
+        "day": 2,
+        "section": "Run",
+        "number": 5,
+        "type": "fill",
+        "prompt": "One apple, six ____. (apple)",
+        "answer": "apples",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q06",
+        "day": 2,
+        "section": "Run",
+        "number": 6,
+        "type": "fill",
+        "prompt": "One banana, two ____. (banana)",
+        "answer": "bananas",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q07",
+        "day": 2,
+        "section": "Run",
+        "number": 7,
+        "type": "fill",
+        "prompt": "One orange, three ____. (orange)",
+        "answer": "oranges",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q08",
+        "day": 2,
+        "section": "Run",
+        "number": 8,
+        "type": "fill",
+        "prompt": "One car, four ____. (car)",
+        "answer": "cars",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q09",
+        "day": 2,
+        "section": "Run",
+        "number": 9,
+        "type": "fill",
+        "prompt": "One cup, five ____. (cup)",
+        "answer": "cups",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q10",
+        "day": 2,
+        "section": "Run",
+        "number": 10,
+        "type": "fill",
+        "prompt": "One hat, six ____. (hat)",
+        "answer": "hats",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q11",
+        "day": 2,
+        "section": "Run",
+        "number": 11,
+        "type": "fill",
+        "prompt": "One bird, two ____. (bird)",
+        "answer": "birds",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q12",
+        "day": 2,
+        "section": "Run",
+        "number": 12,
+        "type": "fill",
+        "prompt": "One tree, three ____. (tree)",
+        "answer": "trees",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q13",
+        "day": 2,
+        "section": "Run",
+        "number": 13,
+        "type": "fill",
+        "prompt": "One flower, four ____. (flower)",
+        "answer": "flowers",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q14",
+        "day": 2,
+        "section": "Run",
+        "number": 14,
+        "type": "fill",
+        "prompt": "One table, five ____. (table)",
+        "answer": "tables",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q15",
+        "day": 2,
+        "section": "Run",
+        "number": 15,
+        "type": "fill",
+        "prompt": "One chair, six ____. (chair)",
+        "answer": "chairs",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q16",
+        "day": 2,
+        "section": "Run",
+        "number": 16,
+        "type": "fill",
+        "prompt": "One friend, two ____. (friend)",
+        "answer": "friends",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q17",
+        "day": 2,
+        "section": "Run",
+        "number": 17,
+        "type": "fill",
+        "prompt": "One teacher, three ____. (teacher)",
+        "answer": "teachers",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q18",
+        "day": 2,
+        "section": "Run",
+        "number": 18,
+        "type": "fill",
+        "prompt": "One student, four ____. (student)",
+        "answer": "students",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q19",
+        "day": 2,
+        "section": "Run",
+        "number": 19,
+        "type": "fill",
+        "prompt": "One boy, five ____. (boy)",
+        "answer": "boys",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d2-q20",
+        "day": 2,
+        "section": "Run",
+        "number": 20,
+        "type": "fill",
+        "prompt": "One girl, six ____. (girl)",
+        "answer": "girls",
+        "rule": "plural -s"
+      }
+    ],
+    "3": [
+      {
+        "id": "u20-d3-q01",
+        "day": 3,
+        "section": "Jump",
+        "number": 1,
+        "type": "fill",
+        "prompt": "I see four ____ on the table. (apple)",
+        "answer": "apples",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q02",
+        "day": 3,
+        "section": "Jump",
+        "number": 2,
+        "type": "fill",
+        "prompt": "Three ____ sit on the sofa. (cat)",
+        "answer": "cats",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q03",
+        "day": 3,
+        "section": "Jump",
+        "number": 3,
+        "type": "fill",
+        "prompt": "Two ____ run in the park. (dog)",
+        "answer": "dogs",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q04",
+        "day": 3,
+        "section": "Jump",
+        "number": 4,
+        "type": "fill",
+        "prompt": "Five ____ are on the desk. (book)",
+        "answer": "books",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q05",
+        "day": 3,
+        "section": "Jump",
+        "number": 5,
+        "type": "fill",
+        "prompt": "I have three ____ in my bag. (pen)",
+        "answer": "pens",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q06",
+        "day": 3,
+        "section": "Jump",
+        "number": 6,
+        "type": "fill",
+        "prompt": "She has two ____ in her hand. (pencil)",
+        "answer": "pencils",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q07",
+        "day": 3,
+        "section": "Jump",
+        "number": 7,
+        "type": "fill",
+        "prompt": "Four ____ are in the basket. (banana)",
+        "answer": "bananas",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q08",
+        "day": 3,
+        "section": "Jump",
+        "number": 8,
+        "type": "fill",
+        "prompt": "We have six ____ in the fridge. (orange)",
+        "answer": "oranges",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q09",
+        "day": 3,
+        "section": "Jump",
+        "number": 9,
+        "type": "fill",
+        "prompt": "Two ____ stop at the school. (car)",
+        "answer": "cars",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q10",
+        "day": 3,
+        "section": "Jump",
+        "number": 10,
+        "type": "fill",
+        "prompt": "Three ____ are on the shelf. (cup)",
+        "answer": "cups",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q11",
+        "day": 3,
+        "section": "Jump",
+        "number": 11,
+        "type": "fill",
+        "prompt": "The ____ are on the bed. (hat)",
+        "answer": "hats",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q12",
+        "day": 3,
+        "section": "Jump",
+        "number": 12,
+        "type": "fill",
+        "prompt": "Five ____ sing in the tree. (bird)",
+        "answer": "birds",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q13",
+        "day": 3,
+        "section": "Jump",
+        "number": 13,
+        "type": "fill",
+        "prompt": "Many ____ grow in the garden. (tree)",
+        "answer": "trees",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q14",
+        "day": 3,
+        "section": "Jump",
+        "number": 14,
+        "type": "fill",
+        "prompt": "Four ____ are in the vase. (flower)",
+        "answer": "flowers",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q15",
+        "day": 3,
+        "section": "Jump",
+        "number": 15,
+        "type": "fill",
+        "prompt": "There are two ____ in the kitchen. (table)",
+        "answer": "tables",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q16",
+        "day": 3,
+        "section": "Jump",
+        "number": 16,
+        "type": "fill",
+        "prompt": "There are six ____ in the room. (chair)",
+        "answer": "chairs",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q17",
+        "day": 3,
+        "section": "Jump",
+        "number": 17,
+        "type": "fill",
+        "prompt": "I play with two ____ after school. (friend)",
+        "answer": "friends",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q18",
+        "day": 3,
+        "section": "Jump",
+        "number": 18,
+        "type": "fill",
+        "prompt": "The ____ read the books. (teacher)",
+        "answer": "teachers",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q19",
+        "day": 3,
+        "section": "Jump",
+        "number": 19,
+        "type": "fill",
+        "prompt": "Ten ____ are in the classroom. (student)",
+        "answer": "students",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d3-q20",
+        "day": 3,
+        "section": "Jump",
+        "number": 20,
+        "type": "fill",
+        "prompt": "Three ____ play soccer. (boy)",
+        "answer": "boys",
+        "rule": "plural -s"
+      }
+    ],
+    "4": [
+      {
+        "id": "u20-d4-q01",
+        "day": 4,
+        "section": "Fly",
+        "number": 1,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three cat",
+          "three cats"
+        ],
+        "answer": "three cats",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q02",
+        "day": 4,
+        "section": "Fly",
+        "number": 2,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two dogs",
+          "two dog"
+        ],
+        "answer": "two dogs",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q03",
+        "day": 4,
+        "section": "Fly",
+        "number": 3,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three book",
+          "three books"
+        ],
+        "answer": "three books",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q04",
+        "day": 4,
+        "section": "Fly",
+        "number": 4,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two pen",
+          "two pens"
+        ],
+        "answer": "two pens",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q05",
+        "day": 4,
+        "section": "Fly",
+        "number": 5,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three bags",
+          "three bag"
+        ],
+        "answer": "three bags",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q06",
+        "day": 4,
+        "section": "Fly",
+        "number": 6,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two apples",
+          "two apple"
+        ],
+        "answer": "two apples",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q07",
+        "day": 4,
+        "section": "Fly",
+        "number": 7,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three cars",
+          "three car"
+        ],
+        "answer": "three cars",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q08",
+        "day": 4,
+        "section": "Fly",
+        "number": 8,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two cups",
+          "two cup"
+        ],
+        "answer": "two cups",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q09",
+        "day": 4,
+        "section": "Fly",
+        "number": 9,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three hats",
+          "three hat"
+        ],
+        "answer": "three hats",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q10",
+        "day": 4,
+        "section": "Fly",
+        "number": 10,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two birds",
+          "two bird"
+        ],
+        "answer": "two birds",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q11",
+        "day": 4,
+        "section": "Fly",
+        "number": 11,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three trees",
+          "three tree"
+        ],
+        "answer": "three trees",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q12",
+        "day": 4,
+        "section": "Fly",
+        "number": 12,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two flowers",
+          "two flower"
+        ],
+        "answer": "two flowers",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q13",
+        "day": 4,
+        "section": "Fly",
+        "number": 13,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three table",
+          "three tables"
+        ],
+        "answer": "three tables",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q14",
+        "day": 4,
+        "section": "Fly",
+        "number": 14,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two chair",
+          "two chairs"
+        ],
+        "answer": "two chairs",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q15",
+        "day": 4,
+        "section": "Fly",
+        "number": 15,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three friend",
+          "three friends"
+        ],
+        "answer": "three friends",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q16",
+        "day": 4,
+        "section": "Fly",
+        "number": 16,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two teacher",
+          "two teachers"
+        ],
+        "answer": "two teachers",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q17",
+        "day": 4,
+        "section": "Fly",
+        "number": 17,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three students",
+          "three student"
+        ],
+        "answer": "three students",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q18",
+        "day": 4,
+        "section": "Fly",
+        "number": 18,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two boys",
+          "two boy"
+        ],
+        "answer": "two boys",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q19",
+        "day": 4,
+        "section": "Fly",
+        "number": 19,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "three girls",
+          "three girl"
+        ],
+        "answer": "three girls",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d4-q20",
+        "day": 4,
+        "section": "Fly",
+        "number": 20,
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "two toy",
+          "two toys"
+        ],
+        "answer": "two toys",
+        "rule": "plural -s"
+      }
+    ],
+    "5": [
+      {
+        "id": "u20-d5-q01",
+        "day": 5,
+        "section": "Write",
+        "number": 1,
+        "type": "fill",
+        "prompt": "A: How many cups?   B: Three ____. (cup)",
+        "answer": "cups",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q02",
+        "day": 5,
+        "section": "Write",
+        "number": 2,
+        "type": "fill",
+        "prompt": "A: How many bags?   B: Four ____. (bag)",
+        "answer": "bags",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q03",
+        "day": 5,
+        "section": "Write",
+        "number": 3,
+        "type": "fill",
+        "prompt": "A: What do you see?   B: I see six ____. (bird)",
+        "answer": "birds",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q04",
+        "day": 5,
+        "section": "Write",
+        "number": 4,
+        "type": "fill",
+        "prompt": "A: How many apples?   B: Two ____. (apple)",
+        "answer": "apples",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q05",
+        "day": 5,
+        "section": "Write",
+        "number": 5,
+        "type": "fill",
+        "prompt": "A: How many cats?   B: Five ____. (cat)",
+        "answer": "cats",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q06",
+        "day": 5,
+        "section": "Write",
+        "number": 6,
+        "type": "fill",
+        "prompt": "A: How many books?   B: Three ____. (book)",
+        "answer": "books",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q07",
+        "day": 5,
+        "section": "Write",
+        "number": 7,
+        "type": "fill",
+        "prompt": "A: What are those?   B: They are ____. (car)",
+        "answer": "cars",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q08",
+        "day": 5,
+        "section": "Write",
+        "number": 8,
+        "type": "fill",
+        "prompt": "A: How many pens?   B: Six ____. (pen)",
+        "answer": "pens",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q09",
+        "day": 5,
+        "section": "Write",
+        "number": 9,
+        "type": "fill",
+        "prompt": "A: How many boys?   B: Four ____. (boy)",
+        "answer": "boys",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q10",
+        "day": 5,
+        "section": "Write",
+        "number": 10,
+        "type": "fill",
+        "prompt": "A: What do you have?   B: I have two ____. (hat)",
+        "answer": "hats",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q11",
+        "day": 5,
+        "section": "Write",
+        "number": 11,
+        "type": "write",
+        "prompt": "two / cat / sit / on the sofa",
+        "answer": "Two cats sit on the sofa.",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q12",
+        "day": 5,
+        "section": "Write",
+        "number": 12,
+        "type": "write",
+        "prompt": "three / dog / run / in the park",
+        "answer": "Three dogs run in the park.",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q13",
+        "day": 5,
+        "section": "Write",
+        "number": 13,
+        "type": "write",
+        "prompt": "four / book / are / on the desk",
+        "answer": "Four books are on the desk.",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q14",
+        "day": 5,
+        "section": "Write",
+        "number": 14,
+        "type": "write",
+        "prompt": "five / apple / are / in the bag",
+        "answer": "Five apples are in the bag.",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q15",
+        "day": 5,
+        "section": "Write",
+        "number": 15,
+        "type": "write",
+        "prompt": "two / bird / fly / in the sky",
+        "answer": "Two birds fly in the sky.",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q16",
+        "day": 5,
+        "section": "Write",
+        "number": 16,
+        "type": "write",
+        "prompt": "three / girl / sing / a song",
+        "answer": "Three girls sing a song.",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q17",
+        "day": 5,
+        "section": "Write",
+        "number": 17,
+        "type": "write",
+        "prompt": "four / boy / play / a game",
+        "answer": "Four boys play a game.",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q18",
+        "day": 5,
+        "section": "Write",
+        "number": 18,
+        "type": "write",
+        "prompt": "six / flower / are / in the cup",
+        "answer": "Six flowers are in the cup.",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q19",
+        "day": 5,
+        "section": "Write",
+        "number": 19,
+        "type": "write",
+        "prompt": "two / toy / are / in the box",
+        "answer": "Two toys are in the box.",
+        "rule": "plural -s"
+      },
+      {
+        "id": "u20-d5-q20",
+        "day": 5,
+        "section": "Write",
+        "number": 20,
+        "type": "write",
+        "prompt": "three / car / stop / at the school",
+        "answer": "Three cars stop at the school.",
+        "rule": "plural -s"
+      }
+    ]
+  },
+  "test": [
+    {
+      "id": "u20-test-q01",
+      "part": "A",
+      "number": 1,
+      "type": "mc",
+      "prompt": "I see three ____.",
+      "options": [
+        "cats",
+        "cat"
+      ],
+      "answer": "cats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q02",
+      "part": "A",
+      "number": 2,
+      "type": "mc",
+      "prompt": "One ____ is on the desk.",
+      "options": [
+        "books",
+        "book"
+      ],
+      "answer": "book",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q03",
+      "part": "A",
+      "number": 3,
+      "type": "mc",
+      "prompt": "She has two ____.",
+      "options": [
+        "pens",
+        "pen"
+      ],
+      "answer": "pens",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q04",
+      "part": "A",
+      "number": 4,
+      "type": "mc",
+      "prompt": "Four ____ are in the basket.",
+      "options": [
+        "apples",
+        "apple"
+      ],
+      "answer": "apples",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q05",
+      "part": "A",
+      "number": 5,
+      "type": "mc",
+      "prompt": "Two ____ run in the yard.",
+      "options": [
+        "dogs",
+        "dog"
+      ],
+      "answer": "dogs",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q06",
+      "part": "A",
+      "number": 6,
+      "type": "mc",
+      "prompt": "I have five ____ on my shelf.",
+      "options": [
+        "book",
+        "books"
+      ],
+      "answer": "books",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q07",
+      "part": "A",
+      "number": 7,
+      "type": "mc",
+      "prompt": "Three ____ fly in the sky.",
+      "options": [
+        "bird",
+        "birds"
+      ],
+      "answer": "birds",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q08",
+      "part": "A",
+      "number": 8,
+      "type": "mc",
+      "prompt": "We see six ____ in the tree.",
+      "options": [
+        "cats",
+        "cat"
+      ],
+      "answer": "cats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q09",
+      "part": "A",
+      "number": 9,
+      "type": "mc",
+      "prompt": "One ____ is in my bag.",
+      "options": [
+        "pencil",
+        "pencils"
+      ],
+      "answer": "pencil",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q10",
+      "part": "A",
+      "number": 10,
+      "type": "mc",
+      "prompt": "There are two ____ on the table.",
+      "options": [
+        "cup",
+        "cups"
+      ],
+      "answer": "cups",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q11",
+      "part": "B",
+      "number": 11,
+      "type": "fill",
+      "prompt": "Two ____ eat pizza. (cat)",
+      "answer": "cats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q12",
+      "part": "B",
+      "number": 12,
+      "type": "fill",
+      "prompt": "Three ____ are in the bag. (book)",
+      "answer": "books",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q13",
+      "part": "B",
+      "number": 13,
+      "type": "fill",
+      "prompt": "Five ____ play with a ball. (dog)",
+      "answer": "dogs",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q14",
+      "part": "B",
+      "number": 14,
+      "type": "fill",
+      "prompt": "Four ____ are on the tree. (bird)",
+      "answer": "birds",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q15",
+      "part": "B",
+      "number": 15,
+      "type": "fill",
+      "prompt": "Six ____ are in the box. (toy)",
+      "answer": "toys",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q16",
+      "part": "B",
+      "number": 16,
+      "type": "fill",
+      "prompt": "Two ____ sit on the chair. (boy)",
+      "answer": "boys",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q17",
+      "part": "B",
+      "number": 17,
+      "type": "fill",
+      "prompt": "Three ____ have pencils. (student)",
+      "answer": "students",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q18",
+      "part": "B",
+      "number": 18,
+      "type": "fill",
+      "prompt": "Four ____ are on the plate. (apple)",
+      "answer": "apples",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q19",
+      "part": "B",
+      "number": 19,
+      "type": "fill",
+      "prompt": "Five ____ are in the vase. (flower)",
+      "answer": "flowers",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q20",
+      "part": "B",
+      "number": 20,
+      "type": "fill",
+      "prompt": "Two ____ are in the garage. (car)",
+      "answer": "cars",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q21",
+      "part": "C",
+      "number": 21,
+      "type": "mc",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Two cat play.",
+        "Two cats play."
+      ],
+      "answer": "Two cats play.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q22",
+      "part": "C",
+      "number": 22,
+      "type": "mc",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "I see three dogs.",
+        "I see three dog."
+      ],
+      "answer": "I see three dogs.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q23",
+      "part": "C",
+      "number": 23,
+      "type": "mc",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "One book is red.",
+        "One books is red."
+      ],
+      "answer": "One book is red.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q24",
+      "part": "C",
+      "number": 24,
+      "type": "mc",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Four apple are green.",
+        "Four apples are green."
+      ],
+      "answer": "Four apples are green.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q25",
+      "part": "C",
+      "number": 25,
+      "type": "mc",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Two bird fly.",
+        "Two birds fly."
+      ],
+      "answer": "Two birds fly.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q26",
+      "part": "D",
+      "number": 26,
+      "type": "write",
+      "prompt": "two / cat / sleep / on the bed",
+      "answer": "Two cats sleep on the bed.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q27",
+      "part": "D",
+      "number": 27,
+      "type": "write",
+      "prompt": "three / boy / kick / the ball",
+      "answer": "Three boys kick the ball.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q28",
+      "part": "D",
+      "number": 28,
+      "type": "write",
+      "prompt": "four / girl / read / a book",
+      "answer": "Four girls read a book.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q29",
+      "part": "D",
+      "number": 29,
+      "type": "write",
+      "prompt": "five / dog / run / in the park",
+      "answer": "Five dogs run in the park.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-test-q30",
+      "part": "D",
+      "number": 30,
+      "type": "write",
+      "prompt": "two / apple / are / on the plate",
+      "answer": "Two apples are on the plate.",
+      "rule": "plural -s"
+    }
+  ],
+  "weekdays": [
+    {
+      "id": "u20-d1-q01",
+      "day": 1,
+      "section": "Walk",
+      "number": 1,
+      "type": "mc",
+      "prompt": "One cat, two ____.",
+      "options": [
+        "cats",
+        "cat"
+      ],
+      "answer": "cats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q02",
+      "day": 1,
+      "section": "Walk",
+      "number": 2,
+      "type": "mc",
+      "prompt": "One dog, two ____.",
+      "options": [
+        "dog",
+        "dogs"
+      ],
+      "answer": "dogs",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q03",
+      "day": 1,
+      "section": "Walk",
+      "number": 3,
+      "type": "mc",
+      "prompt": "One book, two ____.",
+      "options": [
+        "books",
+        "book"
+      ],
+      "answer": "books",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q04",
+      "day": 1,
+      "section": "Walk",
+      "number": 4,
+      "type": "mc",
+      "prompt": "One pen, two ____.",
+      "options": [
+        "pen",
+        "pens"
+      ],
+      "answer": "pens",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q05",
+      "day": 1,
+      "section": "Walk",
+      "number": 5,
+      "type": "mc",
+      "prompt": "One bag, two ____.",
+      "options": [
+        "bags",
+        "bag"
+      ],
+      "answer": "bags",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q06",
+      "day": 1,
+      "section": "Walk",
+      "number": 6,
+      "type": "mc",
+      "prompt": "One apple, two ____.",
+      "options": [
+        "apples",
+        "apple"
+      ],
+      "answer": "apples",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q07",
+      "day": 1,
+      "section": "Walk",
+      "number": 7,
+      "type": "mc",
+      "prompt": "One car, two ____.",
+      "options": [
+        "car",
+        "cars"
+      ],
+      "answer": "cars",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q08",
+      "day": 1,
+      "section": "Walk",
+      "number": 8,
+      "type": "mc",
+      "prompt": "One cup, two ____.",
+      "options": [
+        "cup",
+        "cups"
+      ],
+      "answer": "cups",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q09",
+      "day": 1,
+      "section": "Walk",
+      "number": 9,
+      "type": "mc",
+      "prompt": "One hat, two ____.",
+      "options": [
+        "hats",
+        "hat"
+      ],
+      "answer": "hats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q10",
+      "day": 1,
+      "section": "Walk",
+      "number": 10,
+      "type": "mc",
+      "prompt": "One bird, two ____.",
+      "options": [
+        "birds",
+        "bird"
+      ],
+      "answer": "birds",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q11",
+      "day": 1,
+      "section": "Walk",
+      "number": 11,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "trees",
+        "tree"
+      ],
+      "answer": "trees",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q12",
+      "day": 1,
+      "section": "Walk",
+      "number": 12,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "flower",
+        "flowers"
+      ],
+      "answer": "flowers",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q13",
+      "day": 1,
+      "section": "Walk",
+      "number": 13,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "table",
+        "tables"
+      ],
+      "answer": "tables",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q14",
+      "day": 1,
+      "section": "Walk",
+      "number": 14,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "chair",
+        "chairs"
+      ],
+      "answer": "chairs",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q15",
+      "day": 1,
+      "section": "Walk",
+      "number": 15,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "friend",
+        "friends"
+      ],
+      "answer": "friends",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q16",
+      "day": 1,
+      "section": "Walk",
+      "number": 16,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "teachers",
+        "teacher"
+      ],
+      "answer": "teachers",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q17",
+      "day": 1,
+      "section": "Walk",
+      "number": 17,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "students",
+        "student"
+      ],
+      "answer": "students",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q18",
+      "day": 1,
+      "section": "Walk",
+      "number": 18,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "boy",
+        "boys"
+      ],
+      "answer": "boys",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q19",
+      "day": 1,
+      "section": "Walk",
+      "number": 19,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "girl",
+        "girls"
+      ],
+      "answer": "girls",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d1-q20",
+      "day": 1,
+      "section": "Walk",
+      "number": 20,
+      "type": "mc",
+      "prompt": "I see two ____.",
+      "options": [
+        "toy",
+        "toys"
+      ],
+      "answer": "toys",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q01",
+      "day": 2,
+      "section": "Run",
+      "number": 1,
+      "type": "fill",
+      "prompt": "One book, two ____. (book)",
+      "answer": "books",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q02",
+      "day": 2,
+      "section": "Run",
+      "number": 2,
+      "type": "fill",
+      "prompt": "One pen, three ____. (pen)",
+      "answer": "pens",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q03",
+      "day": 2,
+      "section": "Run",
+      "number": 3,
+      "type": "fill",
+      "prompt": "One pencil, four ____. (pencil)",
+      "answer": "pencils",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q04",
+      "day": 2,
+      "section": "Run",
+      "number": 4,
+      "type": "fill",
+      "prompt": "One bag, five ____. (bag)",
+      "answer": "bags",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q05",
+      "day": 2,
+      "section": "Run",
+      "number": 5,
+      "type": "fill",
+      "prompt": "One apple, six ____. (apple)",
+      "answer": "apples",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q06",
+      "day": 2,
+      "section": "Run",
+      "number": 6,
+      "type": "fill",
+      "prompt": "One banana, two ____. (banana)",
+      "answer": "bananas",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q07",
+      "day": 2,
+      "section": "Run",
+      "number": 7,
+      "type": "fill",
+      "prompt": "One orange, three ____. (orange)",
+      "answer": "oranges",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q08",
+      "day": 2,
+      "section": "Run",
+      "number": 8,
+      "type": "fill",
+      "prompt": "One car, four ____. (car)",
+      "answer": "cars",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q09",
+      "day": 2,
+      "section": "Run",
+      "number": 9,
+      "type": "fill",
+      "prompt": "One cup, five ____. (cup)",
+      "answer": "cups",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q10",
+      "day": 2,
+      "section": "Run",
+      "number": 10,
+      "type": "fill",
+      "prompt": "One hat, six ____. (hat)",
+      "answer": "hats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q11",
+      "day": 2,
+      "section": "Run",
+      "number": 11,
+      "type": "fill",
+      "prompt": "One bird, two ____. (bird)",
+      "answer": "birds",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q12",
+      "day": 2,
+      "section": "Run",
+      "number": 12,
+      "type": "fill",
+      "prompt": "One tree, three ____. (tree)",
+      "answer": "trees",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q13",
+      "day": 2,
+      "section": "Run",
+      "number": 13,
+      "type": "fill",
+      "prompt": "One flower, four ____. (flower)",
+      "answer": "flowers",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q14",
+      "day": 2,
+      "section": "Run",
+      "number": 14,
+      "type": "fill",
+      "prompt": "One table, five ____. (table)",
+      "answer": "tables",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q15",
+      "day": 2,
+      "section": "Run",
+      "number": 15,
+      "type": "fill",
+      "prompt": "One chair, six ____. (chair)",
+      "answer": "chairs",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q16",
+      "day": 2,
+      "section": "Run",
+      "number": 16,
+      "type": "fill",
+      "prompt": "One friend, two ____. (friend)",
+      "answer": "friends",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q17",
+      "day": 2,
+      "section": "Run",
+      "number": 17,
+      "type": "fill",
+      "prompt": "One teacher, three ____. (teacher)",
+      "answer": "teachers",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q18",
+      "day": 2,
+      "section": "Run",
+      "number": 18,
+      "type": "fill",
+      "prompt": "One student, four ____. (student)",
+      "answer": "students",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q19",
+      "day": 2,
+      "section": "Run",
+      "number": 19,
+      "type": "fill",
+      "prompt": "One boy, five ____. (boy)",
+      "answer": "boys",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d2-q20",
+      "day": 2,
+      "section": "Run",
+      "number": 20,
+      "type": "fill",
+      "prompt": "One girl, six ____. (girl)",
+      "answer": "girls",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q01",
+      "day": 3,
+      "section": "Jump",
+      "number": 1,
+      "type": "fill",
+      "prompt": "I see four ____ on the table. (apple)",
+      "answer": "apples",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q02",
+      "day": 3,
+      "section": "Jump",
+      "number": 2,
+      "type": "fill",
+      "prompt": "Three ____ sit on the sofa. (cat)",
+      "answer": "cats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q03",
+      "day": 3,
+      "section": "Jump",
+      "number": 3,
+      "type": "fill",
+      "prompt": "Two ____ run in the park. (dog)",
+      "answer": "dogs",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q04",
+      "day": 3,
+      "section": "Jump",
+      "number": 4,
+      "type": "fill",
+      "prompt": "Five ____ are on the desk. (book)",
+      "answer": "books",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q05",
+      "day": 3,
+      "section": "Jump",
+      "number": 5,
+      "type": "fill",
+      "prompt": "I have three ____ in my bag. (pen)",
+      "answer": "pens",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q06",
+      "day": 3,
+      "section": "Jump",
+      "number": 6,
+      "type": "fill",
+      "prompt": "She has two ____ in her hand. (pencil)",
+      "answer": "pencils",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q07",
+      "day": 3,
+      "section": "Jump",
+      "number": 7,
+      "type": "fill",
+      "prompt": "Four ____ are in the basket. (banana)",
+      "answer": "bananas",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q08",
+      "day": 3,
+      "section": "Jump",
+      "number": 8,
+      "type": "fill",
+      "prompt": "We have six ____ in the fridge. (orange)",
+      "answer": "oranges",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q09",
+      "day": 3,
+      "section": "Jump",
+      "number": 9,
+      "type": "fill",
+      "prompt": "Two ____ stop at the school. (car)",
+      "answer": "cars",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q10",
+      "day": 3,
+      "section": "Jump",
+      "number": 10,
+      "type": "fill",
+      "prompt": "Three ____ are on the shelf. (cup)",
+      "answer": "cups",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q11",
+      "day": 3,
+      "section": "Jump",
+      "number": 11,
+      "type": "fill",
+      "prompt": "The ____ are on the bed. (hat)",
+      "answer": "hats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q12",
+      "day": 3,
+      "section": "Jump",
+      "number": 12,
+      "type": "fill",
+      "prompt": "Five ____ sing in the tree. (bird)",
+      "answer": "birds",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q13",
+      "day": 3,
+      "section": "Jump",
+      "number": 13,
+      "type": "fill",
+      "prompt": "Many ____ grow in the garden. (tree)",
+      "answer": "trees",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q14",
+      "day": 3,
+      "section": "Jump",
+      "number": 14,
+      "type": "fill",
+      "prompt": "Four ____ are in the vase. (flower)",
+      "answer": "flowers",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q15",
+      "day": 3,
+      "section": "Jump",
+      "number": 15,
+      "type": "fill",
+      "prompt": "There are two ____ in the kitchen. (table)",
+      "answer": "tables",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q16",
+      "day": 3,
+      "section": "Jump",
+      "number": 16,
+      "type": "fill",
+      "prompt": "There are six ____ in the room. (chair)",
+      "answer": "chairs",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q17",
+      "day": 3,
+      "section": "Jump",
+      "number": 17,
+      "type": "fill",
+      "prompt": "I play with two ____ after school. (friend)",
+      "answer": "friends",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q18",
+      "day": 3,
+      "section": "Jump",
+      "number": 18,
+      "type": "fill",
+      "prompt": "The ____ read the books. (teacher)",
+      "answer": "teachers",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q19",
+      "day": 3,
+      "section": "Jump",
+      "number": 19,
+      "type": "fill",
+      "prompt": "Ten ____ are in the classroom. (student)",
+      "answer": "students",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d3-q20",
+      "day": 3,
+      "section": "Jump",
+      "number": 20,
+      "type": "fill",
+      "prompt": "Three ____ play soccer. (boy)",
+      "answer": "boys",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q01",
+      "day": 4,
+      "section": "Fly",
+      "number": 1,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three cat",
+        "three cats"
+      ],
+      "answer": "three cats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q02",
+      "day": 4,
+      "section": "Fly",
+      "number": 2,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two dogs",
+        "two dog"
+      ],
+      "answer": "two dogs",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q03",
+      "day": 4,
+      "section": "Fly",
+      "number": 3,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three book",
+        "three books"
+      ],
+      "answer": "three books",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q04",
+      "day": 4,
+      "section": "Fly",
+      "number": 4,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two pen",
+        "two pens"
+      ],
+      "answer": "two pens",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q05",
+      "day": 4,
+      "section": "Fly",
+      "number": 5,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three bags",
+        "three bag"
+      ],
+      "answer": "three bags",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q06",
+      "day": 4,
+      "section": "Fly",
+      "number": 6,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two apples",
+        "two apple"
+      ],
+      "answer": "two apples",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q07",
+      "day": 4,
+      "section": "Fly",
+      "number": 7,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three cars",
+        "three car"
+      ],
+      "answer": "three cars",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q08",
+      "day": 4,
+      "section": "Fly",
+      "number": 8,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two cups",
+        "two cup"
+      ],
+      "answer": "two cups",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q09",
+      "day": 4,
+      "section": "Fly",
+      "number": 9,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three hats",
+        "three hat"
+      ],
+      "answer": "three hats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q10",
+      "day": 4,
+      "section": "Fly",
+      "number": 10,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two birds",
+        "two bird"
+      ],
+      "answer": "two birds",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q11",
+      "day": 4,
+      "section": "Fly",
+      "number": 11,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three trees",
+        "three tree"
+      ],
+      "answer": "three trees",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q12",
+      "day": 4,
+      "section": "Fly",
+      "number": 12,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two flowers",
+        "two flower"
+      ],
+      "answer": "two flowers",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q13",
+      "day": 4,
+      "section": "Fly",
+      "number": 13,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three table",
+        "three tables"
+      ],
+      "answer": "three tables",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q14",
+      "day": 4,
+      "section": "Fly",
+      "number": 14,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two chair",
+        "two chairs"
+      ],
+      "answer": "two chairs",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q15",
+      "day": 4,
+      "section": "Fly",
+      "number": 15,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three friend",
+        "three friends"
+      ],
+      "answer": "three friends",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q16",
+      "day": 4,
+      "section": "Fly",
+      "number": 16,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two teacher",
+        "two teachers"
+      ],
+      "answer": "two teachers",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q17",
+      "day": 4,
+      "section": "Fly",
+      "number": 17,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three students",
+        "three student"
+      ],
+      "answer": "three students",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q18",
+      "day": 4,
+      "section": "Fly",
+      "number": 18,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two boys",
+        "two boy"
+      ],
+      "answer": "two boys",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q19",
+      "day": 4,
+      "section": "Fly",
+      "number": 19,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "three girls",
+        "three girl"
+      ],
+      "answer": "three girls",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d4-q20",
+      "day": 4,
+      "section": "Fly",
+      "number": 20,
+      "type": "mc",
+      "prompt": "Which is correct?",
+      "options": [
+        "two toy",
+        "two toys"
+      ],
+      "answer": "two toys",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q01",
+      "day": 5,
+      "section": "Write",
+      "number": 1,
+      "type": "fill",
+      "prompt": "A: How many cups?   B: Three ____. (cup)",
+      "answer": "cups",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q02",
+      "day": 5,
+      "section": "Write",
+      "number": 2,
+      "type": "fill",
+      "prompt": "A: How many bags?   B: Four ____. (bag)",
+      "answer": "bags",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q03",
+      "day": 5,
+      "section": "Write",
+      "number": 3,
+      "type": "fill",
+      "prompt": "A: What do you see?   B: I see six ____. (bird)",
+      "answer": "birds",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q04",
+      "day": 5,
+      "section": "Write",
+      "number": 4,
+      "type": "fill",
+      "prompt": "A: How many apples?   B: Two ____. (apple)",
+      "answer": "apples",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q05",
+      "day": 5,
+      "section": "Write",
+      "number": 5,
+      "type": "fill",
+      "prompt": "A: How many cats?   B: Five ____. (cat)",
+      "answer": "cats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q06",
+      "day": 5,
+      "section": "Write",
+      "number": 6,
+      "type": "fill",
+      "prompt": "A: How many books?   B: Three ____. (book)",
+      "answer": "books",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q07",
+      "day": 5,
+      "section": "Write",
+      "number": 7,
+      "type": "fill",
+      "prompt": "A: What are those?   B: They are ____. (car)",
+      "answer": "cars",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q08",
+      "day": 5,
+      "section": "Write",
+      "number": 8,
+      "type": "fill",
+      "prompt": "A: How many pens?   B: Six ____. (pen)",
+      "answer": "pens",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q09",
+      "day": 5,
+      "section": "Write",
+      "number": 9,
+      "type": "fill",
+      "prompt": "A: How many boys?   B: Four ____. (boy)",
+      "answer": "boys",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q10",
+      "day": 5,
+      "section": "Write",
+      "number": 10,
+      "type": "fill",
+      "prompt": "A: What do you have?   B: I have two ____. (hat)",
+      "answer": "hats",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q11",
+      "day": 5,
+      "section": "Write",
+      "number": 11,
+      "type": "write",
+      "prompt": "two / cat / sit / on the sofa",
+      "answer": "Two cats sit on the sofa.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q12",
+      "day": 5,
+      "section": "Write",
+      "number": 12,
+      "type": "write",
+      "prompt": "three / dog / run / in the park",
+      "answer": "Three dogs run in the park.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q13",
+      "day": 5,
+      "section": "Write",
+      "number": 13,
+      "type": "write",
+      "prompt": "four / book / are / on the desk",
+      "answer": "Four books are on the desk.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q14",
+      "day": 5,
+      "section": "Write",
+      "number": 14,
+      "type": "write",
+      "prompt": "five / apple / are / in the bag",
+      "answer": "Five apples are in the bag.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q15",
+      "day": 5,
+      "section": "Write",
+      "number": 15,
+      "type": "write",
+      "prompt": "two / bird / fly / in the sky",
+      "answer": "Two birds fly in the sky.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q16",
+      "day": 5,
+      "section": "Write",
+      "number": 16,
+      "type": "write",
+      "prompt": "three / girl / sing / a song",
+      "answer": "Three girls sing a song.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q17",
+      "day": 5,
+      "section": "Write",
+      "number": 17,
+      "type": "write",
+      "prompt": "four / boy / play / a game",
+      "answer": "Four boys play a game.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q18",
+      "day": 5,
+      "section": "Write",
+      "number": 18,
+      "type": "write",
+      "prompt": "six / flower / are / in the cup",
+      "answer": "Six flowers are in the cup.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q19",
+      "day": 5,
+      "section": "Write",
+      "number": 19,
+      "type": "write",
+      "prompt": "two / toy / are / in the box",
+      "answer": "Two toys are in the box.",
+      "rule": "plural -s"
+    },
+    {
+      "id": "u20-d5-q20",
+      "day": 5,
+      "section": "Write",
+      "number": 20,
+      "type": "write",
+      "prompt": "three / car / stop / at the school",
+      "answer": "Three cars stop at the school.",
+      "rule": "plural -s"
+    }
+  ]
+}
