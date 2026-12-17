@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 20 review — one cat / two cats | MRJ Grammar</title>
+<meta name="description" content="All-in-one scroll review of MRJ Grammar Lesson 20: one cat / two cats. Opener video, comic, audio slideshow, game show, questions and workbook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink:#1d241f; --muted:#5e665f; --cream:#f7f1e5; --paper:#fffdf7; --line:#e4d9c7;
+  --green:#1f5c3a; --green2:#2f7d52; --orange:#d95d1a; --amber:#fff3df;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--cream); color:var(--ink); font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif; line-height:1.55; }
+a { color:var(--green); }
+.wrap { width:min(1040px, calc(100% - 32px)); margin:0 auto; }
+header.top { background:linear-gradient(150deg,#214a35 0%,#173325 100%); color:#fff; padding:34px 0 26px; }
+header.top .eyebrow { letter-spacing:.14em; font-size:.78rem; text-transform:uppercase; opacity:.8; font-weight:700; }
+header.top h1 { font-family:"Fraunces",Georgia,serif; font-weight:800; font-size:clamp(2.1rem,5vw,3.4rem); margin:.15em 0 .05em; line-height:1.05; }
+header.top .sub { font-size:1.15rem; opacity:.95; margin:0; }
+.badges { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+.badge { background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.25); padding:5px 12px; border-radius:999px; font-size:.88rem; }
+.badge.draft { background:#ffe7cf; color:#7c3208; border-color:#ffd3a8; font-weight:700; }
+.toc { position:sticky; top:0; z-index:10; background:rgba(247,241,229,.94); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+.toc .wrap { display:flex; flex-wrap:wrap; gap:6px 16px; padding:10px 0; font-size:.92rem; }
+.toc a { text-decoration:none; font-weight:700; color:var(--green); }
+.toc a:hover { text-decoration:underline; }
+main { padding:10px 0 60px; }
+section.part { padding:42px 0 10px; }
+.kicker { display:inline-block; font-size:.78rem; letter-spacing:.13em; text-transform:uppercase; font-weight:800; color:var(--orange); margin-bottom:6px; }
+h2 { font-family:"Fraunces",Georgia,serif; font-weight:800; font-size:clamp(1.7rem,3.4vw,2.35rem); line-height:1.12; margin:0 0 10px; }
+h3 { font-family:"Fraunces",Georgia,serif; font-size:1.35rem; margin:28px 0 12px; color:var(--green); }
+.lead { font-size:1.06rem; color:var(--muted); max-width:760px; margin:0 0 20px; }
+.video-card { background:#fff; border:1px solid var(--line); border-radius:18px; padding:12px; box-shadow:0 8px 24px rgba(50,40,20,.08); }
+.video-card video { width:100%; display:block; border-radius:12px; background:#000; aspect-ratio:16/9; }
+.video-note { padding:10px 6px 4px; color:var(--muted); font-size:.92rem; }
+.comic-list { display:flex; flex-direction:column; align-items:center; gap:28px; margin-top:12px; }
+.comic-page { margin:0; width:min(620px,100%); }
+.comic-page img { width:100%; display:block; border-radius:16px; box-shadow:0 8px 26px rgba(40,30,10,.15); }
+.comic-page figcaption { text-align:center; margin-top:8px; color:var(--muted); font-size:.92rem; }
+.slides { display:flex; flex-direction:column; gap:24px; margin-top:8px; }
+.slide-card { background:var(--paper); border:1px solid var(--line); border-radius:18px; padding:16px; box-shadow:0 6px 18px rgba(50,40,20,.06); }
+.slide-top { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px; }
+.pill { background:#e5f2e9; color:var(--green); font-weight:700; font-size:.82rem; padding:3px 10px; border-radius:999px; }
+.slide-title { font-weight:700; font-size:1.05rem; }
+.slide-card img { width:100%; display:block; border-radius:10px; border:1px solid var(--line); }
+.slide-text { font-size:1.08rem; margin:12px 0 10px; }
+.slide-card audio { width:100%; max-width:520px; }
+.qgrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.q { background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:12px 14px; display:flex; gap:10px; }
+.qnum { font-weight:800; color:var(--orange); min-width:24px; }
+.qprompt { font-weight:700; font-size:1.04rem; }
+.opts { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.opt { border:1px solid var(--line); background:#fff; border-radius:8px; padding:3px 10px; font-size:.95rem; }
+.opt.ok { background:#dff4e5; border-color:#83c99b; color:#13522d; font-weight:700; }
+.ans { margin-top:8px; font-size:.95rem; color:#13522d; background:#e9f7ed; border:1px solid #bfe3c9; border-radius:8px; padding:4px 10px; display:inline-block; }
+.ans span { font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; font-weight:800; margin-right:6px; opacity:.7; }
+.wb-list { display:flex; flex-direction:column; align-items:center; gap:24px; margin-top:12px; }
+.wb-page { margin:0; width:min(820px,100%); }
+.wb-page img { width:100%; display:block; border-radius:10px; border:1px solid var(--line); box-shadow:0 6px 18px rgba(50,40,20,.08); }
+.wb-page figcaption { text-align:center; margin-top:6px; color:var(--muted); font-size:.88rem; }
+.callout { background:var(--amber); border:1px solid #f1d3a4; border-radius:14px; padding:14px 18px; margin:18px 0; font-size:.98rem; }
+footer.foot { border-top:1px solid var(--line); padding:24px 0 50px; color:var(--muted); font-size:.92rem; }
+@media (max-width: 760px) { .qgrid { grid-template-columns:1fr; } section.part { padding-top:32px; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">MRJ Grammar · Lesson 20 · All-in-one scroll review</div>
+    <h1>one cat / two cats</h1>
+    <p class="sub">Add <strong>-s</strong> for more than one.</p>
+    <div class="badges">
+      <span class="badge draft">Review draft · not yet approved</span>
+      <span class="badge">15s real-life opener</span>
+      <span class="badge">6-page comic</span>
+      <span class="badge">12-slide audio slideshow</span>
+      <span class="badge">5:33 game show</span>
+      <span class="badge">100 questions + 30-question test</span>
+      <span class="badge">13-page workbook</span>
+    </div>
+  </div>
+</header>
+<nav class="toc" aria-label="Lesson 20 review contents">
+  <div class="wrap">
+    <a href="#opener">1 Opener video</a>
+    <a href="#comic">2 Comic</a>
+    <a href="#slideshow">3 Audio slideshow</a>
+    <a href="#game-show">4 Game show</a>
+    <a href="#questions">5 Questions</a>
+    <a href="#workbook">6 Workbook</a>
+  </div>
+</nav>
+<main class="wrap">
+  <section class="part" id="opener">
+    <div class="kicker">1 · First, watch</div>
+    <h2>Real-life opener</h2>
+    <p class="lead">15-second Google Flow draft with the grammar line spoken clearly: “Two cats drive a car.” English subtitle added in the edit.</p>
+    <div class="video-card">
+      <video controls playsinline preload="metadata" poster="video/opener-poster.jpg">
+        <source src="video/lesson20-opener-flow-v1.mp4" type="video/mp4">
+        Your browser cannot play the video.
+      </video>
+      <div class="video-note">Draft opener v1 · 15.04 s · 1280×720 · 24 fps · sound on · 60 Flow credits</div>
+    </div>
+  </section>
+
+  <section class="part" id="comic">
+    <div class="kicker">2 · Comic</div>
+    <h2>Fifty Cats and One Dog</h2>
+    <p class="lead">One cat → two cats → three cats → ten cats → fifty cats → one dog → zero cats. All 6 pages are shown below in order.</p>
+    <div class="comic-list">
+      <figure class="comic-page" id="comic-1">
+        <img src="comic/web/comic-01.webp?v=20261216v2" alt="Comic page 1: One cat." loading="lazy">
+        <figcaption>Page 1 · One cat.</figcaption>
+      </figure>
+      <figure class="comic-page" id="comic-2">
+        <img src="comic/web/comic-02.webp?v=20261216v2" alt="Comic page 2: Two cats." loading="lazy">
+        <figcaption>Page 2 · Two cats.</figcaption>
+      </figure>
+      <figure class="comic-page" id="comic-3">
+        <img src="comic/web/comic-03.webp?v=20261216v2" alt="Comic page 3: Three cats. Ten cats." loading="lazy">
+        <figcaption>Page 3 · Three cats. Ten cats.</figcaption>
+      </figure>
+      <figure class="comic-page" id="comic-4">
+        <img src="comic/web/comic-04.webp?v=20261216v2" alt="Comic page 4: Fifty cats!" loading="lazy">
+        <figcaption>Page 4 · Fifty cats!</figcaption>
+      </figure>
+      <figure class="comic-page" id="comic-5">
+        <img src="comic/web/comic-05.webp?v=20261216v2" alt="Comic page 5: One dog." loading="lazy">
+        <figcaption>Page 5 · One dog.</figcaption>
+      </figure>
+      <figure class="comic-page" id="comic-6">
+        <img src="comic/web/comic-06.webp?v=20261216v2" alt="Comic page 6: Zero cats." loading="lazy">
+        <figcaption>Page 6 · Zero cats.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="part" id="slideshow">
+    <div class="kicker">3 · Audio slideshow</div>
+    <h2>The rule, one small step at a time</h2>
+    <p class="lead">All 12 slides with the English master text and slide audio. Play each slide’s audio right here. The student player also carries the 15-language subtitle menu.</p>
+    <div class="slides">
+      <article class="slide-card" id="slide-1">
+        <div class="slide-top"><span class="pill">Slide 1 of 12</span><span class="slide-title">one cat / two cats</span></div>
+        <img src="slideshow/img/s01.jpg" alt="Slide 1: one cat / two cats" loading="lazy">
+        <p class="slide-text">Today&#x27;s job: one cat, two cats. Add s for more than one.</p>
+        <audio controls preload="none" src="slideshow/audio/s01.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-2">
+        <div class="slide-top"><span class="pill">Slide 2 of 12</span><span class="slide-title">Start with one.</span></div>
+        <img src="slideshow/img/s02.jpg" alt="Slide 2: Start with one." loading="lazy">
+        <p class="slide-text">Start with one. One cat.</p>
+        <audio controls preload="none" src="slideshow/audio/s02.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-3">
+        <div class="slide-top"><span class="pill">Slide 3 of 12</span><span class="slide-title">More than one.</span></div>
+        <img src="slideshow/img/s03.jpg" alt="Slide 3: More than one." loading="lazy">
+        <p class="slide-text">Now we have more than one. Two cats. Listen to the end: cats.</p>
+        <audio controls preload="none" src="slideshow/audio/s03.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-4">
+        <div class="slide-top"><span class="pill">Slide 4 of 12</span><span class="slide-title">The rule.</span></div>
+        <img src="slideshow/img/s04.jpg" alt="Slide 4: The rule." loading="lazy">
+        <p class="slide-text">The rule is simple. One: no s. Two or more: add s.</p>
+        <audio controls preload="none" src="slideshow/audio/s04.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-5">
+        <div class="slide-top"><span class="pill">Slide 5 of 12</span><span class="slide-title">Three quick examples.</span></div>
+        <img src="slideshow/img/s05.jpg" alt="Slide 5: Three quick examples." loading="lazy">
+        <p class="slide-text">One dog, two dogs. One book, three books. One apple, four apples.</p>
+        <audio controls preload="none" src="slideshow/audio/s05.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-6">
+        <div class="slide-top"><span class="pill">Slide 6 of 12</span><span class="slide-title">Say the line.</span></div>
+        <img src="slideshow/img/s06.jpg" alt="Slide 6: Say the line." loading="lazy">
+        <p class="slide-text">Say the line: Two cats sit on the sofa.</p>
+        <audio controls preload="none" src="slideshow/audio/s06.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-7">
+        <div class="slide-top"><span class="pill">Slide 7 of 12</span><span class="slide-title">Most nouns just add -s.</span></div>
+        <img src="slideshow/img/s07.jpg" alt="Slide 7: Most nouns just add -s." loading="lazy">
+        <p class="slide-text">Most nouns just add s. Cat, cats. Pen, pens. Bag, bags.</p>
+        <audio controls preload="none" src="slideshow/audio/s07.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-8">
+        <div class="slide-top"><span class="pill">Slide 8 of 12</span><span class="slide-title">Be careful.</span></div>
+        <img src="slideshow/img/s08.jpg" alt="Slide 8: Be careful." loading="lazy">
+        <p class="slide-text">Be careful. Two cat is wrong. One cats is wrong. Say two cats. Say one cat.</p>
+        <audio controls preload="none" src="slideshow/audio/s08.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-9">
+        <div class="slide-top"><span class="pill">Slide 9 of 12</span><span class="slide-title">Quick check 1</span></div>
+        <img src="slideshow/img/s09.jpg" alt="Slide 9: Quick check 1" loading="lazy">
+        <p class="slide-text">Quick check. I see two blank. Dog? Or dogs? The answer is dogs.</p>
+        <audio controls preload="none" src="slideshow/audio/s09.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-10">
+        <div class="slide-top"><span class="pill">Slide 10 of 12</span><span class="slide-title">Quick check 2</span></div>
+        <img src="slideshow/img/s10.jpg" alt="Slide 10: Quick check 2" loading="lazy">
+        <p class="slide-text">Quick check. Three blank are on the desk. Book? Or books? The answer is books.</p>
+        <audio controls preload="none" src="slideshow/audio/s10.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-11">
+        <div class="slide-top"><span class="pill">Slide 11 of 12</span><span class="slide-title">Remember.</span></div>
+        <img src="slideshow/img/s11.jpg" alt="Slide 11: Remember." loading="lazy">
+        <p class="slide-text">Remember. One cat. Two cats. Look at the end of the noun.</p>
+        <audio controls preload="none" src="slideshow/audio/s11.mp3">Your browser cannot play this audio.</audio>
+      </article>
+      <article class="slide-card" id="slide-12">
+        <div class="slide-top"><span class="pill">Slide 12 of 12</span><span class="slide-title">Great job!</span></div>
+        <img src="slideshow/img/s12.jpg" alt="Slide 12: Great job!" loading="lazy">
+        <p class="slide-text">Great job. You learned one cat, two cats. Now try Day 1 Walk.</p>
+        <audio controls preload="none" src="slideshow/audio/s12.mp3">Your browser cannot play this audio.</audio>
+      </article>
+    </div>
+  </section>
+
+  <section class="part" id="game-show">
+    <div class="kicker">4 · Game show</div>
+    <h2>Catchphrase: Shout the piece!</h2>
+    <p class="lead">Watch-only show · 5 min 33 s · 8 questions · host, two contestants and audience.</p>
+    <div class="video-card">
+      <video controls playsinline preload="metadata" poster="game-show/show_poster.jpg">
+        <source src="game-show/Lesson20_Catchphrase.mp4" type="video/mp4">
+        Your browser cannot play the show video.
+      </video>
+      <div class="video-note">Game show · 5 min 33 s · watch-only</div>
+    </div>
+  </section>
+
+  <section class="part" id="questions">
+    <div class="kicker">5 · Questions</div>
+    <h2>100 daily questions + 30-question Unit Test</h2>
+    <p class="lead">Every question from the online app is shown below with its correct answer marked, so you can scroll the whole week at once.</p>
+    
+      <section class="day-block" id="day-1">
+        <h3>Day 1 <span>· Walk · 20 questions</span></h3>
+        <div class="qgrid"><div class="q"><div class="qnum">1</div><div class="qbody"><div class="qprompt">One cat, two ____.</div><div class="opts"><span class="opt ok">cats ✓</span><span class="opt">cat</span></div></div></div><div class="q"><div class="qnum">2</div><div class="qbody"><div class="qprompt">One dog, two ____.</div><div class="opts"><span class="opt">dog</span><span class="opt ok">dogs ✓</span></div></div></div><div class="q"><div class="qnum">3</div><div class="qbody"><div class="qprompt">One book, two ____.</div><div class="opts"><span class="opt ok">books ✓</span><span class="opt">book</span></div></div></div><div class="q"><div class="qnum">4</div><div class="qbody"><div class="qprompt">One pen, two ____.</div><div class="opts"><span class="opt">pen</span><span class="opt ok">pens ✓</span></div></div></div><div class="q"><div class="qnum">5</div><div class="qbody"><div class="qprompt">One bag, two ____.</div><div class="opts"><span class="opt ok">bags ✓</span><span class="opt">bag</span></div></div></div><div class="q"><div class="qnum">6</div><div class="qbody"><div class="qprompt">One apple, two ____.</div><div class="opts"><span class="opt ok">apples ✓</span><span class="opt">apple</span></div></div></div><div class="q"><div class="qnum">7</div><div class="qbody"><div class="qprompt">One car, two ____.</div><div class="opts"><span class="opt">car</span><span class="opt ok">cars ✓</span></div></div></div><div class="q"><div class="qnum">8</div><div class="qbody"><div class="qprompt">One cup, two ____.</div><div class="opts"><span class="opt">cup</span><span class="opt ok">cups ✓</span></div></div></div><div class="q"><div class="qnum">9</div><div class="qbody"><div class="qprompt">One hat, two ____.</div><div class="opts"><span class="opt ok">hats ✓</span><span class="opt">hat</span></div></div></div><div class="q"><div class="qnum">10</div><div class="qbody"><div class="qprompt">One bird, two ____.</div><div class="opts"><span class="opt ok">birds ✓</span><span class="opt">bird</span></div></div></div><div class="q"><div class="qnum">11</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt ok">trees ✓</span><span class="opt">tree</span></div></div></div><div class="q"><div class="qnum">12</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt">flower</span><span class="opt ok">flowers ✓</span></div></div></div><div class="q"><div class="qnum">13</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt">table</span><span class="opt ok">tables ✓</span></div></div></div><div class="q"><div class="qnum">14</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt">chair</span><span class="opt ok">chairs ✓</span></div></div></div><div class="q"><div class="qnum">15</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt">friend</span><span class="opt ok">friends ✓</span></div></div></div><div class="q"><div class="qnum">16</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt ok">teachers ✓</span><span class="opt">teacher</span></div></div></div><div class="q"><div class="qnum">17</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt ok">students ✓</span><span class="opt">student</span></div></div></div><div class="q"><div class="qnum">18</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt">boy</span><span class="opt ok">boys ✓</span></div></div></div><div class="q"><div class="qnum">19</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt">girl</span><span class="opt ok">girls ✓</span></div></div></div><div class="q"><div class="qnum">20</div><div class="qbody"><div class="qprompt">I see two ____.</div><div class="opts"><span class="opt">toy</span><span class="opt ok">toys ✓</span></div></div></div></div>
+      </section>
+      <section class="day-block" id="day-2">
+        <h3>Day 2 <span>· Run · 20 questions</span></h3>
+        <div class="qgrid"><div class="q"><div class="qnum">1</div><div class="qbody"><div class="qprompt">One book, two ____. (book)</div><div class="ans"><span>Answer</span> books</div></div></div><div class="q"><div class="qnum">2</div><div class="qbody"><div class="qprompt">One pen, three ____. (pen)</div><div class="ans"><span>Answer</span> pens</div></div></div><div class="q"><div class="qnum">3</div><div class="qbody"><div class="qprompt">One pencil, four ____. (pencil)</div><div class="ans"><span>Answer</span> pencils</div></div></div><div class="q"><div class="qnum">4</div><div class="qbody"><div class="qprompt">One bag, five ____. (bag)</div><div class="ans"><span>Answer</span> bags</div></div></div><div class="q"><div class="qnum">5</div><div class="qbody"><div class="qprompt">One apple, six ____. (apple)</div><div class="ans"><span>Answer</span> apples</div></div></div><div class="q"><div class="qnum">6</div><div class="qbody"><div class="qprompt">One banana, two ____. (banana)</div><div class="ans"><span>Answer</span> bananas</div></div></div><div class="q"><div class="qnum">7</div><div class="qbody"><div class="qprompt">One orange, three ____. (orange)</div><div class="ans"><span>Answer</span> oranges</div></div></div><div class="q"><div class="qnum">8</div><div class="qbody"><div class="qprompt">One car, four ____. (car)</div><div class="ans"><span>Answer</span> cars</div></div></div><div class="q"><div class="qnum">9</div><div class="qbody"><div class="qprompt">One cup, five ____. (cup)</div><div class="ans"><span>Answer</span> cups</div></div></div><div class="q"><div class="qnum">10</div><div class="qbody"><div class="qprompt">One hat, six ____. (hat)</div><div class="ans"><span>Answer</span> hats</div></div></div><div class="q"><div class="qnum">11</div><div class="qbody"><div class="qprompt">One bird, two ____. (bird)</div><div class="ans"><span>Answer</span> birds</div></div></div><div class="q"><div class="qnum">12</div><div class="qbody"><div class="qprompt">One tree, three ____. (tree)</div><div class="ans"><span>Answer</span> trees</div></div></div><div class="q"><div class="qnum">13</div><div class="qbody"><div class="qprompt">One flower, four ____. (flower)</div><div class="ans"><span>Answer</span> flowers</div></div></div><div class="q"><div class="qnum">14</div><div class="qbody"><div class="qprompt">One table, five ____. (table)</div><div class="ans"><span>Answer</span> tables</div></div></div><div class="q"><div class="qnum">15</div><div class="qbody"><div class="qprompt">One chair, six ____. (chair)</div><div class="ans"><span>Answer</span> chairs</div></div></div><div class="q"><div class="qnum">16</div><div class="qbody"><div class="qprompt">One friend, two ____. (friend)</div><div class="ans"><span>Answer</span> friends</div></div></div><div class="q"><div class="qnum">17</div><div class="qbody"><div class="qprompt">One teacher, three ____. (teacher)</div><div class="ans"><span>Answer</span> teachers</div></div></div><div class="q"><div class="qnum">18</div><div class="qbody"><div class="qprompt">One student, four ____. (student)</div><div class="ans"><span>Answer</span> students</div></div></div><div class="q"><div class="qnum">19</div><div class="qbody"><div class="qprompt">One boy, five ____. (boy)</div><div class="ans"><span>Answer</span> boys</div></div></div><div class="q"><div class="qnum">20</div><div class="qbody"><div class="qprompt">One girl, six ____. (girl)</div><div class="ans"><span>Answer</span> girls</div></div></div></div>
+      </section>
+      <section class="day-block" id="day-3">
+        <h3>Day 3 <span>· Jump · 20 questions</span></h3>
+        <div class="qgrid"><div class="q"><div class="qnum">1</div><div class="qbody"><div class="qprompt">I see four ____ on the table. (apple)</div><div class="ans"><span>Answer</span> apples</div></div></div><div class="q"><div class="qnum">2</div><div class="qbody"><div class="qprompt">Three ____ sit on the sofa. (cat)</div><div class="ans"><span>Answer</span> cats</div></div></div><div class="q"><div class="qnum">3</div><div class="qbody"><div class="qprompt">Two ____ run in the park. (dog)</div><div class="ans"><span>Answer</span> dogs</div></div></div><div class="q"><div class="qnum">4</div><div class="qbody"><div class="qprompt">Five ____ are on the desk. (book)</div><div class="ans"><span>Answer</span> books</div></div></div><div class="q"><div class="qnum">5</div><div class="qbody"><div class="qprompt">I have three ____ in my bag. (pen)</div><div class="ans"><span>Answer</span> pens</div></div></div><div class="q"><div class="qnum">6</div><div class="qbody"><div class="qprompt">She has two ____ in her hand. (pencil)</div><div class="ans"><span>Answer</span> pencils</div></div></div><div class="q"><div class="qnum">7</div><div class="qbody"><div class="qprompt">Four ____ are in the basket. (banana)</div><div class="ans"><span>Answer</span> bananas</div></div></div><div class="q"><div class="qnum">8</div><div class="qbody"><div class="qprompt">We have six ____ in the fridge. (orange)</div><div class="ans"><span>Answer</span> oranges</div></div></div><div class="q"><div class="qnum">9</div><div class="qbody"><div class="qprompt">Two ____ stop at the school. (car)</div><div class="ans"><span>Answer</span> cars</div></div></div><div class="q"><div class="qnum">10</div><div class="qbody"><div class="qprompt">Three ____ are on the shelf. (cup)</div><div class="ans"><span>Answer</span> cups</div></div></div><div class="q"><div class="qnum">11</div><div class="qbody"><div class="qprompt">The ____ are on the bed. (hat)</div><div class="ans"><span>Answer</span> hats</div></div></div><div class="q"><div class="qnum">12</div><div class="qbody"><div class="qprompt">Five ____ sing in the tree. (bird)</div><div class="ans"><span>Answer</span> birds</div></div></div><div class="q"><div class="qnum">13</div><div class="qbody"><div class="qprompt">Many ____ grow in the garden. (tree)</div><div class="ans"><span>Answer</span> trees</div></div></div><div class="q"><div class="qnum">14</div><div class="qbody"><div class="qprompt">Four ____ are in the vase. (flower)</div><div class="ans"><span>Answer</span> flowers</div></div></div><div class="q"><div class="qnum">15</div><div class="qbody"><div class="qprompt">There are two ____ in the kitchen. (table)</div><div class="ans"><span>Answer</span> tables</div></div></div><div class="q"><div class="qnum">16</div><div class="qbody"><div class="qprompt">There are six ____ in the room. (chair)</div><div class="ans"><span>Answer</span> chairs</div></div></div><div class="q"><div class="qnum">17</div><div class="qbody"><div class="qprompt">I play with two ____ after school. (friend)</div><div class="ans"><span>Answer</span> friends</div></div></div><div class="q"><div class="qnum">18</div><div class="qbody"><div class="qprompt">The ____ read the books. (teacher)</div><div class="ans"><span>Answer</span> teachers</div></div></div><div class="q"><div class="qnum">19</div><div class="qbody"><div class="qprompt">Ten ____ are in the classroom. (student)</div><div class="ans"><span>Answer</span> students</div></div></div><div class="q"><div class="qnum">20</div><div class="qbody"><div class="qprompt">Three ____ play soccer. (boy)</div><div class="ans"><span>Answer</span> boys</div></div></div></div>
+      </section>
+      <section class="day-block" id="day-4">
+        <h3>Day 4 <span>· Fly · 20 questions</span></h3>
+        <div class="qgrid"><div class="q"><div class="qnum">1</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt">three cat</span><span class="opt ok">three cats ✓</span></div></div></div><div class="q"><div class="qnum">2</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">two dogs ✓</span><span class="opt">two dog</span></div></div></div><div class="q"><div class="qnum">3</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt">three book</span><span class="opt ok">three books ✓</span></div></div></div><div class="q"><div class="qnum">4</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt">two pen</span><span class="opt ok">two pens ✓</span></div></div></div><div class="q"><div class="qnum">5</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">three bags ✓</span><span class="opt">three bag</span></div></div></div><div class="q"><div class="qnum">6</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">two apples ✓</span><span class="opt">two apple</span></div></div></div><div class="q"><div class="qnum">7</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">three cars ✓</span><span class="opt">three car</span></div></div></div><div class="q"><div class="qnum">8</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">two cups ✓</span><span class="opt">two cup</span></div></div></div><div class="q"><div class="qnum">9</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">three hats ✓</span><span class="opt">three hat</span></div></div></div><div class="q"><div class="qnum">10</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">two birds ✓</span><span class="opt">two bird</span></div></div></div><div class="q"><div class="qnum">11</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">three trees ✓</span><span class="opt">three tree</span></div></div></div><div class="q"><div class="qnum">12</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">two flowers ✓</span><span class="opt">two flower</span></div></div></div><div class="q"><div class="qnum">13</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt">three table</span><span class="opt ok">three tables ✓</span></div></div></div><div class="q"><div class="qnum">14</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt">two chair</span><span class="opt ok">two chairs ✓</span></div></div></div><div class="q"><div class="qnum">15</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt">three friend</span><span class="opt ok">three friends ✓</span></div></div></div><div class="q"><div class="qnum">16</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt">two teacher</span><span class="opt ok">two teachers ✓</span></div></div></div><div class="q"><div class="qnum">17</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">three students ✓</span><span class="opt">three student</span></div></div></div><div class="q"><div class="qnum">18</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">two boys ✓</span><span class="opt">two boy</span></div></div></div><div class="q"><div class="qnum">19</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt ok">three girls ✓</span><span class="opt">three girl</span></div></div></div><div class="q"><div class="qnum">20</div><div class="qbody"><div class="qprompt">Which is correct?</div><div class="opts"><span class="opt">two toy</span><span class="opt ok">two toys ✓</span></div></div></div></div>
+      </section>
+      <section class="day-block" id="day-5">
+        <h3>Day 5 <span>· Write · 20 questions</span></h3>
+        <div class="qgrid"><div class="q"><div class="qnum">1</div><div class="qbody"><div class="qprompt">A: How many cups?   B: Three ____. (cup)</div><div class="ans"><span>Answer</span> cups</div></div></div><div class="q"><div class="qnum">2</div><div class="qbody"><div class="qprompt">A: How many bags?   B: Four ____. (bag)</div><div class="ans"><span>Answer</span> bags</div></div></div><div class="q"><div class="qnum">3</div><div class="qbody"><div class="qprompt">A: What do you see?   B: I see six ____. (bird)</div><div class="ans"><span>Answer</span> birds</div></div></div><div class="q"><div class="qnum">4</div><div class="qbody"><div class="qprompt">A: How many apples?   B: Two ____. (apple)</div><div class="ans"><span>Answer</span> apples</div></div></div><div class="q"><div class="qnum">5</div><div class="qbody"><div class="qprompt">A: How many cats?   B: Five ____. (cat)</div><div class="ans"><span>Answer</span> cats</div></div></div><div class="q"><div class="qnum">6</div><div class="qbody"><div class="qprompt">A: How many books?   B: Three ____. (book)</div><div class="ans"><span>Answer</span> books</div></div></div><div class="q"><div class="qnum">7</div><div class="qbody"><div class="qprompt">A: What are those?   B: They are ____. (car)</div><div class="ans"><span>Answer</span> cars</div></div></div><div class="q"><div class="qnum">8</div><div class="qbody"><div class="qprompt">A: How many pens?   B: Six ____. (pen)</div><div class="ans"><span>Answer</span> pens</div></div></div><div class="q"><div class="qnum">9</div><div class="qbody"><div class="qprompt">A: How many boys?   B: Four ____. (boy)</div><div class="ans"><span>Answer</span> boys</div></div></div><div class="q"><div class="qnum">10</div><div class="qbody"><div class="qprompt">A: What do you have?   B: I have two ____. (hat)</div><div class="ans"><span>Answer</span> hats</div></div></div><div class="q"><div class="qnum">11</div><div class="qbody"><div class="qprompt">two / cat / sit / on the sofa</div><div class="ans"><span>Answer</span> Two cats sit on the sofa.</div></div></div><div class="q"><div class="qnum">12</div><div class="qbody"><div class="qprompt">three / dog / run / in the park</div><div class="ans"><span>Answer</span> Three dogs run in the park.</div></div></div><div class="q"><div class="qnum">13</div><div class="qbody"><div class="qprompt">four / book / are / on the desk</div><div class="ans"><span>Answer</span> Four books are on the desk.</div></div></div><div class="q"><div class="qnum">14</div><div class="qbody"><div class="qprompt">five / apple / are / in the bag</div><div class="ans"><span>Answer</span> Five apples are in the bag.</div></div></div><div class="q"><div class="qnum">15</div><div class="qbody"><div class="qprompt">two / bird / fly / in the sky</div><div class="ans"><span>Answer</span> Two birds fly in the sky.</div></div></div><div class="q"><div class="qnum">16</div><div class="qbody"><div class="qprompt">three / girl / sing / a song</div><div class="ans"><span>Answer</span> Three girls sing a song.</div></div></div><div class="q"><div class="qnum">17</div><div class="qbody"><div class="qprompt">four / boy / play / a game</div><div class="ans"><span>Answer</span> Four boys play a game.</div></div></div><div class="q"><div class="qnum">18</div><div class="qbody"><div class="qprompt">six / flower / are / in the cup</div><div class="ans"><span>Answer</span> Six flowers are in the cup.</div></div></div><div class="q"><div class="qnum">19</div><div class="qbody"><div class="qprompt">two / toy / are / in the box</div><div class="ans"><span>Answer</span> Two toys are in the box.</div></div></div><div class="q"><div class="qnum">20</div><div class="qbody"><div class="qprompt">three / car / stop / at the school</div><div class="ans"><span>Answer</span> Three cars stop at the school.</div></div></div></div>
+      </section>
+      <section class="day-block" id="unit-test">
+        <h3>Unit Test <span>· 30 questions</span></h3>
+        <div class="qgrid"><div class="q"><div class="qnum">1</div><div class="qbody"><div class="qprompt">I see three ____.</div><div class="opts"><span class="opt ok">cats ✓</span><span class="opt">cat</span></div></div></div><div class="q"><div class="qnum">2</div><div class="qbody"><div class="qprompt">One ____ is on the desk.</div><div class="opts"><span class="opt">books</span><span class="opt ok">book ✓</span></div></div></div><div class="q"><div class="qnum">3</div><div class="qbody"><div class="qprompt">She has two ____.</div><div class="opts"><span class="opt ok">pens ✓</span><span class="opt">pen</span></div></div></div><div class="q"><div class="qnum">4</div><div class="qbody"><div class="qprompt">Four ____ are in the basket.</div><div class="opts"><span class="opt ok">apples ✓</span><span class="opt">apple</span></div></div></div><div class="q"><div class="qnum">5</div><div class="qbody"><div class="qprompt">Two ____ run in the yard.</div><div class="opts"><span class="opt ok">dogs ✓</span><span class="opt">dog</span></div></div></div><div class="q"><div class="qnum">6</div><div class="qbody"><div class="qprompt">I have five ____ on my shelf.</div><div class="opts"><span class="opt">book</span><span class="opt ok">books ✓</span></div></div></div><div class="q"><div class="qnum">7</div><div class="qbody"><div class="qprompt">Three ____ fly in the sky.</div><div class="opts"><span class="opt">bird</span><span class="opt ok">birds ✓</span></div></div></div><div class="q"><div class="qnum">8</div><div class="qbody"><div class="qprompt">We see six ____ in the tree.</div><div class="opts"><span class="opt ok">cats ✓</span><span class="opt">cat</span></div></div></div><div class="q"><div class="qnum">9</div><div class="qbody"><div class="qprompt">One ____ is in my bag.</div><div class="opts"><span class="opt ok">pencil ✓</span><span class="opt">pencils</span></div></div></div><div class="q"><div class="qnum">10</div><div class="qbody"><div class="qprompt">There are two ____ on the table.</div><div class="opts"><span class="opt">cup</span><span class="opt ok">cups ✓</span></div></div></div><div class="q"><div class="qnum">11</div><div class="qbody"><div class="qprompt">Two ____ eat pizza. (cat)</div><div class="ans"><span>Answer</span> cats</div></div></div><div class="q"><div class="qnum">12</div><div class="qbody"><div class="qprompt">Three ____ are in the bag. (book)</div><div class="ans"><span>Answer</span> books</div></div></div><div class="q"><div class="qnum">13</div><div class="qbody"><div class="qprompt">Five ____ play with a ball. (dog)</div><div class="ans"><span>Answer</span> dogs</div></div></div><div class="q"><div class="qnum">14</div><div class="qbody"><div class="qprompt">Four ____ are on the tree. (bird)</div><div class="ans"><span>Answer</span> birds</div></div></div><div class="q"><div class="qnum">15</div><div class="qbody"><div class="qprompt">Six ____ are in the box. (toy)</div><div class="ans"><span>Answer</span> toys</div></div></div><div class="q"><div class="qnum">16</div><div class="qbody"><div class="qprompt">Two ____ sit on the chair. (boy)</div><div class="ans"><span>Answer</span> boys</div></div></div><div class="q"><div class="qnum">17</div><div class="qbody"><div class="qprompt">Three ____ have pencils. (student)</div><div class="ans"><span>Answer</span> students</div></div></div><div class="q"><div class="qnum">18</div><div class="qbody"><div class="qprompt">Four ____ are on the plate. (apple)</div><div class="ans"><span>Answer</span> apples</div></div></div><div class="q"><div class="qnum">19</div><div class="qbody"><div class="qprompt">Five ____ are in the vase. (flower)</div><div class="ans"><span>Answer</span> flowers</div></div></div><div class="q"><div class="qnum">20</div><div class="qbody"><div class="qprompt">Two ____ are in the garage. (car)</div><div class="ans"><span>Answer</span> cars</div></div></div><div class="q"><div class="qnum">21</div><div class="qbody"><div class="qprompt">Choose the correct sentence.</div><div class="opts"><span class="opt">Two cat play.</span><span class="opt ok">Two cats play. ✓</span></div></div></div><div class="q"><div class="qnum">22</div><div class="qbody"><div class="qprompt">Choose the correct sentence.</div><div class="opts"><span class="opt ok">I see three dogs. ✓</span><span class="opt">I see three dog.</span></div></div></div><div class="q"><div class="qnum">23</div><div class="qbody"><div class="qprompt">Choose the correct sentence.</div><div class="opts"><span class="opt ok">One book is red. ✓</span><span class="opt">One books is red.</span></div></div></div><div class="q"><div class="qnum">24</div><div class="qbody"><div class="qprompt">Choose the correct sentence.</div><div class="opts"><span class="opt">Four apple are green.</span><span class="opt ok">Four apples are green. ✓</span></div></div></div><div class="q"><div class="qnum">25</div><div class="qbody"><div class="qprompt">Choose the correct sentence.</div><div class="opts"><span class="opt">Two bird fly.</span><span class="opt ok">Two birds fly. ✓</span></div></div></div><div class="q"><div class="qnum">26</div><div class="qbody"><div class="qprompt">two / cat / sleep / on the bed</div><div class="ans"><span>Answer</span> Two cats sleep on the bed.</div></div></div><div class="q"><div class="qnum">27</div><div class="qbody"><div class="qprompt">three / boy / kick / the ball</div><div class="ans"><span>Answer</span> Three boys kick the ball.</div></div></div><div class="q"><div class="qnum">28</div><div class="qbody"><div class="qprompt">four / girl / read / a book</div><div class="ans"><span>Answer</span> Four girls read a book.</div></div></div><div class="q"><div class="qnum">29</div><div class="qbody"><div class="qprompt">five / dog / run / in the park</div><div class="ans"><span>Answer</span> Five dogs run in the park.</div></div></div><div class="q"><div class="qnum">30</div><div class="qbody"><div class="qprompt">two / apple / are / on the plate</div><div class="ans"><span>Answer</span> Two apples are on the plate.</div></div></div></div>
+      </section>
+  </section>
+
+  <section class="part" id="workbook">
+    <div class="kicker">6 · Workbook</div>
+    <h2>Workbook · 13 pages</h2>
+    <p class="lead">Teacher and parent print copy. All pages are shown below in order.</p>
+    <div class="wb-list">
+      <figure class="wb-page" id="wb-1">
+        <img src="workbook/web/page-01.webp" alt="Workbook page 1" loading="lazy">
+        <figcaption>Workbook page 1 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-2">
+        <img src="workbook/web/page-02.webp" alt="Workbook page 2" loading="lazy">
+        <figcaption>Workbook page 2 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-3">
+        <img src="workbook/web/page-03.webp" alt="Workbook page 3" loading="lazy">
+        <figcaption>Workbook page 3 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-4">
+        <img src="workbook/web/page-04.webp" alt="Workbook page 4" loading="lazy">
+        <figcaption>Workbook page 4 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-5">
+        <img src="workbook/web/page-05.webp" alt="Workbook page 5" loading="lazy">
+        <figcaption>Workbook page 5 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-6">
+        <img src="workbook/web/page-06.webp" alt="Workbook page 6" loading="lazy">
+        <figcaption>Workbook page 6 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-7">
+        <img src="workbook/web/page-07.webp" alt="Workbook page 7" loading="lazy">
+        <figcaption>Workbook page 7 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-8">
+        <img src="workbook/web/page-08.webp" alt="Workbook page 8" loading="lazy">
+        <figcaption>Workbook page 8 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-9">
+        <img src="workbook/web/page-09.webp" alt="Workbook page 9" loading="lazy">
+        <figcaption>Workbook page 9 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-10">
+        <img src="workbook/web/page-10.webp" alt="Workbook page 10" loading="lazy">
+        <figcaption>Workbook page 10 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-11">
+        <img src="workbook/web/page-11.webp" alt="Workbook page 11" loading="lazy">
+        <figcaption>Workbook page 11 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-12">
+        <img src="workbook/web/page-12.webp" alt="Workbook page 12" loading="lazy">
+        <figcaption>Workbook page 12 of 13</figcaption>
+      </figure>
+      <figure class="wb-page" id="wb-13">
+        <img src="workbook/web/page-13.webp" alt="Workbook page 13" loading="lazy">
+        <figcaption>Workbook page 13 of 13</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap"><strong>MRJ Grammar · Lesson 20 · one cat / two cats</strong> · all-in-one review draft, 18 Dec 2026. Not yet approved for the student rollout.</div>
+</footer>
+</body>
+</html>
