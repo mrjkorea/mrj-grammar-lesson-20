@@ -1,0 +1,78 @@
+{
+  "voices": {
+    "female": {
+      "id": "7d8934cbaf5a480db7023a7dfb6c8bea",
+      "name": "POLO",
+      "note": "Young American woman, bright, warm and animated teacher voice."
+    },
+    "male": {
+      "id": "2d3034bc66024ce3aaf6aac610aa3f7f",
+      "name": "Dynamic Male Storyteller",
+      "note": "American man, dynamic, expressive and friendly storyteller."
+    }
+  },
+  "model": "s2.1-pro-free",
+  "speed": 0.97,
+  "slides": [
+    {
+      "n": 1,
+      "voice": "female",
+      "tts": "[warm, excited, clear] In this lesson, we're learning about plurals. [bright, friendly] A plural means more than one."
+    },
+    {
+      "n": 2,
+      "voice": "male",
+      "tts": "[curious, friendly] We start with one thing. [warm, clear] One cat. One dog. One book."
+    },
+    {
+      "n": 3,
+      "voice": "female",
+      "tts": "[excited, bright] When there is more than one, we add the letter s. [playful, clear] Two cats. Three dogs. Four books."
+    },
+    {
+      "n": 4,
+      "voice": "male",
+      "tts": "[clear, confident] Here is the rule. [friendly, deliberate] One: no s. [enthusiastic] Two or more: add s."
+    },
+    {
+      "n": 5,
+      "voice": "female",
+      "tts": "[curious, clear] The ending tells us if there is one or more than one. [bright] One cat. Two cats. [excited] The letter s at the end means more than one."
+    },
+    {
+      "n": 6,
+      "voice": "male",
+      "tts": "[friendly, clear] The noun stays the same. Only the ending changes. [bright] Cat becomes cats. Pen becomes pens. Bag becomes bags."
+    },
+    {
+      "n": 7,
+      "voice": "female",
+      "tts": "[playful, careful] Watch out for two common mistakes. [serious, clear] Two cat is wrong because there is no s. [emphatic] One cats is wrong because there is an extra s. [bright, happy] Two cats and one cat are correct."
+    },
+    {
+      "n": 8,
+      "voice": "male",
+      "tts": "[excited, curious] Plurals are all around us. [bright] Two shoes. Four apples. Three flowers. Five books. [warm] Each one ends with an s, because there is more than one."
+    },
+    {
+      "n": 9,
+      "voice": "female",
+      "tts": "[curious, playful] Quick check one. [clear] I see two... dog, or dogs? [excited, confident] Dogs is correct, because there are two."
+    },
+    {
+      "n": 10,
+      "voice": "male",
+      "tts": "[curious, friendly] Quick check two. [clear] Three... book, or books? [excited, confident] Books is correct, because three is more than one."
+    },
+    {
+      "n": 11,
+      "voice": "female",
+      "tts": "[warm, clear] Remember the ending. [bright] One cat has no s. Two cats ends with s. [excited] The ending is the clue."
+    },
+    {
+      "n": 12,
+      "voice": "male",
+      "tts": "[proud, excited] You learned plurals! [warm] One cat, two cats. One dog, two dogs. [bright, clear] Add the letter s for more than one. [enthusiastic] Next stop: Day 1, Walk."
+    }
+  ]
+}

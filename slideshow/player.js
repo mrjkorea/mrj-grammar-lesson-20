@@ -104,6 +104,9 @@
     if (!s) return;
     shot.src = s.img;
     shot.alt = s.title[lang] || s.title.en || "";
+    shot.classList.remove("slide-in");
+    void shot.offsetWidth;
+    shot.classList.add("slide-in");
     cTitle.textContent = s.title[lang] || s.title.en || "";
     cText.textContent = s.text[lang] || s.text.en || "";
     caption.dir = lang === "ar" ? "rtl" : "ltr";

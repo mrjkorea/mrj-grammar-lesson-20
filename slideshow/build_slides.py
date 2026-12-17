@@ -14,6 +14,7 @@ TRANS_PATH = os.path.join(BASE, "translations.json")
 URL = "https://essay-rewrite.canadianvegetarian.workers.dev/rewrite"
 TOKEN = "mrj-essay-2026"
 LANGS = ["en", "ko", "zh-Hans", "ja", "es", "hi", "de", "vi", "pt-BR", "id", "fr", "ar", "tr", "it", "pl"]
+AUDIO_VER = "20261218v2"
 
 
 def translate_chunk(lang, texts, tries=4):
@@ -51,9 +52,14 @@ def main():
     cache = {}
     if os.path.exists(TRANS_PATH):
         try:
-            cache = json.load(open(TRANS_PATH, encoding="utf-8"))
+            loaded = json.load(open(TRANS_PATH, encoding="utf-8"))
+            if isinstance(loaded, dict) and loaded.get("_en") == strings:
+                cache = loaded
+            else:
+                print("script changed; rebuilding translations")
         except Exception:
             cache = {}
+    cache["_en"] = strings
 
     for lang in LANGS:
         if lang == "en":
@@ -81,7 +87,7 @@ def main():
         out["ui"][lang] = ui
         for i, s in enumerate(SRC["slides"]):
             if len(out["slides"]) <= i:
-                out["slides"].append({"img": s["img"], "audio": "audio/s%02d.mp3?v=20261216slow1" % (i + 1),
+                out["slides"].append({"img": s["img"], "audio": "audio/s%02d.mp3?v=%s" % (i + 1, AUDIO_VER),
                                       "title": {}, "text": {}})
             out["slides"][i]["title"][lang] = vals[1 + i]
             out["slides"][i]["text"][lang] = vals[1 + n + i]
