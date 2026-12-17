@@ -68,11 +68,11 @@ q_html.append(f'''
       </section>''')
 
 wb_html = []
-for i in range(1, 14):
+for i in range(1, 18):
     wb_html.append(f'''
       <figure class="wb-page" id="wb-{i}">
         <img src="workbook/web/page-{i:02d}.webp" alt="Workbook page {i}" loading="lazy">
-        <figcaption>Workbook page {i} of 13</figcaption>
+        <figcaption>Workbook page {i} of 17</figcaption>
       </figure>''')
 
 html_doc = f'''<!doctype html>
@@ -156,9 +156,9 @@ footer.foot {{ border-top:1px solid var(--line); padding:24px 0 50px; color:var(
       <span class="badge">15s real-life opener</span>
       <span class="badge">6-page comic</span>
       <span class="badge">12-slide audio slideshow</span>
-      <span class="badge">5:33 game show</span>
+      <span class="badge">4:37 game show</span>
       <span class="badge">100 questions + 30-question test</span>
-      <span class="badge">13-page workbook</span>
+      <span class="badge">17-page workbook</span>
     </div>
   </div>
 </header>
@@ -204,14 +204,14 @@ footer.foot {{ border-top:1px solid var(--line); padding:24px 0 50px; color:var(
 
   <section class="part" id="game-show">
     <div class="kicker">4 · Game show</div>
-    <h2>Catchphrase: Shout the piece!</h2>
-    <p class="lead">Watch-only show · 5 min 33 s · 8 questions · host, two contestants and audience.</p>
+    <h2>Catchphrase: Shout the answer!</h2>
+    <p class="lead">Watch-only show · 4 min 37 s · 8 questions · host, two contestants and audience. Reactions after every answer; no constant music bed.</p>
     <div class="video-card">
       <video controls playsinline preload="metadata" poster="game-show/show_poster.jpg">
         <source src="game-show/Lesson20_Catchphrase.mp4" type="video/mp4">
         Your browser cannot play the show video.
       </video>
-      <div class="video-note">Game show · 5 min 33 s · watch-only</div>
+      <div class="video-note">Game show · 4 min 37 s · watch-only</div>
     </div>
   </section>
 
@@ -224,7 +224,7 @@ footer.foot {{ border-top:1px solid var(--line); padding:24px 0 50px; color:var(
 
   <section class="part" id="workbook">
     <div class="kicker">6 · Workbook</div>
-    <h2>Workbook · 13 pages</h2>
+    <h2>Workbook · 17 pages</h2>
     <p class="lead">Teacher and parent print copy. All pages are shown below in order.</p>
     <div class="wb-list">{"".join(wb_html)}
     </div>

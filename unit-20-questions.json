@@ -1,8 +1,8 @@
 {
   "unit": 20,
   "title": "one cat / two cats",
-  "subtitle": "Add -s for more than one",
-  "lessonJob": "plural -s",
+  "subtitle": "Plural nouns: add -s, -es, or change the word",
+  "lessonJob": "plural nouns (GOLD book unit: plural forms)",
   "days": {
     "1": [
       {
@@ -11,13 +11,14 @@
         "section": "Walk",
         "number": 1,
         "type": "mc",
-        "prompt": "One cat, two ____.",
+        "prompt": "Which word is the correct plural of house?",
         "options": [
-          "cats",
-          "cat"
+          "houses",
+          "housese"
         ],
-        "answer": "cats",
-        "rule": "plural -s"
+        "answer": "houses",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A2"
       },
       {
         "id": "u20-d1-q02",
@@ -25,13 +26,14 @@
         "section": "Walk",
         "number": 2,
         "type": "mc",
-        "prompt": "One dog, two ____.",
+        "prompt": "Which word is the correct plural of glass?",
         "options": [
-          "dog",
-          "dogs"
+          "glass",
+          "glasses"
         ],
-        "answer": "dogs",
-        "rule": "plural -s"
+        "answer": "glasses",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A3"
       },
       {
         "id": "u20-d1-q03",
@@ -39,13 +41,14 @@
         "section": "Walk",
         "number": 3,
         "type": "mc",
-        "prompt": "One book, two ____.",
+        "prompt": "Which word is the correct plural of building?",
         "options": [
-          "books",
-          "book"
+          "buildings",
+          "buildinges"
         ],
-        "answer": "books",
-        "rule": "plural -s"
+        "answer": "buildings",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A4"
       },
       {
         "id": "u20-d1-q04",
@@ -53,13 +56,14 @@
         "section": "Walk",
         "number": 4,
         "type": "mc",
-        "prompt": "One pen, two ____.",
+        "prompt": "Which word is the correct plural of dish?",
         "options": [
-          "pen",
-          "pens"
+          "dishs",
+          "dishes"
         ],
-        "answer": "pens",
-        "rule": "plural -s"
+        "answer": "dishes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A5"
       },
       {
         "id": "u20-d1-q05",
@@ -67,13 +71,14 @@
         "section": "Walk",
         "number": 5,
         "type": "mc",
-        "prompt": "One bag, two ____.",
+        "prompt": "Which word is the correct plural of cap?",
         "options": [
-          "bags",
-          "bag"
+          "caps",
+          "capes"
         ],
-        "answer": "bags",
-        "rule": "plural -s"
+        "answer": "caps",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A6"
       },
       {
         "id": "u20-d1-q06",
@@ -81,13 +86,14 @@
         "section": "Walk",
         "number": 6,
         "type": "mc",
-        "prompt": "One apple, two ____.",
+        "prompt": "Which word is the correct plural of bus?",
         "options": [
-          "apples",
-          "apple"
+          "buss",
+          "buses"
         ],
-        "answer": "apples",
-        "rule": "plural -s"
+        "answer": "buses",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A7"
       },
       {
         "id": "u20-d1-q07",
@@ -95,13 +101,14 @@
         "section": "Walk",
         "number": 7,
         "type": "mc",
-        "prompt": "One car, two ____.",
+        "prompt": "Which word is the correct plural of potato?",
         "options": [
-          "car",
-          "cars"
+          "potatos",
+          "potatoes"
         ],
-        "answer": "cars",
-        "rule": "plural -s"
+        "answer": "potatoes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A8"
       },
       {
         "id": "u20-d1-q08",
@@ -109,13 +116,14 @@
         "section": "Walk",
         "number": 8,
         "type": "mc",
-        "prompt": "One cup, two ____.",
+        "prompt": "Which word is the correct plural of fox?",
         "options": [
-          "cup",
-          "cups"
+          "foxs",
+          "foxes"
         ],
-        "answer": "cups",
-        "rule": "plural -s"
+        "answer": "foxes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A9"
       },
       {
         "id": "u20-d1-q09",
@@ -123,13 +131,14 @@
         "section": "Walk",
         "number": 9,
         "type": "mc",
-        "prompt": "One hat, two ____.",
+        "prompt": "Which word is the correct plural of student?",
         "options": [
-          "hats",
-          "hat"
+          "students",
+          "studentes"
         ],
-        "answer": "hats",
-        "rule": "plural -s"
+        "answer": "students",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A10"
       },
       {
         "id": "u20-d1-q10",
@@ -137,13 +146,14 @@
         "section": "Walk",
         "number": 10,
         "type": "mc",
-        "prompt": "One bird, two ____.",
+        "prompt": "Which word is the correct plural of tomato?",
         "options": [
-          "birds",
-          "bird"
+          "tomatos",
+          "tomatoes"
         ],
-        "answer": "birds",
-        "rule": "plural -s"
+        "answer": "tomatoes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A11"
       },
       {
         "id": "u20-d1-q11",
@@ -151,13 +161,14 @@
         "section": "Walk",
         "number": 11,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "Which word is the correct plural of cat?",
         "options": [
-          "trees",
-          "tree"
+          "cats",
+          "cates"
         ],
-        "answer": "trees",
-        "rule": "plural -s"
+        "answer": "cats",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A12"
       },
       {
         "id": "u20-d1-q12",
@@ -165,13 +176,14 @@
         "section": "Walk",
         "number": 12,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "Which word is the correct plural of piano?",
         "options": [
-          "flower",
-          "flowers"
+          "pianos",
+          "pianoes"
         ],
-        "answer": "flowers",
-        "rule": "plural -s"
+        "answer": "pianos",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A13"
       },
       {
         "id": "u20-d1-q13",
@@ -179,13 +191,14 @@
         "section": "Walk",
         "number": 13,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "Which word is the correct plural of bench?",
         "options": [
-          "table",
-          "tables"
+          "benchs",
+          "benches"
         ],
-        "answer": "tables",
-        "rule": "plural -s"
+        "answer": "benches",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A14"
       },
       {
         "id": "u20-d1-q14",
@@ -193,13 +206,14 @@
         "section": "Walk",
         "number": 14,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "Which word is the correct plural of hero?",
         "options": [
-          "chair",
-          "chairs"
+          "heros",
+          "heroes"
         ],
-        "answer": "chairs",
-        "rule": "plural -s"
+        "answer": "heroes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · A15"
       },
       {
         "id": "u20-d1-q15",
@@ -207,13 +221,14 @@
         "section": "Walk",
         "number": 15,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "I have a ____.",
         "options": [
-          "friend",
-          "friends"
+          "book",
+          "books"
         ],
-        "answer": "friends",
-        "rule": "plural -s"
+        "answer": "book",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
       },
       {
         "id": "u20-d1-q16",
@@ -221,13 +236,14 @@
         "section": "Walk",
         "number": 16,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "I need two ____.",
         "options": [
-          "teachers",
-          "teacher"
+          "dish",
+          "dishes"
         ],
-        "answer": "teachers",
-        "rule": "plural -s"
+        "answer": "dishes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
       },
       {
         "id": "u20-d1-q17",
@@ -235,13 +251,14 @@
         "section": "Walk",
         "number": 17,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "We have three ____.",
         "options": [
-          "students",
-          "student"
+          "dog",
+          "dogs"
         ],
-        "answer": "students",
-        "rule": "plural -s"
+        "answer": "dogs",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
       },
       {
         "id": "u20-d1-q18",
@@ -249,13 +266,14 @@
         "section": "Walk",
         "number": 18,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "I need an ____.",
         "options": [
-          "boy",
-          "boys"
+          "ax",
+          "axes"
         ],
-        "answer": "boys",
-        "rule": "plural -s"
+        "answer": "ax",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
       },
       {
         "id": "u20-d1-q19",
@@ -263,13 +281,14 @@
         "section": "Walk",
         "number": 19,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "They have two ____.",
         "options": [
-          "girl",
-          "girls"
+          "house",
+          "houses"
         ],
-        "answer": "girls",
-        "rule": "plural -s"
+        "answer": "houses",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
       },
       {
         "id": "u20-d1-q20",
@@ -277,13 +296,14 @@
         "section": "Walk",
         "number": 20,
         "type": "mc",
-        "prompt": "I see two ____.",
+        "prompt": "We need two ____.",
         "options": [
-          "toy",
-          "toys"
+          "bag",
+          "bags"
         ],
-        "answer": "toys",
-        "rule": "plural -s"
+        "answer": "bags",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
       }
     ],
     "2": [
@@ -293,9 +313,10 @@
         "section": "Run",
         "number": 1,
         "type": "fill",
-        "prompt": "One book, two ____. (book)",
-        "answer": "books",
-        "rule": "plural -s"
+        "prompt": "I have three ____. (bag)",
+        "answer": "bags",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
       },
       {
         "id": "u20-d2-q02",
@@ -303,9 +324,10 @@
         "section": "Run",
         "number": 2,
         "type": "fill",
-        "prompt": "One pen, three ____. (pen)",
-        "answer": "pens",
-        "rule": "plural -s"
+        "prompt": "I have twenty ____. (book)",
+        "answer": "books",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
       },
       {
         "id": "u20-d2-q03",
@@ -313,9 +335,10 @@
         "section": "Run",
         "number": 3,
         "type": "fill",
-        "prompt": "One pencil, four ____. (pencil)",
-        "answer": "pencils",
-        "rule": "plural -s"
+        "prompt": "I have seven ____. (friend)",
+        "answer": "friends",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
       },
       {
         "id": "u20-d2-q04",
@@ -323,9 +346,10 @@
         "section": "Run",
         "number": 4,
         "type": "fill",
-        "prompt": "One bag, five ____. (bag)",
-        "answer": "bags",
-        "rule": "plural -s"
+        "prompt": "They have two ____. (bear)",
+        "answer": "bears",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
       },
       {
         "id": "u20-d2-q05",
@@ -333,9 +357,10 @@
         "section": "Run",
         "number": 5,
         "type": "fill",
-        "prompt": "One apple, six ____. (apple)",
-        "answer": "apples",
-        "rule": "plural -s"
+        "prompt": "We need five ____. (table)",
+        "answer": "tables",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
       },
       {
         "id": "u20-d2-q06",
@@ -343,9 +368,10 @@
         "section": "Run",
         "number": 6,
         "type": "fill",
-        "prompt": "One banana, two ____. (banana)",
-        "answer": "bananas",
-        "rule": "plural -s"
+        "prompt": "They need two ____. (bench)",
+        "answer": "benches",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B7"
       },
       {
         "id": "u20-d2-q07",
@@ -353,9 +379,10 @@
         "section": "Run",
         "number": 7,
         "type": "fill",
-        "prompt": "One orange, three ____. (orange)",
-        "answer": "oranges",
-        "rule": "plural -s"
+        "prompt": "They know three ____. (hero)",
+        "answer": "heroes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
       },
       {
         "id": "u20-d2-q08",
@@ -363,9 +390,10 @@
         "section": "Run",
         "number": 8,
         "type": "fill",
-        "prompt": "One car, four ____. (car)",
-        "answer": "cars",
-        "rule": "plural -s"
+        "prompt": "I know ten ____. (teacher)",
+        "answer": "teachers",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B9"
       },
       {
         "id": "u20-d2-q09",
@@ -373,9 +401,10 @@
         "section": "Run",
         "number": 9,
         "type": "fill",
-        "prompt": "One cup, five ____. (cup)",
-        "answer": "cups",
-        "rule": "plural -s"
+        "prompt": "We need eight ____. (potato)",
+        "answer": "potatoes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B10"
       },
       {
         "id": "u20-d2-q10",
@@ -383,9 +412,10 @@
         "section": "Run",
         "number": 10,
         "type": "fill",
-        "prompt": "One hat, six ____. (hat)",
-        "answer": "hats",
-        "rule": "plural -s"
+        "prompt": "I have six ____. (box)",
+        "answer": "boxes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B11"
       },
       {
         "id": "u20-d2-q11",
@@ -393,9 +423,10 @@
         "section": "Run",
         "number": 11,
         "type": "fill",
-        "prompt": "One bird, two ____. (bird)",
-        "answer": "birds",
-        "rule": "plural -s"
+        "prompt": "We have two ____. (piano)",
+        "answer": "pianos",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B12"
       },
       {
         "id": "u20-d2-q12",
@@ -403,9 +434,10 @@
         "section": "Run",
         "number": 12,
         "type": "fill",
-        "prompt": "One tree, three ____. (tree)",
-        "answer": "trees",
-        "rule": "plural -s"
+        "prompt": "They have four ____. (bus)",
+        "answer": "buses",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B13"
       },
       {
         "id": "u20-d2-q13",
@@ -413,9 +445,10 @@
         "section": "Run",
         "number": 13,
         "type": "fill",
-        "prompt": "One flower, four ____. (flower)",
-        "answer": "flowers",
-        "rule": "plural -s"
+        "prompt": "I need five ____. (dish)",
+        "answer": "dishes",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B14"
       },
       {
         "id": "u20-d2-q14",
@@ -423,9 +456,10 @@
         "section": "Run",
         "number": 14,
         "type": "fill",
-        "prompt": "One table, five ____. (table)",
-        "answer": "tables",
-        "rule": "plural -s"
+        "prompt": "They need ten ____. (glass)",
+        "answer": "glasses",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B15"
       },
       {
         "id": "u20-d2-q15",
@@ -433,9 +467,10 @@
         "section": "Run",
         "number": 15,
         "type": "fill",
-        "prompt": "One chair, six ____. (chair)",
-        "answer": "chairs",
-        "rule": "plural -s"
+        "prompt": "It has snowed for three ____. (day)",
+        "answer": "days",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 3"
       },
       {
         "id": "u20-d2-q16",
@@ -443,9 +478,10 @@
         "section": "Run",
         "number": 16,
         "type": "fill",
-        "prompt": "One friend, two ____. (friend)",
-        "answer": "friends",
-        "rule": "plural -s"
+        "prompt": "There are many ____ on the playground for a snowball fight. (child)",
+        "answer": "children",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 4"
       },
       {
         "id": "u20-d2-q17",
@@ -453,9 +489,10 @@
         "section": "Run",
         "number": 17,
         "type": "fill",
-        "prompt": "One teacher, three ____. (teacher)",
-        "answer": "teachers",
-        "rule": "plural -s"
+        "prompt": "Crunch, crunch, crunch. His ____ sank into the snow. (foot)",
+        "answer": "feet",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 5"
       },
       {
         "id": "u20-d2-q18",
@@ -463,9 +500,10 @@
         "section": "Run",
         "number": 18,
         "type": "fill",
-        "prompt": "One student, four ____. (student)",
-        "answer": "students",
-        "rule": "plural -s"
+        "prompt": "It is raining now! I have two ____ in the classroom! (umbrella)",
+        "answer": "umbrellas",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 6"
       },
       {
         "id": "u20-d2-q19",
@@ -473,9 +511,10 @@
         "section": "Run",
         "number": 19,
         "type": "fill",
-        "prompt": "One boy, five ____. (boy)",
-        "answer": "boys",
-        "rule": "plural -s"
+        "prompt": "My ____ are wet! (sock)",
+        "answer": "socks",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 8"
       },
       {
         "id": "u20-d2-q20",
@@ -483,9 +522,10 @@
         "section": "Run",
         "number": 20,
         "type": "fill",
-        "prompt": "One girl, six ____. (girl)",
-        "answer": "girls",
-        "rule": "plural -s"
+        "prompt": "I sleep for 10 ____ a day on weekends. It's heaven! (hour)",
+        "answer": "hours",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 10"
       }
     ],
     "3": [
@@ -495,9 +535,10 @@
         "section": "Jump",
         "number": 1,
         "type": "fill",
-        "prompt": "I see four ____ on the table. (apple)",
-        "answer": "apples",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I want two pen.",
+        "answer": "pens",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A2"
       },
       {
         "id": "u20-d3-q02",
@@ -505,9 +546,10 @@
         "section": "Jump",
         "number": 2,
         "type": "fill",
-        "prompt": "Three ____ sit on the sofa. (cat)",
-        "answer": "cats",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: We have five dish.",
+        "answer": "dishes",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A3"
       },
       {
         "id": "u20-d3-q03",
@@ -515,9 +557,10 @@
         "section": "Jump",
         "number": 3,
         "type": "fill",
-        "prompt": "Two ____ run in the park. (dog)",
+        "prompt": "Fix the noun: They have two dog.",
         "answer": "dogs",
-        "rule": "plural -s"
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A4"
       },
       {
         "id": "u20-d3-q04",
@@ -525,9 +568,10 @@
         "section": "Jump",
         "number": 4,
         "type": "fill",
-        "prompt": "Five ____ are on the desk. (book)",
-        "answer": "books",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I know five girl.",
+        "answer": "girls",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A5"
       },
       {
         "id": "u20-d3-q05",
@@ -535,9 +579,10 @@
         "section": "Jump",
         "number": 5,
         "type": "fill",
-        "prompt": "I have three ____ in my bag. (pen)",
-        "answer": "pens",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: They need two benchs.",
+        "answer": "benches",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A6"
       },
       {
         "id": "u20-d3-q06",
@@ -545,9 +590,10 @@
         "section": "Jump",
         "number": 6,
         "type": "fill",
-        "prompt": "She has two ____ in her hand. (pencil)",
-        "answer": "pencils",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: They have one sons.",
+        "answer": "son",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A7"
       },
       {
         "id": "u20-d3-q07",
@@ -555,9 +601,10 @@
         "section": "Jump",
         "number": 7,
         "type": "fill",
-        "prompt": "Four ____ are in the basket. (banana)",
-        "answer": "bananas",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I have ten book.",
+        "answer": "books",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A8"
       },
       {
         "id": "u20-d3-q08",
@@ -565,9 +612,10 @@
         "section": "Jump",
         "number": 8,
         "type": "fill",
-        "prompt": "We have six ____ in the fridge. (orange)",
-        "answer": "oranges",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I want two tomato.",
+        "answer": "tomatoes",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A9"
       },
       {
         "id": "u20-d3-q09",
@@ -575,9 +623,10 @@
         "section": "Jump",
         "number": 9,
         "type": "fill",
-        "prompt": "Two ____ stop at the school. (car)",
-        "answer": "cars",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: We have one horses.",
+        "answer": "horse",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A10"
       },
       {
         "id": "u20-d3-q10",
@@ -585,9 +634,10 @@
         "section": "Jump",
         "number": 10,
         "type": "fill",
-        "prompt": "Three ____ are on the shelf. (cup)",
-        "answer": "cups",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I have three room.",
+        "answer": "rooms",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A11"
       },
       {
         "id": "u20-d3-q11",
@@ -595,9 +645,10 @@
         "section": "Jump",
         "number": 11,
         "type": "fill",
-        "prompt": "The ____ are on the bed. (hat)",
-        "answer": "hats",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: Give me one pencils.",
+        "answer": "pencil",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A12"
       },
       {
         "id": "u20-d3-q12",
@@ -605,9 +656,10 @@
         "section": "Jump",
         "number": 12,
         "type": "fill",
-        "prompt": "Five ____ sing in the tree. (bird)",
-        "answer": "birds",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I need ten box.",
+        "answer": "boxes",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A13"
       },
       {
         "id": "u20-d3-q13",
@@ -615,9 +667,10 @@
         "section": "Jump",
         "number": 13,
         "type": "fill",
-        "prompt": "Many ____ grow in the garden. (tree)",
-        "answer": "trees",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I have two notebook.",
+        "answer": "notebooks",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A14"
       },
       {
         "id": "u20-d3-q14",
@@ -625,9 +678,10 @@
         "section": "Jump",
         "number": 14,
         "type": "fill",
-        "prompt": "Four ____ are in the vase. (flower)",
-        "answer": "flowers",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: They have two piano.",
+        "answer": "pianos",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A15"
       },
       {
         "id": "u20-d3-q15",
@@ -635,9 +689,10 @@
         "section": "Jump",
         "number": 15,
         "type": "fill",
-        "prompt": "There are two ____ in the kitchen. (table)",
-        "answer": "tables",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: We have twenty sheeps.",
+        "answer": "sheep",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A2"
       },
       {
         "id": "u20-d3-q16",
@@ -645,9 +700,10 @@
         "section": "Jump",
         "number": 16,
         "type": "fill",
-        "prompt": "There are six ____ in the room. (chair)",
-        "answer": "chairs",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I need new jean.",
+        "answer": "jeans",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A3"
       },
       {
         "id": "u20-d3-q17",
@@ -655,9 +711,10 @@
         "section": "Jump",
         "number": 17,
         "type": "fill",
-        "prompt": "I play with two ____ after school. (friend)",
-        "answer": "friends",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I wear pant.",
+        "answer": "pants",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A4"
       },
       {
         "id": "u20-d3-q18",
@@ -665,9 +722,10 @@
         "section": "Jump",
         "number": 18,
         "type": "fill",
-        "prompt": "The ____ read the books. (teacher)",
-        "answer": "teachers",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: Give me the scissor.",
+        "answer": "scissors",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A5"
       },
       {
         "id": "u20-d3-q19",
@@ -675,9 +733,10 @@
         "section": "Jump",
         "number": 19,
         "type": "fill",
-        "prompt": "Ten ____ are in the classroom. (student)",
-        "answer": "students",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: I see five mans.",
+        "answer": "men",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A6"
       },
       {
         "id": "u20-d3-q20",
@@ -685,9 +744,10 @@
         "section": "Jump",
         "number": 20,
         "type": "fill",
-        "prompt": "Three ____ play soccer. (boy)",
-        "answer": "boys",
-        "rule": "plural -s"
+        "prompt": "Fix the noun: They have ten gooses.",
+        "answer": "geese",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A7"
       }
     ],
     "4": [
@@ -697,13 +757,16 @@
         "section": "Fly",
         "number": 1,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "Which word is a plural noun?",
         "options": [
-          "three cat",
-          "three cats"
+          "dish",
+          "mother",
+          "women",
+          "school"
         ],
-        "answer": "three cats",
-        "rule": "plural -s"
+        "answer": "women",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 2"
       },
       {
         "id": "u20-d4-q02",
@@ -711,13 +774,16 @@
         "section": "Fly",
         "number": 2,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "Which singular–plural pair is wrong?",
         "options": [
-          "two dogs",
-          "two dog"
+          "boy – boys",
+          "bus – buses",
+          "leaf – leaves",
+          "city – citys"
         ],
-        "answer": "two dogs",
-        "rule": "plural -s"
+        "answer": "city – citys",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 3"
       },
       {
         "id": "u20-d4-q03",
@@ -725,13 +791,16 @@
         "section": "Fly",
         "number": 3,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "Which singular–plural pair is wrong?",
         "options": [
-          "three book",
-          "three books"
+          "potato – potatoes",
+          "sheep – sheeps",
+          "man – men",
+          "country – countries"
         ],
-        "answer": "three books",
-        "rule": "plural -s"
+        "answer": "sheep – sheeps",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 4"
       },
       {
         "id": "u20-d4-q04",
@@ -739,13 +808,16 @@
         "section": "Fly",
         "number": 4,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "Which singular–plural pair is wrong?",
         "options": [
-          "two pen",
-          "two pens"
+          "child – children",
+          "monkey – monkeys",
+          "foot – feets",
+          "fish – fish"
         ],
-        "answer": "two pens",
-        "rule": "plural -s"
+        "answer": "foot – feets",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 5"
       },
       {
         "id": "u20-d4-q05",
@@ -753,13 +825,16 @@
         "section": "Fly",
         "number": 5,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "I need two tomatos.",
         "options": [
-          "three bags",
-          "three bag"
+          "tomato",
+          "tomatoes",
+          "tomatoen",
+          "tomatozes"
         ],
-        "answer": "three bags",
-        "rule": "plural -s"
+        "answer": "tomatoes",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 6"
       },
       {
         "id": "u20-d4-q06",
@@ -767,13 +842,16 @@
         "section": "Fly",
         "number": 6,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "We have five puppy.",
         "options": [
-          "two apples",
-          "two apple"
+          "puppys",
+          "puppyes",
+          "puppies",
+          "puppyees"
         ],
-        "answer": "two apples",
-        "rule": "plural -s"
+        "answer": "puppies",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 7"
       },
       {
         "id": "u20-d4-q07",
@@ -781,13 +859,16 @@
         "section": "Fly",
         "number": 7,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "They have ten gooses.",
         "options": [
-          "three cars",
-          "three car"
+          "goose",
+          "goosen",
+          "geeses",
+          "geese"
         ],
-        "answer": "three cars",
-        "rule": "plural -s"
+        "answer": "geese",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 8"
       },
       {
         "id": "u20-d4-q08",
@@ -795,13 +876,14 @@
         "section": "Fly",
         "number": 8,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "They have two ( childs / children ).",
         "options": [
-          "two cups",
-          "two cup"
+          "childs",
+          "children"
         ],
-        "answer": "two cups",
-        "rule": "plural -s"
+        "answer": "children",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 9"
       },
       {
         "id": "u20-d4-q09",
@@ -809,13 +891,14 @@
         "section": "Fly",
         "number": 9,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "We need ten ( dishs / dishes ).",
         "options": [
-          "three hats",
-          "three hat"
+          "dishs",
+          "dishes"
         ],
-        "answer": "three hats",
-        "rule": "plural -s"
+        "answer": "dishes",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 10"
       },
       {
         "id": "u20-d4-q10",
@@ -823,13 +906,14 @@
         "section": "Fly",
         "number": 10,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "I need ( scissor / scissors ).",
         "options": [
-          "two birds",
-          "two bird"
+          "scissor",
+          "scissors"
         ],
-        "answer": "two birds",
-        "rule": "plural -s"
+        "answer": "scissors",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 11"
       },
       {
         "id": "u20-d4-q11",
@@ -837,13 +921,14 @@
         "section": "Fly",
         "number": 11,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "We have ten ( deer / deers ).",
         "options": [
-          "three trees",
-          "three tree"
+          "deer",
+          "deers"
         ],
-        "answer": "three trees",
-        "rule": "plural -s"
+        "answer": "deer",
+        "rule": "plural nouns",
+        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 12"
       },
       {
         "id": "u20-d4-q12",
@@ -851,13 +936,14 @@
         "section": "Fly",
         "number": 12,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "They have two ____.",
         "options": [
-          "two flowers",
-          "two flower"
+          "baby",
+          "babies"
         ],
-        "answer": "two flowers",
-        "rule": "plural -s"
+        "answer": "babies",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
       },
       {
         "id": "u20-d4-q13",
@@ -865,13 +951,14 @@
         "section": "Fly",
         "number": 13,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "I need a ____.",
         "options": [
-          "three table",
-          "three tables"
+          "knife",
+          "knives"
         ],
-        "answer": "three tables",
-        "rule": "plural -s"
+        "answer": "knife",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
       },
       {
         "id": "u20-d4-q14",
@@ -879,13 +966,14 @@
         "section": "Fly",
         "number": 14,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "I have four ____.",
         "options": [
-          "two chair",
-          "two chairs"
+          "leafs",
+          "leaves"
         ],
-        "answer": "two chairs",
-        "rule": "plural -s"
+        "answer": "leaves",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
       },
       {
         "id": "u20-d4-q15",
@@ -893,13 +981,14 @@
         "section": "Fly",
         "number": 15,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "I have two ____.",
         "options": [
-          "three friend",
-          "three friends"
+          "feet",
+          "foots"
         ],
-        "answer": "three friends",
-        "rule": "plural -s"
+        "answer": "feet",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
       },
       {
         "id": "u20-d4-q16",
@@ -907,13 +996,14 @@
         "section": "Fly",
         "number": 16,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "We have three ____.",
         "options": [
-          "two teacher",
-          "two teachers"
+          "goose",
+          "geese"
         ],
-        "answer": "two teachers",
-        "rule": "plural -s"
+        "answer": "geese",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
       },
       {
         "id": "u20-d4-q17",
@@ -921,13 +1011,14 @@
         "section": "Fly",
         "number": 17,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "I wear ____.",
         "options": [
-          "three students",
-          "three student"
+          "glass",
+          "glasses"
         ],
-        "answer": "three students",
-        "rule": "plural -s"
+        "answer": "glasses",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B7"
       },
       {
         "id": "u20-d4-q18",
@@ -935,13 +1026,14 @@
         "section": "Fly",
         "number": 18,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "They have four ____.",
         "options": [
-          "two boys",
-          "two boy"
+          "children",
+          "childs"
         ],
-        "answer": "two boys",
-        "rule": "plural -s"
+        "answer": "children",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
       },
       {
         "id": "u20-d4-q19",
@@ -949,13 +1041,14 @@
         "section": "Fly",
         "number": 19,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "We have twelve ____.",
         "options": [
-          "three girls",
-          "three girl"
+          "sheep",
+          "sheeps"
         ],
-        "answer": "three girls",
-        "rule": "plural -s"
+        "answer": "sheep",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B9"
       },
       {
         "id": "u20-d4-q20",
@@ -963,13 +1056,14 @@
         "section": "Fly",
         "number": 20,
         "type": "mc",
-        "prompt": "Which is correct?",
+        "prompt": "I need ____.",
         "options": [
-          "two toy",
-          "two toys"
+          "pant",
+          "pants"
         ],
-        "answer": "two toys",
-        "rule": "plural -s"
+        "answer": "pants",
+        "rule": "plural nouns",
+        "source": "ZAP ·  · BLUE1 unit02 ·  · B10"
       }
     ],
     "5": [
@@ -978,100 +1072,110 @@
         "day": 5,
         "section": "Write",
         "number": 1,
-        "type": "fill",
-        "prompt": "A: How many cups?   B: Three ____. (cup)",
-        "answer": "cups",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "너는 사슴 한 마리를 보니? (deer)",
+        "answer": "Do you see a deer?",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 1"
       },
       {
         "id": "u20-d5-q02",
         "day": 5,
         "section": "Write",
         "number": 2,
-        "type": "fill",
-        "prompt": "A: How many bags?   B: Four ____. (bag)",
-        "answer": "bags",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "그들은 쌍둥이야. (twin)",
+        "answer": "They are twins.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 2"
       },
       {
         "id": "u20-d5-q03",
         "day": 5,
         "section": "Write",
         "number": 3,
-        "type": "fill",
-        "prompt": "A: What do you see?   B: I see six ____. (bird)",
-        "answer": "birds",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "나는 동물원에서 늑대 두 마리를 본다. (wolf)",
+        "answer": "I see two wolves at the zoo.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 3"
       },
       {
         "id": "u20-d5-q04",
         "day": 5,
         "section": "Write",
         "number": 4,
-        "type": "fill",
-        "prompt": "A: How many apples?   B: Two ____. (apple)",
-        "answer": "apples",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "그것들은 여우 두 마리지, 늑대들이 아니야. (fox, wolf)",
+        "answer": "They are two foxes, not wolves.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 4"
       },
       {
         "id": "u20-d5-q05",
         "day": 5,
         "section": "Write",
         "number": 5,
-        "type": "fill",
-        "prompt": "A: How many cats?   B: Five ____. (cat)",
-        "answer": "cats",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "으악! 나 쥐 세 마리 봤어! (mouse)",
+        "answer": "I saw three mice!",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 5"
       },
       {
         "id": "u20-d5-q06",
         "day": 5,
         "section": "Write",
         "number": 6,
-        "type": "fill",
-        "prompt": "A: How many books?   B: Three ____. (book)",
-        "answer": "books",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "숲에 사슴 다섯 마리가 있어. (deer)",
+        "answer": "There are five deer in the forest.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 6"
       },
       {
         "id": "u20-d5-q07",
         "day": 5,
         "section": "Write",
         "number": 7,
-        "type": "fill",
-        "prompt": "A: What are those?   B: They are ____. (car)",
-        "answer": "cars",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "나는 시골에서 많은 나비들을 본다. (butterfly)",
+        "answer": "I see many butterflies in the countryside.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 7"
       },
       {
         "id": "u20-d5-q08",
         "day": 5,
         "section": "Write",
         "number": 8,
-        "type": "fill",
-        "prompt": "A: How many pens?   B: Six ____. (pen)",
-        "answer": "pens",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "저기 아기 두 명 좀 봐! (baby)",
+        "answer": "Look at the two babies!",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 8"
       },
       {
         "id": "u20-d5-q09",
         "day": 5,
         "section": "Write",
         "number": 9,
-        "type": "fill",
-        "prompt": "A: How many boys?   B: Four ____. (boy)",
-        "answer": "boys",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "공원에서 아이들이 뛴다. (child)",
+        "answer": "Children run in the park.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 9"
       },
       {
         "id": "u20-d5-q10",
         "day": 5,
         "section": "Write",
         "number": 10,
-        "type": "fill",
-        "prompt": "A: What do you have?   B: I have two ____. (hat)",
-        "answer": "hats",
-        "rule": "plural -s"
+        "type": "write",
+        "prompt": "우리 집에는 세 명의 여자가 있는데, 나의 엄마, 언니, 그리고 나다. (woman)",
+        "answer": "There are three women in my house; my mother, my older sister and me.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 10"
       },
       {
         "id": "u20-d5-q11",
@@ -1079,9 +1183,10 @@
         "section": "Write",
         "number": 11,
         "type": "write",
-        "prompt": "two / cat / sit / on the sofa",
-        "answer": "Two cats sit on the sofa.",
-        "rule": "plural -s"
+        "prompt": "너를 위한 선물 하나가 있어. (present)",
+        "answer": "I have a present for you.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 11"
       },
       {
         "id": "u20-d5-q12",
@@ -1089,9 +1194,10 @@
         "section": "Write",
         "number": 12,
         "type": "write",
-        "prompt": "three / dog / run / in the park",
-        "answer": "Three dogs run in the park.",
-        "rule": "plural -s"
+        "prompt": "그것은 진짜 짧은 다리를 가졌어! (leg)",
+        "answer": "It has really short legs!",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 12"
       },
       {
         "id": "u20-d5-q13",
@@ -1099,9 +1205,10 @@
         "section": "Write",
         "number": 13,
         "type": "write",
-        "prompt": "four / book / are / on the desk",
-        "answer": "Four books are on the desk.",
-        "rule": "plural -s"
+        "prompt": "냉장고에 오렌지 하나가 있어. (orange)",
+        "answer": "There is an orange in the refrigerator.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p14 · Practice 3 item 13"
       },
       {
         "id": "u20-d5-q14",
@@ -1109,9 +1216,10 @@
         "section": "Write",
         "number": 14,
         "type": "write",
-        "prompt": "five / apple / are / in the bag",
-        "answer": "Five apples are in the bag.",
-        "rule": "plural -s"
+        "prompt": "눈을 감아 봐. (eye)",
+        "answer": "Close your eyes.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 14"
       },
       {
         "id": "u20-d5-q15",
@@ -1119,9 +1227,10 @@
         "section": "Write",
         "number": 15,
         "type": "write",
-        "prompt": "two / bird / fly / in the sky",
-        "answer": "Two birds fly in the sky.",
-        "rule": "plural -s"
+        "prompt": "내 발가락들이 느껴지지 않아. (toe)",
+        "answer": "I don't feel my toes.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 15"
       },
       {
         "id": "u20-d5-q16",
@@ -1129,9 +1238,10 @@
         "section": "Write",
         "number": 16,
         "type": "write",
-        "prompt": "three / girl / sing / a song",
-        "answer": "Three girls sing a song.",
-        "rule": "plural -s"
+        "prompt": "나 결국 고양이 한 마리 생겼어! (cat)",
+        "answer": "I finally got a cat!",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 16"
       },
       {
         "id": "u20-d5-q17",
@@ -1139,9 +1249,10 @@
         "section": "Write",
         "number": 17,
         "type": "write",
-        "prompt": "four / boy / play / a game",
-        "answer": "Four boys play a game.",
-        "rule": "plural -s"
+        "prompt": "그게 내 바지 위에 오줌 쌌어. (pant)",
+        "answer": "It peed on my pants.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 17"
       },
       {
         "id": "u20-d5-q18",
@@ -1149,9 +1260,10 @@
         "section": "Write",
         "number": 18,
         "type": "write",
-        "prompt": "six / flower / are / in the cup",
-        "answer": "Six flowers are in the cup.",
-        "rule": "plural -s"
+        "prompt": "저는 바지 한 벌과 신발 두 켤레가 필요해요. (pant, shoe)",
+        "answer": "I need a pair of pants and two pairs of shoes.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 18"
       },
       {
         "id": "u20-d5-q19",
@@ -1159,9 +1271,10 @@
         "section": "Write",
         "number": 19,
         "type": "write",
-        "prompt": "two / toy / are / in the box",
-        "answer": "Two toys are in the box.",
-        "rule": "plural -s"
+        "prompt": "캡틴 아메리카와 아이언 맨은 내가 가장 좋아하는 영웅들이야! (hero)",
+        "answer": "Captain America and Iron Man are my favorite heroes!",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 19"
       },
       {
         "id": "u20-d5-q20",
@@ -1169,9 +1282,10 @@
         "section": "Write",
         "number": 20,
         "type": "write",
-        "prompt": "three / car / stop / at the school",
-        "answer": "Three cars stop at the school.",
-        "rule": "plural -s"
+        "prompt": "나는 안경을 쓴다. (glass)",
+        "answer": "I wear glasses.",
+        "rule": "plural nouns",
+        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 20"
       }
     ]
   },
@@ -1181,330 +1295,342 @@
       "part": "A",
       "number": 1,
       "type": "mc",
-      "prompt": "I see three ____.",
+      "prompt": "Which word is NOT a countable noun?",
       "options": [
-        "cats",
-        "cat"
+        "box",
+        "water",
+        "bag",
+        "day"
       ],
-      "answer": "cats",
-      "rule": "plural -s"
+      "answer": "water",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 1"
     },
     {
       "id": "u20-test-q02",
       "part": "A",
       "number": 2,
       "type": "mc",
-      "prompt": "One ____ is on the desk.",
+      "prompt": "Choose the correct plural of woman.",
       "options": [
-        "books",
-        "book"
+        "women",
+        "womans"
       ],
-      "answer": "book",
-      "rule": "plural -s"
+      "answer": "women",
+      "rule": "plural nouns",
+      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B2"
     },
     {
       "id": "u20-test-q03",
       "part": "A",
       "number": 3,
       "type": "mc",
-      "prompt": "She has two ____.",
+      "prompt": "Choose the correct plural of child.",
       "options": [
-        "pens",
-        "pen"
+        "childs",
+        "children"
       ],
-      "answer": "pens",
-      "rule": "plural -s"
+      "answer": "children",
+      "rule": "plural nouns",
+      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B3"
     },
     {
       "id": "u20-test-q04",
       "part": "A",
       "number": 4,
       "type": "mc",
-      "prompt": "Four ____ are in the basket.",
+      "prompt": "Choose the correct plural of mouse.",
       "options": [
-        "apples",
-        "apple"
+        "mice",
+        "mouses"
       ],
-      "answer": "apples",
-      "rule": "plural -s"
+      "answer": "mice",
+      "rule": "plural nouns",
+      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B4"
     },
     {
       "id": "u20-test-q05",
       "part": "A",
       "number": 5,
       "type": "mc",
-      "prompt": "Two ____ run in the yard.",
+      "prompt": "Choose the correct plural of sheep.",
       "options": [
-        "dogs",
-        "dog"
+        "sheeps",
+        "sheep"
       ],
-      "answer": "dogs",
-      "rule": "plural -s"
+      "answer": "sheep",
+      "rule": "plural nouns",
+      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B5"
     },
     {
       "id": "u20-test-q06",
       "part": "A",
       "number": 6,
       "type": "mc",
-      "prompt": "I have five ____ on my shelf.",
+      "prompt": "Choose the correct plural of foot.",
       "options": [
-        "book",
-        "books"
+        "feet",
+        "foots"
       ],
-      "answer": "books",
-      "rule": "plural -s"
+      "answer": "feet",
+      "rule": "plural nouns",
+      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B6"
     },
     {
       "id": "u20-test-q07",
       "part": "A",
       "number": 7,
       "type": "mc",
-      "prompt": "Three ____ fly in the sky.",
+      "prompt": "Choose the correct plural of ox.",
       "options": [
-        "bird",
-        "birds"
+        "oxes",
+        "oxen"
       ],
-      "answer": "birds",
-      "rule": "plural -s"
+      "answer": "oxen",
+      "rule": "plural nouns",
+      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B7"
     },
     {
       "id": "u20-test-q08",
       "part": "A",
       "number": 8,
       "type": "mc",
-      "prompt": "We see six ____ in the tree.",
+      "prompt": "Choose the correct plural of goose.",
       "options": [
-        "cats",
-        "cat"
+        "geese",
+        "gooses"
       ],
-      "answer": "cats",
-      "rule": "plural -s"
+      "answer": "geese",
+      "rule": "plural nouns",
+      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B8"
     },
     {
       "id": "u20-test-q09",
       "part": "A",
       "number": 9,
       "type": "mc",
-      "prompt": "One ____ is in my bag.",
+      "prompt": "Choose the correct plural of tooth.",
       "options": [
-        "pencil",
-        "pencils"
+        "teeth",
+        "toothes"
       ],
-      "answer": "pencil",
-      "rule": "plural -s"
+      "answer": "teeth",
+      "rule": "plural nouns",
+      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B9"
     },
     {
       "id": "u20-test-q10",
       "part": "A",
       "number": 10,
       "type": "mc",
-      "prompt": "There are two ____ on the table.",
+      "prompt": "Choose the correct plural of deer.",
       "options": [
-        "cup",
-        "cups"
+        "deer",
+        "deers"
       ],
-      "answer": "cups",
-      "rule": "plural -s"
+      "answer": "deer",
+      "rule": "plural nouns",
+      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B10"
     },
     {
       "id": "u20-test-q11",
       "part": "B",
       "number": 11,
       "type": "fill",
-      "prompt": "Two ____ eat pizza. (cat)",
-      "answer": "cats",
-      "rule": "plural -s"
+      "prompt": "I know four ____. (city)",
+      "answer": "cities",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B11"
     },
     {
       "id": "u20-test-q12",
       "part": "B",
       "number": 12,
       "type": "fill",
-      "prompt": "Three ____ are in the bag. (book)",
-      "answer": "books",
-      "rule": "plural -s"
+      "prompt": "I have many ____. (leaf)",
+      "answer": "leaves",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B12"
     },
     {
       "id": "u20-test-q13",
       "part": "B",
       "number": 13,
       "type": "fill",
-      "prompt": "Five ____ play with a ball. (dog)",
-      "answer": "dogs",
-      "rule": "plural -s"
+      "prompt": "They have two ____. (child)",
+      "answer": "children",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B13"
     },
     {
       "id": "u20-test-q14",
       "part": "B",
       "number": 14,
       "type": "fill",
-      "prompt": "Four ____ are on the tree. (bird)",
-      "answer": "birds",
-      "rule": "plural -s"
+      "prompt": "I see four ____. (man)",
+      "answer": "men",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B14"
     },
     {
       "id": "u20-test-q15",
       "part": "B",
       "number": 15,
       "type": "fill",
-      "prompt": "Six ____ are in the box. (toy)",
-      "answer": "toys",
-      "rule": "plural -s"
+      "prompt": "I see two ____. (wolf)",
+      "answer": "wolves",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B15"
     },
     {
       "id": "u20-test-q16",
       "part": "B",
       "number": 16,
       "type": "fill",
-      "prompt": "Two ____ sit on the chair. (boy)",
-      "answer": "boys",
-      "rule": "plural -s"
+      "prompt": "They have two ____. (knife)",
+      "answer": "knives",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 13"
     },
     {
       "id": "u20-test-q17",
       "part": "B",
       "number": 17,
       "type": "fill",
-      "prompt": "Three ____ have pencils. (student)",
-      "answer": "students",
-      "rule": "plural -s"
+      "prompt": "I have three ____. (goose)",
+      "answer": "geese",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 14"
     },
     {
       "id": "u20-test-q18",
       "part": "B",
       "number": 18,
       "type": "fill",
-      "prompt": "Four ____ are on the plate. (apple)",
-      "answer": "apples",
-      "rule": "plural -s"
+      "prompt": "We see two ____. (baby)",
+      "answer": "babies",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 15"
     },
     {
       "id": "u20-test-q19",
       "part": "B",
       "number": 19,
       "type": "fill",
-      "prompt": "Five ____ are in the vase. (flower)",
-      "answer": "flowers",
-      "rule": "plural -s"
+      "prompt": "I wear ____. (glass)",
+      "answer": "glasses",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 16"
     },
     {
       "id": "u20-test-q20",
       "part": "B",
       "number": 20,
       "type": "fill",
-      "prompt": "Two ____ are in the garage. (car)",
-      "answer": "cars",
-      "rule": "plural -s"
+      "prompt": "They have ten ____. (sheep)",
+      "answer": "sheep",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 17"
     },
     {
       "id": "u20-test-q21",
       "part": "C",
       "number": 21,
-      "type": "mc",
-      "prompt": "Choose the correct sentence.",
-      "options": [
-        "Two cat play.",
-        "Two cats play."
-      ],
-      "answer": "Two cats play.",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "Dad ate ____ this morning. (apple)",
+      "answer": "Dad ate an apple this morning.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp10 · Practice 2 item 2"
     },
     {
       "id": "u20-test-q22",
       "part": "C",
       "number": 22,
-      "type": "mc",
-      "prompt": "Choose the correct sentence.",
-      "options": [
-        "I see three dogs.",
-        "I see three dog."
-      ],
-      "answer": "I see three dogs.",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "Do you want me to lend you ____? (umbrella)",
+      "answer": "Do you want me to lend you an umbrella?",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp10 · Practice 2 item 7"
     },
     {
       "id": "u20-test-q23",
       "part": "C",
       "number": 23,
-      "type": "mc",
-      "prompt": "Choose the correct sentence.",
-      "options": [
-        "One book is red.",
-        "One books is red."
-      ],
-      "answer": "One book is red.",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "There are seven ____ in a week. (day)",
+      "answer": "There are seven days in a week.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 9"
     },
     {
       "id": "u20-test-q24",
       "part": "C",
       "number": 24,
-      "type": "mc",
-      "prompt": "Choose the correct sentence.",
-      "options": [
-        "Four apple are green.",
-        "Four apples are green."
-      ],
-      "answer": "Four apples are green.",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "Would you put these two ____ out? (box)",
+      "answer": "Would you put these two boxes out?",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 12"
     },
     {
       "id": "u20-test-q25",
       "part": "C",
       "number": 25,
-      "type": "mc",
-      "prompt": "Choose the correct sentence.",
-      "options": [
-        "Two bird fly.",
-        "Two birds fly."
-      ],
-      "answer": "Two birds fly.",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "Can you sweep the fallen ____ in the yard? (leaf)",
+      "answer": "Can you sweep the fallen leaves in the yard?",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 13"
     },
     {
       "id": "u20-test-q26",
-      "part": "D",
+      "part": "C",
       "number": 26,
       "type": "write",
-      "prompt": "two / cat / sleep / on the bed",
-      "answer": "Two cats sleep on the bed.",
-      "rule": "plural -s"
+      "prompt": "Please tell me some fun ____. (story)",
+      "answer": "Please tell me some fun stories.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 14"
     },
     {
       "id": "u20-test-q27",
-      "part": "D",
+      "part": "C",
       "number": 27,
       "type": "write",
-      "prompt": "three / boy / kick / the ball",
-      "answer": "Three boys kick the ball.",
-      "rule": "plural -s"
+      "prompt": "Brush your ____ after eating chocolate! (tooth)",
+      "answer": "Brush your teeth after eating chocolate!",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 15"
     },
     {
       "id": "u20-test-q28",
-      "part": "D",
+      "part": "C",
       "number": 28,
       "type": "write",
-      "prompt": "four / girl / read / a book",
-      "answer": "Four girls read a book.",
-      "rule": "plural -s"
+      "prompt": "All ____ must choose between two ____. (man, path)",
+      "answer": "All men must choose between two paths.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 16"
     },
     {
       "id": "u20-test-q29",
-      "part": "D",
+      "part": "C",
       "number": 29,
       "type": "write",
-      "prompt": "five / dog / run / in the park",
-      "answer": "Five dogs run in the park.",
-      "rule": "plural -s"
+      "prompt": "____ are ____, not food. (fish, friend)",
+      "answer": "Fish are friends, not food.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 17"
     },
     {
       "id": "u20-test-q30",
-      "part": "D",
+      "part": "C",
       "number": 30,
       "type": "write",
-      "prompt": "two / apple / are / on the plate",
-      "answer": "Two apples are on the plate.",
-      "rule": "plural -s"
+      "prompt": "All our ____ can come true, if we have the courage to pursue them. (dream)",
+      "answer": "All our dreams can come true, if we have the courage to pursue them.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 20"
     }
   ],
   "weekdays": [
@@ -1514,13 +1640,14 @@
       "section": "Walk",
       "number": 1,
       "type": "mc",
-      "prompt": "One cat, two ____.",
+      "prompt": "Which word is the correct plural of house?",
       "options": [
-        "cats",
-        "cat"
+        "houses",
+        "housese"
       ],
-      "answer": "cats",
-      "rule": "plural -s"
+      "answer": "houses",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A2"
     },
     {
       "id": "u20-d1-q02",
@@ -1528,13 +1655,14 @@
       "section": "Walk",
       "number": 2,
       "type": "mc",
-      "prompt": "One dog, two ____.",
+      "prompt": "Which word is the correct plural of glass?",
       "options": [
-        "dog",
-        "dogs"
+        "glass",
+        "glasses"
       ],
-      "answer": "dogs",
-      "rule": "plural -s"
+      "answer": "glasses",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A3"
     },
     {
       "id": "u20-d1-q03",
@@ -1542,13 +1670,14 @@
       "section": "Walk",
       "number": 3,
       "type": "mc",
-      "prompt": "One book, two ____.",
+      "prompt": "Which word is the correct plural of building?",
       "options": [
-        "books",
-        "book"
+        "buildings",
+        "buildinges"
       ],
-      "answer": "books",
-      "rule": "plural -s"
+      "answer": "buildings",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A4"
     },
     {
       "id": "u20-d1-q04",
@@ -1556,13 +1685,14 @@
       "section": "Walk",
       "number": 4,
       "type": "mc",
-      "prompt": "One pen, two ____.",
+      "prompt": "Which word is the correct plural of dish?",
       "options": [
-        "pen",
-        "pens"
+        "dishs",
+        "dishes"
       ],
-      "answer": "pens",
-      "rule": "plural -s"
+      "answer": "dishes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A5"
     },
     {
       "id": "u20-d1-q05",
@@ -1570,13 +1700,14 @@
       "section": "Walk",
       "number": 5,
       "type": "mc",
-      "prompt": "One bag, two ____.",
+      "prompt": "Which word is the correct plural of cap?",
       "options": [
-        "bags",
-        "bag"
+        "caps",
+        "capes"
       ],
-      "answer": "bags",
-      "rule": "plural -s"
+      "answer": "caps",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A6"
     },
     {
       "id": "u20-d1-q06",
@@ -1584,13 +1715,14 @@
       "section": "Walk",
       "number": 6,
       "type": "mc",
-      "prompt": "One apple, two ____.",
+      "prompt": "Which word is the correct plural of bus?",
       "options": [
-        "apples",
-        "apple"
+        "buss",
+        "buses"
       ],
-      "answer": "apples",
-      "rule": "plural -s"
+      "answer": "buses",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A7"
     },
     {
       "id": "u20-d1-q07",
@@ -1598,13 +1730,14 @@
       "section": "Walk",
       "number": 7,
       "type": "mc",
-      "prompt": "One car, two ____.",
+      "prompt": "Which word is the correct plural of potato?",
       "options": [
-        "car",
-        "cars"
+        "potatos",
+        "potatoes"
       ],
-      "answer": "cars",
-      "rule": "plural -s"
+      "answer": "potatoes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A8"
     },
     {
       "id": "u20-d1-q08",
@@ -1612,13 +1745,14 @@
       "section": "Walk",
       "number": 8,
       "type": "mc",
-      "prompt": "One cup, two ____.",
+      "prompt": "Which word is the correct plural of fox?",
       "options": [
-        "cup",
-        "cups"
+        "foxs",
+        "foxes"
       ],
-      "answer": "cups",
-      "rule": "plural -s"
+      "answer": "foxes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A9"
     },
     {
       "id": "u20-d1-q09",
@@ -1626,13 +1760,14 @@
       "section": "Walk",
       "number": 9,
       "type": "mc",
-      "prompt": "One hat, two ____.",
+      "prompt": "Which word is the correct plural of student?",
       "options": [
-        "hats",
-        "hat"
+        "students",
+        "studentes"
       ],
-      "answer": "hats",
-      "rule": "plural -s"
+      "answer": "students",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A10"
     },
     {
       "id": "u20-d1-q10",
@@ -1640,13 +1775,14 @@
       "section": "Walk",
       "number": 10,
       "type": "mc",
-      "prompt": "One bird, two ____.",
+      "prompt": "Which word is the correct plural of tomato?",
       "options": [
-        "birds",
-        "bird"
+        "tomatos",
+        "tomatoes"
       ],
-      "answer": "birds",
-      "rule": "plural -s"
+      "answer": "tomatoes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A11"
     },
     {
       "id": "u20-d1-q11",
@@ -1654,13 +1790,14 @@
       "section": "Walk",
       "number": 11,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "Which word is the correct plural of cat?",
       "options": [
-        "trees",
-        "tree"
+        "cats",
+        "cates"
       ],
-      "answer": "trees",
-      "rule": "plural -s"
+      "answer": "cats",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A12"
     },
     {
       "id": "u20-d1-q12",
@@ -1668,13 +1805,14 @@
       "section": "Walk",
       "number": 12,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "Which word is the correct plural of piano?",
       "options": [
-        "flower",
-        "flowers"
+        "pianos",
+        "pianoes"
       ],
-      "answer": "flowers",
-      "rule": "plural -s"
+      "answer": "pianos",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A13"
     },
     {
       "id": "u20-d1-q13",
@@ -1682,13 +1820,14 @@
       "section": "Walk",
       "number": 13,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "Which word is the correct plural of bench?",
       "options": [
-        "table",
-        "tables"
+        "benchs",
+        "benches"
       ],
-      "answer": "tables",
-      "rule": "plural -s"
+      "answer": "benches",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A14"
     },
     {
       "id": "u20-d1-q14",
@@ -1696,13 +1835,14 @@
       "section": "Walk",
       "number": 14,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "Which word is the correct plural of hero?",
       "options": [
-        "chair",
-        "chairs"
+        "heros",
+        "heroes"
       ],
-      "answer": "chairs",
-      "rule": "plural -s"
+      "answer": "heroes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · A15"
     },
     {
       "id": "u20-d1-q15",
@@ -1710,13 +1850,14 @@
       "section": "Walk",
       "number": 15,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "I have a ____.",
       "options": [
-        "friend",
-        "friends"
+        "book",
+        "books"
       ],
-      "answer": "friends",
-      "rule": "plural -s"
+      "answer": "book",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
     },
     {
       "id": "u20-d1-q16",
@@ -1724,13 +1865,14 @@
       "section": "Walk",
       "number": 16,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "I need two ____.",
       "options": [
-        "teachers",
-        "teacher"
+        "dish",
+        "dishes"
       ],
-      "answer": "teachers",
-      "rule": "plural -s"
+      "answer": "dishes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
     },
     {
       "id": "u20-d1-q17",
@@ -1738,13 +1880,14 @@
       "section": "Walk",
       "number": 17,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "We have three ____.",
       "options": [
-        "students",
-        "student"
+        "dog",
+        "dogs"
       ],
-      "answer": "students",
-      "rule": "plural -s"
+      "answer": "dogs",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
     },
     {
       "id": "u20-d1-q18",
@@ -1752,13 +1895,14 @@
       "section": "Walk",
       "number": 18,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "I need an ____.",
       "options": [
-        "boy",
-        "boys"
+        "ax",
+        "axes"
       ],
-      "answer": "boys",
-      "rule": "plural -s"
+      "answer": "ax",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
     },
     {
       "id": "u20-d1-q19",
@@ -1766,13 +1910,14 @@
       "section": "Walk",
       "number": 19,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "They have two ____.",
       "options": [
-        "girl",
-        "girls"
+        "house",
+        "houses"
       ],
-      "answer": "girls",
-      "rule": "plural -s"
+      "answer": "houses",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
     },
     {
       "id": "u20-d1-q20",
@@ -1780,13 +1925,14 @@
       "section": "Walk",
       "number": 20,
       "type": "mc",
-      "prompt": "I see two ____.",
+      "prompt": "We need two ____.",
       "options": [
-        "toy",
-        "toys"
+        "bag",
+        "bags"
       ],
-      "answer": "toys",
-      "rule": "plural -s"
+      "answer": "bags",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
     },
     {
       "id": "u20-d2-q01",
@@ -1794,9 +1940,10 @@
       "section": "Run",
       "number": 1,
       "type": "fill",
-      "prompt": "One book, two ____. (book)",
-      "answer": "books",
-      "rule": "plural -s"
+      "prompt": "I have three ____. (bag)",
+      "answer": "bags",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
     },
     {
       "id": "u20-d2-q02",
@@ -1804,9 +1951,10 @@
       "section": "Run",
       "number": 2,
       "type": "fill",
-      "prompt": "One pen, three ____. (pen)",
-      "answer": "pens",
-      "rule": "plural -s"
+      "prompt": "I have twenty ____. (book)",
+      "answer": "books",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
     },
     {
       "id": "u20-d2-q03",
@@ -1814,9 +1962,10 @@
       "section": "Run",
       "number": 3,
       "type": "fill",
-      "prompt": "One pencil, four ____. (pencil)",
-      "answer": "pencils",
-      "rule": "plural -s"
+      "prompt": "I have seven ____. (friend)",
+      "answer": "friends",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
     },
     {
       "id": "u20-d2-q04",
@@ -1824,9 +1973,10 @@
       "section": "Run",
       "number": 4,
       "type": "fill",
-      "prompt": "One bag, five ____. (bag)",
-      "answer": "bags",
-      "rule": "plural -s"
+      "prompt": "They have two ____. (bear)",
+      "answer": "bears",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
     },
     {
       "id": "u20-d2-q05",
@@ -1834,9 +1984,10 @@
       "section": "Run",
       "number": 5,
       "type": "fill",
-      "prompt": "One apple, six ____. (apple)",
-      "answer": "apples",
-      "rule": "plural -s"
+      "prompt": "We need five ____. (table)",
+      "answer": "tables",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
     },
     {
       "id": "u20-d2-q06",
@@ -1844,9 +1995,10 @@
       "section": "Run",
       "number": 6,
       "type": "fill",
-      "prompt": "One banana, two ____. (banana)",
-      "answer": "bananas",
-      "rule": "plural -s"
+      "prompt": "They need two ____. (bench)",
+      "answer": "benches",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B7"
     },
     {
       "id": "u20-d2-q07",
@@ -1854,9 +2006,10 @@
       "section": "Run",
       "number": 7,
       "type": "fill",
-      "prompt": "One orange, three ____. (orange)",
-      "answer": "oranges",
-      "rule": "plural -s"
+      "prompt": "They know three ____. (hero)",
+      "answer": "heroes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
     },
     {
       "id": "u20-d2-q08",
@@ -1864,9 +2017,10 @@
       "section": "Run",
       "number": 8,
       "type": "fill",
-      "prompt": "One car, four ____. (car)",
-      "answer": "cars",
-      "rule": "plural -s"
+      "prompt": "I know ten ____. (teacher)",
+      "answer": "teachers",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B9"
     },
     {
       "id": "u20-d2-q09",
@@ -1874,9 +2028,10 @@
       "section": "Run",
       "number": 9,
       "type": "fill",
-      "prompt": "One cup, five ____. (cup)",
-      "answer": "cups",
-      "rule": "plural -s"
+      "prompt": "We need eight ____. (potato)",
+      "answer": "potatoes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B10"
     },
     {
       "id": "u20-d2-q10",
@@ -1884,9 +2039,10 @@
       "section": "Run",
       "number": 10,
       "type": "fill",
-      "prompt": "One hat, six ____. (hat)",
-      "answer": "hats",
-      "rule": "plural -s"
+      "prompt": "I have six ____. (box)",
+      "answer": "boxes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B11"
     },
     {
       "id": "u20-d2-q11",
@@ -1894,9 +2050,10 @@
       "section": "Run",
       "number": 11,
       "type": "fill",
-      "prompt": "One bird, two ____. (bird)",
-      "answer": "birds",
-      "rule": "plural -s"
+      "prompt": "We have two ____. (piano)",
+      "answer": "pianos",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B12"
     },
     {
       "id": "u20-d2-q12",
@@ -1904,9 +2061,10 @@
       "section": "Run",
       "number": 12,
       "type": "fill",
-      "prompt": "One tree, three ____. (tree)",
-      "answer": "trees",
-      "rule": "plural -s"
+      "prompt": "They have four ____. (bus)",
+      "answer": "buses",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B13"
     },
     {
       "id": "u20-d2-q13",
@@ -1914,9 +2072,10 @@
       "section": "Run",
       "number": 13,
       "type": "fill",
-      "prompt": "One flower, four ____. (flower)",
-      "answer": "flowers",
-      "rule": "plural -s"
+      "prompt": "I need five ____. (dish)",
+      "answer": "dishes",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B14"
     },
     {
       "id": "u20-d2-q14",
@@ -1924,9 +2083,10 @@
       "section": "Run",
       "number": 14,
       "type": "fill",
-      "prompt": "One table, five ____. (table)",
-      "answer": "tables",
-      "rule": "plural -s"
+      "prompt": "They need ten ____. (glass)",
+      "answer": "glasses",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B15"
     },
     {
       "id": "u20-d2-q15",
@@ -1934,9 +2094,10 @@
       "section": "Run",
       "number": 15,
       "type": "fill",
-      "prompt": "One chair, six ____. (chair)",
-      "answer": "chairs",
-      "rule": "plural -s"
+      "prompt": "It has snowed for three ____. (day)",
+      "answer": "days",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 3"
     },
     {
       "id": "u20-d2-q16",
@@ -1944,9 +2105,10 @@
       "section": "Run",
       "number": 16,
       "type": "fill",
-      "prompt": "One friend, two ____. (friend)",
-      "answer": "friends",
-      "rule": "plural -s"
+      "prompt": "There are many ____ on the playground for a snowball fight. (child)",
+      "answer": "children",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 4"
     },
     {
       "id": "u20-d2-q17",
@@ -1954,9 +2116,10 @@
       "section": "Run",
       "number": 17,
       "type": "fill",
-      "prompt": "One teacher, three ____. (teacher)",
-      "answer": "teachers",
-      "rule": "plural -s"
+      "prompt": "Crunch, crunch, crunch. His ____ sank into the snow. (foot)",
+      "answer": "feet",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 5"
     },
     {
       "id": "u20-d2-q18",
@@ -1964,9 +2127,10 @@
       "section": "Run",
       "number": 18,
       "type": "fill",
-      "prompt": "One student, four ____. (student)",
-      "answer": "students",
-      "rule": "plural -s"
+      "prompt": "It is raining now! I have two ____ in the classroom! (umbrella)",
+      "answer": "umbrellas",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 6"
     },
     {
       "id": "u20-d2-q19",
@@ -1974,9 +2138,10 @@
       "section": "Run",
       "number": 19,
       "type": "fill",
-      "prompt": "One boy, five ____. (boy)",
-      "answer": "boys",
-      "rule": "plural -s"
+      "prompt": "My ____ are wet! (sock)",
+      "answer": "socks",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 8"
     },
     {
       "id": "u20-d2-q20",
@@ -1984,9 +2149,10 @@
       "section": "Run",
       "number": 20,
       "type": "fill",
-      "prompt": "One girl, six ____. (girl)",
-      "answer": "girls",
-      "rule": "plural -s"
+      "prompt": "I sleep for 10 ____ a day on weekends. It's heaven! (hour)",
+      "answer": "hours",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 10"
     },
     {
       "id": "u20-d3-q01",
@@ -1994,9 +2160,10 @@
       "section": "Jump",
       "number": 1,
       "type": "fill",
-      "prompt": "I see four ____ on the table. (apple)",
-      "answer": "apples",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I want two pen.",
+      "answer": "pens",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A2"
     },
     {
       "id": "u20-d3-q02",
@@ -2004,9 +2171,10 @@
       "section": "Jump",
       "number": 2,
       "type": "fill",
-      "prompt": "Three ____ sit on the sofa. (cat)",
-      "answer": "cats",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: We have five dish.",
+      "answer": "dishes",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A3"
     },
     {
       "id": "u20-d3-q03",
@@ -2014,9 +2182,10 @@
       "section": "Jump",
       "number": 3,
       "type": "fill",
-      "prompt": "Two ____ run in the park. (dog)",
+      "prompt": "Fix the noun: They have two dog.",
       "answer": "dogs",
-      "rule": "plural -s"
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A4"
     },
     {
       "id": "u20-d3-q04",
@@ -2024,9 +2193,10 @@
       "section": "Jump",
       "number": 4,
       "type": "fill",
-      "prompt": "Five ____ are on the desk. (book)",
-      "answer": "books",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I know five girl.",
+      "answer": "girls",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A5"
     },
     {
       "id": "u20-d3-q05",
@@ -2034,9 +2204,10 @@
       "section": "Jump",
       "number": 5,
       "type": "fill",
-      "prompt": "I have three ____ in my bag. (pen)",
-      "answer": "pens",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: They need two benchs.",
+      "answer": "benches",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A6"
     },
     {
       "id": "u20-d3-q06",
@@ -2044,9 +2215,10 @@
       "section": "Jump",
       "number": 6,
       "type": "fill",
-      "prompt": "She has two ____ in her hand. (pencil)",
-      "answer": "pencils",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: They have one sons.",
+      "answer": "son",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A7"
     },
     {
       "id": "u20-d3-q07",
@@ -2054,9 +2226,10 @@
       "section": "Jump",
       "number": 7,
       "type": "fill",
-      "prompt": "Four ____ are in the basket. (banana)",
-      "answer": "bananas",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I have ten book.",
+      "answer": "books",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A8"
     },
     {
       "id": "u20-d3-q08",
@@ -2064,9 +2237,10 @@
       "section": "Jump",
       "number": 8,
       "type": "fill",
-      "prompt": "We have six ____ in the fridge. (orange)",
-      "answer": "oranges",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I want two tomato.",
+      "answer": "tomatoes",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A9"
     },
     {
       "id": "u20-d3-q09",
@@ -2074,9 +2248,10 @@
       "section": "Jump",
       "number": 9,
       "type": "fill",
-      "prompt": "Two ____ stop at the school. (car)",
-      "answer": "cars",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: We have one horses.",
+      "answer": "horse",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A10"
     },
     {
       "id": "u20-d3-q10",
@@ -2084,9 +2259,10 @@
       "section": "Jump",
       "number": 10,
       "type": "fill",
-      "prompt": "Three ____ are on the shelf. (cup)",
-      "answer": "cups",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I have three room.",
+      "answer": "rooms",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A11"
     },
     {
       "id": "u20-d3-q11",
@@ -2094,9 +2270,10 @@
       "section": "Jump",
       "number": 11,
       "type": "fill",
-      "prompt": "The ____ are on the bed. (hat)",
-      "answer": "hats",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: Give me one pencils.",
+      "answer": "pencil",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A12"
     },
     {
       "id": "u20-d3-q12",
@@ -2104,9 +2281,10 @@
       "section": "Jump",
       "number": 12,
       "type": "fill",
-      "prompt": "Five ____ sing in the tree. (bird)",
-      "answer": "birds",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I need ten box.",
+      "answer": "boxes",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A13"
     },
     {
       "id": "u20-d3-q13",
@@ -2114,9 +2292,10 @@
       "section": "Jump",
       "number": 13,
       "type": "fill",
-      "prompt": "Many ____ grow in the garden. (tree)",
-      "answer": "trees",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I have two notebook.",
+      "answer": "notebooks",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A14"
     },
     {
       "id": "u20-d3-q14",
@@ -2124,9 +2303,10 @@
       "section": "Jump",
       "number": 14,
       "type": "fill",
-      "prompt": "Four ____ are in the vase. (flower)",
-      "answer": "flowers",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: They have two piano.",
+      "answer": "pianos",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A15"
     },
     {
       "id": "u20-d3-q15",
@@ -2134,9 +2314,10 @@
       "section": "Jump",
       "number": 15,
       "type": "fill",
-      "prompt": "There are two ____ in the kitchen. (table)",
-      "answer": "tables",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: We have twenty sheeps.",
+      "answer": "sheep",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A2"
     },
     {
       "id": "u20-d3-q16",
@@ -2144,9 +2325,10 @@
       "section": "Jump",
       "number": 16,
       "type": "fill",
-      "prompt": "There are six ____ in the room. (chair)",
-      "answer": "chairs",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I need new jean.",
+      "answer": "jeans",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A3"
     },
     {
       "id": "u20-d3-q17",
@@ -2154,9 +2336,10 @@
       "section": "Jump",
       "number": 17,
       "type": "fill",
-      "prompt": "I play with two ____ after school. (friend)",
-      "answer": "friends",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I wear pant.",
+      "answer": "pants",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A4"
     },
     {
       "id": "u20-d3-q18",
@@ -2164,9 +2347,10 @@
       "section": "Jump",
       "number": 18,
       "type": "fill",
-      "prompt": "The ____ read the books. (teacher)",
-      "answer": "teachers",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: Give me the scissor.",
+      "answer": "scissors",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A5"
     },
     {
       "id": "u20-d3-q19",
@@ -2174,9 +2358,10 @@
       "section": "Jump",
       "number": 19,
       "type": "fill",
-      "prompt": "Ten ____ are in the classroom. (student)",
-      "answer": "students",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: I see five mans.",
+      "answer": "men",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A6"
     },
     {
       "id": "u20-d3-q20",
@@ -2184,9 +2369,10 @@
       "section": "Jump",
       "number": 20,
       "type": "fill",
-      "prompt": "Three ____ play soccer. (boy)",
-      "answer": "boys",
-      "rule": "plural -s"
+      "prompt": "Fix the noun: They have ten gooses.",
+      "answer": "geese",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A7"
     },
     {
       "id": "u20-d4-q01",
@@ -2194,13 +2380,16 @@
       "section": "Fly",
       "number": 1,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "Which word is a plural noun?",
       "options": [
-        "three cat",
-        "three cats"
+        "dish",
+        "mother",
+        "women",
+        "school"
       ],
-      "answer": "three cats",
-      "rule": "plural -s"
+      "answer": "women",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 2"
     },
     {
       "id": "u20-d4-q02",
@@ -2208,13 +2397,16 @@
       "section": "Fly",
       "number": 2,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "Which singular–plural pair is wrong?",
       "options": [
-        "two dogs",
-        "two dog"
+        "boy – boys",
+        "bus – buses",
+        "leaf – leaves",
+        "city – citys"
       ],
-      "answer": "two dogs",
-      "rule": "plural -s"
+      "answer": "city – citys",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 3"
     },
     {
       "id": "u20-d4-q03",
@@ -2222,13 +2414,16 @@
       "section": "Fly",
       "number": 3,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "Which singular–plural pair is wrong?",
       "options": [
-        "three book",
-        "three books"
+        "potato – potatoes",
+        "sheep – sheeps",
+        "man – men",
+        "country – countries"
       ],
-      "answer": "three books",
-      "rule": "plural -s"
+      "answer": "sheep – sheeps",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 4"
     },
     {
       "id": "u20-d4-q04",
@@ -2236,13 +2431,16 @@
       "section": "Fly",
       "number": 4,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "Which singular–plural pair is wrong?",
       "options": [
-        "two pen",
-        "two pens"
+        "child – children",
+        "monkey – monkeys",
+        "foot – feets",
+        "fish – fish"
       ],
-      "answer": "two pens",
-      "rule": "plural -s"
+      "answer": "foot – feets",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 5"
     },
     {
       "id": "u20-d4-q05",
@@ -2250,13 +2448,16 @@
       "section": "Fly",
       "number": 5,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "I need two tomatos.",
       "options": [
-        "three bags",
-        "three bag"
+        "tomato",
+        "tomatoes",
+        "tomatoen",
+        "tomatozes"
       ],
-      "answer": "three bags",
-      "rule": "plural -s"
+      "answer": "tomatoes",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 6"
     },
     {
       "id": "u20-d4-q06",
@@ -2264,13 +2465,16 @@
       "section": "Fly",
       "number": 6,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "We have five puppy.",
       "options": [
-        "two apples",
-        "two apple"
+        "puppys",
+        "puppyes",
+        "puppies",
+        "puppyees"
       ],
-      "answer": "two apples",
-      "rule": "plural -s"
+      "answer": "puppies",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 7"
     },
     {
       "id": "u20-d4-q07",
@@ -2278,13 +2482,16 @@
       "section": "Fly",
       "number": 7,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "They have ten gooses.",
       "options": [
-        "three cars",
-        "three car"
+        "goose",
+        "goosen",
+        "geeses",
+        "geese"
       ],
-      "answer": "three cars",
-      "rule": "plural -s"
+      "answer": "geese",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 8"
     },
     {
       "id": "u20-d4-q08",
@@ -2292,13 +2499,14 @@
       "section": "Fly",
       "number": 8,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "They have two ( childs / children ).",
       "options": [
-        "two cups",
-        "two cup"
+        "childs",
+        "children"
       ],
-      "answer": "two cups",
-      "rule": "plural -s"
+      "answer": "children",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 9"
     },
     {
       "id": "u20-d4-q09",
@@ -2306,13 +2514,14 @@
       "section": "Fly",
       "number": 9,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "We need ten ( dishs / dishes ).",
       "options": [
-        "three hats",
-        "three hat"
+        "dishs",
+        "dishes"
       ],
-      "answer": "three hats",
-      "rule": "plural -s"
+      "answer": "dishes",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 10"
     },
     {
       "id": "u20-d4-q10",
@@ -2320,13 +2529,14 @@
       "section": "Fly",
       "number": 10,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "I need ( scissor / scissors ).",
       "options": [
-        "two birds",
-        "two bird"
+        "scissor",
+        "scissors"
       ],
-      "answer": "two birds",
-      "rule": "plural -s"
+      "answer": "scissors",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 11"
     },
     {
       "id": "u20-d4-q11",
@@ -2334,13 +2544,14 @@
       "section": "Fly",
       "number": 11,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "We have ten ( deer / deers ).",
       "options": [
-        "three trees",
-        "three tree"
+        "deer",
+        "deers"
       ],
-      "answer": "three trees",
-      "rule": "plural -s"
+      "answer": "deer",
+      "rule": "plural nouns",
+      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 12"
     },
     {
       "id": "u20-d4-q12",
@@ -2348,13 +2559,14 @@
       "section": "Fly",
       "number": 12,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "They have two ____.",
       "options": [
-        "two flowers",
-        "two flower"
+        "baby",
+        "babies"
       ],
-      "answer": "two flowers",
-      "rule": "plural -s"
+      "answer": "babies",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
     },
     {
       "id": "u20-d4-q13",
@@ -2362,13 +2574,14 @@
       "section": "Fly",
       "number": 13,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "I need a ____.",
       "options": [
-        "three table",
-        "three tables"
+        "knife",
+        "knives"
       ],
-      "answer": "three tables",
-      "rule": "plural -s"
+      "answer": "knife",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
     },
     {
       "id": "u20-d4-q14",
@@ -2376,13 +2589,14 @@
       "section": "Fly",
       "number": 14,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "I have four ____.",
       "options": [
-        "two chair",
-        "two chairs"
+        "leafs",
+        "leaves"
       ],
-      "answer": "two chairs",
-      "rule": "plural -s"
+      "answer": "leaves",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
     },
     {
       "id": "u20-d4-q15",
@@ -2390,13 +2604,14 @@
       "section": "Fly",
       "number": 15,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "I have two ____.",
       "options": [
-        "three friend",
-        "three friends"
+        "feet",
+        "foots"
       ],
-      "answer": "three friends",
-      "rule": "plural -s"
+      "answer": "feet",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
     },
     {
       "id": "u20-d4-q16",
@@ -2404,13 +2619,14 @@
       "section": "Fly",
       "number": 16,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "We have three ____.",
       "options": [
-        "two teacher",
-        "two teachers"
+        "goose",
+        "geese"
       ],
-      "answer": "two teachers",
-      "rule": "plural -s"
+      "answer": "geese",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
     },
     {
       "id": "u20-d4-q17",
@@ -2418,13 +2634,14 @@
       "section": "Fly",
       "number": 17,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "I wear ____.",
       "options": [
-        "three students",
-        "three student"
+        "glass",
+        "glasses"
       ],
-      "answer": "three students",
-      "rule": "plural -s"
+      "answer": "glasses",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B7"
     },
     {
       "id": "u20-d4-q18",
@@ -2432,13 +2649,14 @@
       "section": "Fly",
       "number": 18,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "They have four ____.",
       "options": [
-        "two boys",
-        "two boy"
+        "children",
+        "childs"
       ],
-      "answer": "two boys",
-      "rule": "plural -s"
+      "answer": "children",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
     },
     {
       "id": "u20-d4-q19",
@@ -2446,13 +2664,14 @@
       "section": "Fly",
       "number": 19,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "We have twelve ____.",
       "options": [
-        "three girls",
-        "three girl"
+        "sheep",
+        "sheeps"
       ],
-      "answer": "three girls",
-      "rule": "plural -s"
+      "answer": "sheep",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B9"
     },
     {
       "id": "u20-d4-q20",
@@ -2460,113 +2679,124 @@
       "section": "Fly",
       "number": 20,
       "type": "mc",
-      "prompt": "Which is correct?",
+      "prompt": "I need ____.",
       "options": [
-        "two toy",
-        "two toys"
+        "pant",
+        "pants"
       ],
-      "answer": "two toys",
-      "rule": "plural -s"
+      "answer": "pants",
+      "rule": "plural nouns",
+      "source": "ZAP ·  · BLUE1 unit02 ·  · B10"
     },
     {
       "id": "u20-d5-q01",
       "day": 5,
       "section": "Write",
       "number": 1,
-      "type": "fill",
-      "prompt": "A: How many cups?   B: Three ____. (cup)",
-      "answer": "cups",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "너는 사슴 한 마리를 보니? (deer)",
+      "answer": "Do you see a deer?",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 1"
     },
     {
       "id": "u20-d5-q02",
       "day": 5,
       "section": "Write",
       "number": 2,
-      "type": "fill",
-      "prompt": "A: How many bags?   B: Four ____. (bag)",
-      "answer": "bags",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "그들은 쌍둥이야. (twin)",
+      "answer": "They are twins.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 2"
     },
     {
       "id": "u20-d5-q03",
       "day": 5,
       "section": "Write",
       "number": 3,
-      "type": "fill",
-      "prompt": "A: What do you see?   B: I see six ____. (bird)",
-      "answer": "birds",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "나는 동물원에서 늑대 두 마리를 본다. (wolf)",
+      "answer": "I see two wolves at the zoo.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 3"
     },
     {
       "id": "u20-d5-q04",
       "day": 5,
       "section": "Write",
       "number": 4,
-      "type": "fill",
-      "prompt": "A: How many apples?   B: Two ____. (apple)",
-      "answer": "apples",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "그것들은 여우 두 마리지, 늑대들이 아니야. (fox, wolf)",
+      "answer": "They are two foxes, not wolves.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 4"
     },
     {
       "id": "u20-d5-q05",
       "day": 5,
       "section": "Write",
       "number": 5,
-      "type": "fill",
-      "prompt": "A: How many cats?   B: Five ____. (cat)",
-      "answer": "cats",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "으악! 나 쥐 세 마리 봤어! (mouse)",
+      "answer": "I saw three mice!",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 5"
     },
     {
       "id": "u20-d5-q06",
       "day": 5,
       "section": "Write",
       "number": 6,
-      "type": "fill",
-      "prompt": "A: How many books?   B: Three ____. (book)",
-      "answer": "books",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "숲에 사슴 다섯 마리가 있어. (deer)",
+      "answer": "There are five deer in the forest.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 6"
     },
     {
       "id": "u20-d5-q07",
       "day": 5,
       "section": "Write",
       "number": 7,
-      "type": "fill",
-      "prompt": "A: What are those?   B: They are ____. (car)",
-      "answer": "cars",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "나는 시골에서 많은 나비들을 본다. (butterfly)",
+      "answer": "I see many butterflies in the countryside.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 7"
     },
     {
       "id": "u20-d5-q08",
       "day": 5,
       "section": "Write",
       "number": 8,
-      "type": "fill",
-      "prompt": "A: How many pens?   B: Six ____. (pen)",
-      "answer": "pens",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "저기 아기 두 명 좀 봐! (baby)",
+      "answer": "Look at the two babies!",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 8"
     },
     {
       "id": "u20-d5-q09",
       "day": 5,
       "section": "Write",
       "number": 9,
-      "type": "fill",
-      "prompt": "A: How many boys?   B: Four ____. (boy)",
-      "answer": "boys",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "공원에서 아이들이 뛴다. (child)",
+      "answer": "Children run in the park.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 9"
     },
     {
       "id": "u20-d5-q10",
       "day": 5,
       "section": "Write",
       "number": 10,
-      "type": "fill",
-      "prompt": "A: What do you have?   B: I have two ____. (hat)",
-      "answer": "hats",
-      "rule": "plural -s"
+      "type": "write",
+      "prompt": "우리 집에는 세 명의 여자가 있는데, 나의 엄마, 언니, 그리고 나다. (woman)",
+      "answer": "There are three women in my house; my mother, my older sister and me.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 10"
     },
     {
       "id": "u20-d5-q11",
@@ -2574,9 +2804,10 @@
       "section": "Write",
       "number": 11,
       "type": "write",
-      "prompt": "two / cat / sit / on the sofa",
-      "answer": "Two cats sit on the sofa.",
-      "rule": "plural -s"
+      "prompt": "너를 위한 선물 하나가 있어. (present)",
+      "answer": "I have a present for you.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 11"
     },
     {
       "id": "u20-d5-q12",
@@ -2584,9 +2815,10 @@
       "section": "Write",
       "number": 12,
       "type": "write",
-      "prompt": "three / dog / run / in the park",
-      "answer": "Three dogs run in the park.",
-      "rule": "plural -s"
+      "prompt": "그것은 진짜 짧은 다리를 가졌어! (leg)",
+      "answer": "It has really short legs!",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 12"
     },
     {
       "id": "u20-d5-q13",
@@ -2594,9 +2826,10 @@
       "section": "Write",
       "number": 13,
       "type": "write",
-      "prompt": "four / book / are / on the desk",
-      "answer": "Four books are on the desk.",
-      "rule": "plural -s"
+      "prompt": "냉장고에 오렌지 하나가 있어. (orange)",
+      "answer": "There is an orange in the refrigerator.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p14 · Practice 3 item 13"
     },
     {
       "id": "u20-d5-q14",
@@ -2604,9 +2837,10 @@
       "section": "Write",
       "number": 14,
       "type": "write",
-      "prompt": "five / apple / are / in the bag",
-      "answer": "Five apples are in the bag.",
-      "rule": "plural -s"
+      "prompt": "눈을 감아 봐. (eye)",
+      "answer": "Close your eyes.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 14"
     },
     {
       "id": "u20-d5-q15",
@@ -2614,9 +2848,10 @@
       "section": "Write",
       "number": 15,
       "type": "write",
-      "prompt": "two / bird / fly / in the sky",
-      "answer": "Two birds fly in the sky.",
-      "rule": "plural -s"
+      "prompt": "내 발가락들이 느껴지지 않아. (toe)",
+      "answer": "I don't feel my toes.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 15"
     },
     {
       "id": "u20-d5-q16",
@@ -2624,9 +2859,10 @@
       "section": "Write",
       "number": 16,
       "type": "write",
-      "prompt": "three / girl / sing / a song",
-      "answer": "Three girls sing a song.",
-      "rule": "plural -s"
+      "prompt": "나 결국 고양이 한 마리 생겼어! (cat)",
+      "answer": "I finally got a cat!",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 16"
     },
     {
       "id": "u20-d5-q17",
@@ -2634,9 +2870,10 @@
       "section": "Write",
       "number": 17,
       "type": "write",
-      "prompt": "four / boy / play / a game",
-      "answer": "Four boys play a game.",
-      "rule": "plural -s"
+      "prompt": "그게 내 바지 위에 오줌 쌌어. (pant)",
+      "answer": "It peed on my pants.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 17"
     },
     {
       "id": "u20-d5-q18",
@@ -2644,9 +2881,10 @@
       "section": "Write",
       "number": 18,
       "type": "write",
-      "prompt": "six / flower / are / in the cup",
-      "answer": "Six flowers are in the cup.",
-      "rule": "plural -s"
+      "prompt": "저는 바지 한 벌과 신발 두 켤레가 필요해요. (pant, shoe)",
+      "answer": "I need a pair of pants and two pairs of shoes.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 18"
     },
     {
       "id": "u20-d5-q19",
@@ -2654,9 +2892,10 @@
       "section": "Write",
       "number": 19,
       "type": "write",
-      "prompt": "two / toy / are / in the box",
-      "answer": "Two toys are in the box.",
-      "rule": "plural -s"
+      "prompt": "캡틴 아메리카와 아이언 맨은 내가 가장 좋아하는 영웅들이야! (hero)",
+      "answer": "Captain America and Iron Man are my favorite heroes!",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 19"
     },
     {
       "id": "u20-d5-q20",
@@ -2664,9 +2903,10 @@
       "section": "Write",
       "number": 20,
       "type": "write",
-      "prompt": "three / car / stop / at the school",
-      "answer": "Three cars stop at the school.",
-      "rule": "plural -s"
+      "prompt": "나는 안경을 쓴다. (glass)",
+      "answer": "I wear glasses.",
+      "rule": "plural nouns",
+      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 20"
     }
   ]
 }
