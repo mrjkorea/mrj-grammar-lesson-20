@@ -195,14 +195,15 @@ d4_wrong = [("chair", 2), ("egg", 3), ("cup", 4), ("hat", 2), ("bed", 5),
             ("door", 3), ("window", 4), ("tree", 2), ("star", 3), ("ball", 1)]
 for k, (sing, n) in enumerate(d4_wrong, 11):
     good = f"I see {NUM_WORD[n]} {form(sing, n)}."
+    # "NOT correct" needs exactly one wrong option, so include a second
+    # distinct correct sentence alongside the wrong one.
+    n_other = 1 if n != 1 else 2
+    good2 = f"I see {NUM_WORD[n_other]} {form(sing, n_other)}."
     if n == 1:
-        bad1 = f"I see {NUM_WORD[n]} {plural(sing)}."
-        bad2 = f"I see two {sing}."
+        wrong = f"I see {NUM_WORD[n]} {plural(sing)}."
     else:
-        bad1 = f"I see {NUM_WORD[n]} {sing}."
-        bad2 = f"I see one {plural(sing)}."
-    wrong = bad1
-    opts = [good, wrong, bad2]
+        wrong = f"I see {NUM_WORD[n]} {sing}."
+    opts = [good, wrong, good2]
     opts = opts[(k % 3):] + opts[:(k % 3)]
     day4.append(mk(
         f"u20-d4-q{k:02d}", 4, k, "mc",
@@ -293,6 +294,7 @@ for q in allq:
     assert q["prompt"] and q["answer"], q
     if q["type"] == "mc":
         assert len(q["options"]) >= 2 and q["answer"] in q["options"], q
+        assert len(q["options"]) == len(set(q["options"])), ("duplicate option", q)
     key = (q["type"], q["prompt"].strip().lower(), q["answer"].strip().lower())
     assert key not in seen, ("duplicate", key)
     seen.add(key)
@@ -323,6 +325,35 @@ for q in allq:
     for w in ans_words:
         if w.endswith("s") and w not in allowed and w not in {"is", "see", "this"}:
             raise AssertionError((q["id"], "unexpected plural", w, q["answer"]))
+
+# Sentence-choice validation: "Which sentence is correct?" must have exactly
+# one correct option; "Which sentence is NOT correct?" must have exactly one
+# wrong option (two correct options) so there is only one valid answer.
+singular_forms = {n[0] for n in NOUNS}
+plural_to_singular = {plural(n[0]): n[0] for n in NOUNS}
+number_from_word = {v: k for k, v in NUM_WORD.items()}
+
+def sentence_is_correct(sentence):
+    m = re.fullmatch(r"I see (one|two|three|four|five) ([a-z]+)\.", sentence)
+    if not m:
+        return False
+    n = number_from_word[m.group(1)]
+    noun = m.group(2)
+    if noun in singular_forms:
+        return n == 1
+    if noun in plural_to_singular:
+        return n > 1
+    return False
+
+for q in allq:
+    if q["type"] == "mc" and q["prompt"].startswith("Which sentence"):
+        correct_count = sum(sentence_is_correct(o) for o in q["options"])
+        if "NOT correct" in q["prompt"]:
+            assert correct_count == 2, (q["id"], "NOT-correct item needs exactly one wrong option", q)
+            assert not sentence_is_correct(q["answer"]), q
+        else:
+            assert correct_count == 1, (q["id"], "correct-sentence item needs exactly one correct option", q)
+            assert sentence_is_correct(q["answer"]), q
 
 data = {
     "unit": 20,

@@ -922,7 +922,7 @@
         "day": 4,
         "section": "Fly",
         "options": [
-          "I see one chairs.",
+          "I see one chair.",
           "I see two chairs.",
           "I see two chair."
         ]
@@ -940,7 +940,7 @@
         "options": [
           "I see three eggs.",
           "I see three egg.",
-          "I see one eggs."
+          "I see one egg."
         ]
       },
       {
@@ -955,7 +955,7 @@
         "section": "Fly",
         "options": [
           "I see four cup.",
-          "I see one cups.",
+          "I see one cup.",
           "I see four cups."
         ]
       },
@@ -970,7 +970,7 @@
         "day": 4,
         "section": "Fly",
         "options": [
-          "I see one hats.",
+          "I see one hat.",
           "I see two hats.",
           "I see two hat."
         ]
@@ -988,7 +988,7 @@
         "options": [
           "I see five beds.",
           "I see five bed.",
-          "I see one beds."
+          "I see one bed."
         ]
       },
       {
@@ -1003,7 +1003,7 @@
         "section": "Fly",
         "options": [
           "I see three door.",
-          "I see one doors.",
+          "I see one door.",
           "I see three doors."
         ]
       },
@@ -1018,7 +1018,7 @@
         "day": 4,
         "section": "Fly",
         "options": [
-          "I see one windows.",
+          "I see one window.",
           "I see four windows.",
           "I see four window."
         ]
@@ -1036,7 +1036,7 @@
         "options": [
           "I see two trees.",
           "I see two tree.",
-          "I see one trees."
+          "I see one tree."
         ]
       },
       {
@@ -1051,7 +1051,7 @@
         "section": "Fly",
         "options": [
           "I see three star.",
-          "I see one stars.",
+          "I see one star.",
           "I see three stars."
         ]
       },
@@ -1066,7 +1066,7 @@
         "day": 4,
         "section": "Fly",
         "options": [
-          "I see two ball.",
+          "I see two balls.",
           "I see one ball.",
           "I see one balls."
         ]
@@ -2524,7 +2524,7 @@
       "day": 4,
       "section": "Fly",
       "options": [
-        "I see one chairs.",
+        "I see one chair.",
         "I see two chairs.",
         "I see two chair."
       ]
@@ -2542,7 +2542,7 @@
       "options": [
         "I see three eggs.",
         "I see three egg.",
-        "I see one eggs."
+        "I see one egg."
       ]
     },
     {
@@ -2557,7 +2557,7 @@
       "section": "Fly",
       "options": [
         "I see four cup.",
-        "I see one cups.",
+        "I see one cup.",
         "I see four cups."
       ]
     },
@@ -2572,7 +2572,7 @@
       "day": 4,
       "section": "Fly",
       "options": [
-        "I see one hats.",
+        "I see one hat.",
         "I see two hats.",
         "I see two hat."
       ]
@@ -2590,7 +2590,7 @@
       "options": [
         "I see five beds.",
         "I see five bed.",
-        "I see one beds."
+        "I see one bed."
       ]
     },
     {
@@ -2605,7 +2605,7 @@
       "section": "Fly",
       "options": [
         "I see three door.",
-        "I see one doors.",
+        "I see one door.",
         "I see three doors."
       ]
     },
@@ -2620,7 +2620,7 @@
       "day": 4,
       "section": "Fly",
       "options": [
-        "I see one windows.",
+        "I see one window.",
         "I see four windows.",
         "I see four window."
       ]
@@ -2638,7 +2638,7 @@
       "options": [
         "I see two trees.",
         "I see two tree.",
-        "I see one trees."
+        "I see one tree."
       ]
     },
     {
@@ -2653,7 +2653,7 @@
       "section": "Fly",
       "options": [
         "I see three star.",
-        "I see one stars.",
+        "I see one star.",
         "I see three stars."
       ]
     },
@@ -2668,7 +2668,7 @@
       "day": 4,
       "section": "Fly",
       "options": [
-        "I see two ball.",
+        "I see two balls.",
         "I see one ball.",
         "I see one balls."
       ]
