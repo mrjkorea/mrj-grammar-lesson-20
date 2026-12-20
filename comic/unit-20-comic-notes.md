@@ -1,11 +1,13 @@
 # Unit 20 Comic Notes — v2
 
+**Style correction, Jay 20 Dec 2026:** The required comic style is **Korean webtoon style (Korean webtoon look)**, not kawaii. Kawaii was a mistake/hallucination in the earlier settings. The existing PDF below was generated with the wrong kawaii setting and must be remade in Korean webtoon style later. No comic media was changed on 20 Dec 2026.
+
 - Lesson: 20 — one cat / two cats (plural -s).
 - Purpose: fun, funny real-life example of plural -s. Not the explanation. English only, no translation.
 - Notebook: **One Cat, Fifty Cats, Zero Cats** — https://notebook.google.com/notebook/7365d2b0-39c5-42ec-914e-60c80cfdf493
 - Source script: `unit-20-comic-script-v2.md` (also pasted into NotebookLM as the source).
-- Settings: Kawaii, portrait, Medium, English, 1 source, direction: follow the 6-page script exactly.
-- Result: **6 pages**, 1512 × 2688, 26 MB PDF: `unit-20-comic-kawaii-v2.pdf` (same as `unit-20-comic-kawaii.pdf`). Title: **Fifty Cats and One Dog**.
+- Old wrong settings (do not reuse): Kawaii, portrait, Medium, English, 1 source. Correct future setting: Korean webtoon style (Korean webtoon look), not kawaii, portrait, English, follow the 6-page script exactly.
+- Result (wrong kawaii draft, kept for reference only): **6 pages**, 1512 × 2688, 26 MB PDF: `unit-20-comic-kawaii-v2.pdf` (same as `unit-20-comic-kawaii.pdf`). Title: **Fifty Cats and One Dog**. Must be remade in Korean webtoon style.
 - Page check (all 6 read at full size):
   1. One cat. — correct.
   2. Two cats. — correct.

@@ -1,6 +1,6 @@
 # One Cat, Fifty Cats, Zero Cats! — Lesson 20 comic script
 
-Style: Kawaii, portrait webtoon, bright warm colors, funny and lively. English only.
+Style: Korean webtoon style (Korean webtoon look), portrait webtoon, not kawaii, bright warm colors, funny and lively. English only.
 Cast lock: The main cat is a small round orange cat with a yellow straw hat, big shiny eyes, and a huge happy smile. Every other cat looks like the same orange cat with a yellow straw hat. The dog is one big friendly brown dog with floppy ears and a green bow tie. Keep the same characters on every page.
 
 Page 1 — "One cat."

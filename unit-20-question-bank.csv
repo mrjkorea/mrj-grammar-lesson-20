@@ -1,131 +1,131 @@
 ﻿id,part,number,type,prompt,options,answer,rule,source
-u20-d1-q01,Day 1 Walk,1,mc,Which word is the correct plural of house?,houses | housese,houses,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A2
-u20-d1-q02,Day 1 Walk,2,mc,Which word is the correct plural of glass?,glass | glasses,glasses,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A3
-u20-d1-q03,Day 1 Walk,3,mc,Which word is the correct plural of building?,buildings | buildinges,buildings,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A4
-u20-d1-q04,Day 1 Walk,4,mc,Which word is the correct plural of dish?,dishs | dishes,dishes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A5
-u20-d1-q05,Day 1 Walk,5,mc,Which word is the correct plural of cap?,caps | capes,caps,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A6
-u20-d1-q06,Day 1 Walk,6,mc,Which word is the correct plural of bus?,buss | buses,buses,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A7
-u20-d1-q07,Day 1 Walk,7,mc,Which word is the correct plural of potato?,potatos | potatoes,potatoes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A8
-u20-d1-q08,Day 1 Walk,8,mc,Which word is the correct plural of fox?,foxs | foxes,foxes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A9
-u20-d1-q09,Day 1 Walk,9,mc,Which word is the correct plural of student?,students | studentes,students,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A10
-u20-d1-q10,Day 1 Walk,10,mc,Which word is the correct plural of tomato?,tomatos | tomatoes,tomatoes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A11
-u20-d1-q11,Day 1 Walk,11,mc,Which word is the correct plural of cat?,cats | cates,cats,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A12
-u20-d1-q12,Day 1 Walk,12,mc,Which word is the correct plural of piano?,pianos | pianoes,pianos,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A13
-u20-d1-q13,Day 1 Walk,13,mc,Which word is the correct plural of bench?,benchs | benches,benches,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A14
-u20-d1-q14,Day 1 Walk,14,mc,Which word is the correct plural of hero?,heros | heroes,heroes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · A15
-u20-d1-q15,Day 1 Walk,15,mc,I have a ____.,book | books,book,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B2
-u20-d1-q16,Day 1 Walk,16,mc,I need two ____.,dish | dishes,dishes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B3
-u20-d1-q17,Day 1 Walk,17,mc,We have three ____.,dog | dogs,dogs,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B4
-u20-d1-q18,Day 1 Walk,18,mc,I need an ____.,ax | axes,ax,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B5
-u20-d1-q19,Day 1 Walk,19,mc,They have two ____.,house | houses,houses,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B6
-u20-d1-q20,Day 1 Walk,20,mc,We need two ____.,bag | bags,bags,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B8
-u20-d2-q01,Day 2 Run,1,fill,I have three ____. (bag),,bags,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B2
-u20-d2-q02,Day 2 Run,2,fill,I have twenty ____. (book),,books,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B3
-u20-d2-q03,Day 2 Run,3,fill,I have seven ____. (friend),,friends,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B4
-u20-d2-q04,Day 2 Run,4,fill,They have two ____. (bear),,bears,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B5
-u20-d2-q05,Day 2 Run,5,fill,We need five ____. (table),,tables,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B6
-u20-d2-q06,Day 2 Run,6,fill,They need two ____. (bench),,benches,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B7
-u20-d2-q07,Day 2 Run,7,fill,They know three ____. (hero),,heroes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B8
-u20-d2-q08,Day 2 Run,8,fill,I know ten ____. (teacher),,teachers,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B9
-u20-d2-q09,Day 2 Run,9,fill,We need eight ____. (potato),,potatoes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B10
-u20-d2-q10,Day 2 Run,10,fill,I have six ____. (box),,boxes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B11
-u20-d2-q11,Day 2 Run,11,fill,We have two ____. (piano),,pianos,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B12
-u20-d2-q12,Day 2 Run,12,fill,They have four ____. (bus),,buses,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B13
-u20-d2-q13,Day 2 Run,13,fill,I need five ____. (dish),,dishes,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B14
-u20-d2-q14,Day 2 Run,14,fill,They need ten ____. (glass),,glasses,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B15
-u20-d2-q15,Day 2 Run,15,fill,It has snowed for three ____. (day),,days,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 3
-u20-d2-q16,Day 2 Run,16,fill,There are many ____ on the playground for a snowball fight. (child),,children,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 4
-u20-d2-q17,Day 2 Run,17,fill,"Crunch, crunch, crunch. His ____ sank into the snow. (foot)",,feet,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 5
-u20-d2-q18,Day 2 Run,18,fill,It is raining now! I have two ____ in the classroom! (umbrella),,umbrellas,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 6
-u20-d2-q19,Day 2 Run,19,fill,My ____ are wet! (sock),,socks,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 8
-u20-d2-q20,Day 2 Run,20,fill,I sleep for 10 ____ a day on weekends. It's heaven! (hour),,hours,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 10
-u20-d3-q01,Day 3 Jump,1,fill,Fix the noun: I want two pen.,,pens,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A2
-u20-d3-q02,Day 3 Jump,2,fill,Fix the noun: We have five dish.,,dishes,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A3
-u20-d3-q03,Day 3 Jump,3,fill,Fix the noun: They have two dog.,,dogs,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A4
-u20-d3-q04,Day 3 Jump,4,fill,Fix the noun: I know five girl.,,girls,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A5
-u20-d3-q05,Day 3 Jump,5,fill,Fix the noun: They need two benchs.,,benches,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A6
-u20-d3-q06,Day 3 Jump,6,fill,Fix the noun: They have one sons.,,son,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A7
-u20-d3-q07,Day 3 Jump,7,fill,Fix the noun: I have ten book.,,books,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A8
-u20-d3-q08,Day 3 Jump,8,fill,Fix the noun: I want two tomato.,,tomatoes,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A9
-u20-d3-q09,Day 3 Jump,9,fill,Fix the noun: We have one horses.,,horse,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A10
-u20-d3-q10,Day 3 Jump,10,fill,Fix the noun: I have three room.,,rooms,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A11
-u20-d3-q11,Day 3 Jump,11,fill,Fix the noun: Give me one pencils.,,pencil,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A12
-u20-d3-q12,Day 3 Jump,12,fill,Fix the noun: I need ten box.,,boxes,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A13
-u20-d3-q13,Day 3 Jump,13,fill,Fix the noun: I have two notebook.,,notebooks,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A14
-u20-d3-q14,Day 3 Jump,14,fill,Fix the noun: They have two piano.,,pianos,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A15
-u20-d3-q15,Day 3 Jump,15,fill,Fix the noun: We have twenty sheeps.,,sheep,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A2
-u20-d3-q16,Day 3 Jump,16,fill,Fix the noun: I need new jean.,,jeans,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A3
-u20-d3-q17,Day 3 Jump,17,fill,Fix the noun: I wear pant.,,pants,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A4
-u20-d3-q18,Day 3 Jump,18,fill,Fix the noun: Give me the scissor.,,scissors,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A5
-u20-d3-q19,Day 3 Jump,19,fill,Fix the noun: I see five mans.,,men,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A6
-u20-d3-q20,Day 3 Jump,20,fill,Fix the noun: They have ten gooses.,,geese,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A7
-u20-d4-q01,Day 4 Fly,1,mc,Which word is a plural noun?,dish | mother | women | school,women,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 2
-u20-d4-q02,Day 4 Fly,2,mc,Which singular–plural pair is wrong?,boy – boys | bus – buses | leaf – leaves | city – citys,city – citys,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 3
-u20-d4-q03,Day 4 Fly,3,mc,Which singular–plural pair is wrong?,potato – potatoes | sheep – sheeps | man – men | country – countries,sheep – sheeps,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 4
-u20-d4-q04,Day 4 Fly,4,mc,Which singular–plural pair is wrong?,child – children | monkey – monkeys | foot – feets | fish – fish,foot – feets,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 5
-u20-d4-q05,Day 4 Fly,5,mc,I need two tomatos.,tomato | tomatoes | tomatoen | tomatozes,tomatoes,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 6
-u20-d4-q06,Day 4 Fly,6,mc,We have five puppy.,puppys | puppyes | puppies | puppyees,puppies,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 7
-u20-d4-q07,Day 4 Fly,7,mc,They have ten gooses.,goose | goosen | geeses | geese,geese,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 8
-u20-d4-q08,Day 4 Fly,8,mc,They have two ( childs / children ).,childs | children,children,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 9
-u20-d4-q09,Day 4 Fly,9,mc,We need ten ( dishs / dishes ).,dishs | dishes,dishes,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 10
-u20-d4-q10,Day 4 Fly,10,mc,I need ( scissor / scissors ).,scissor | scissors,scissors,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 11
-u20-d4-q11,Day 4 Fly,11,mc,We have ten ( deer / deers ).,deer | deers,deer,plural nouns,ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 12
-u20-d4-q12,Day 4 Fly,12,mc,They have two ____.,baby | babies,babies,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B2
-u20-d4-q13,Day 4 Fly,13,mc,I need a ____.,knife | knives,knife,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B3
-u20-d4-q14,Day 4 Fly,14,mc,I have four ____.,leafs | leaves,leaves,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B4
-u20-d4-q15,Day 4 Fly,15,mc,I have two ____.,feet | foots,feet,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B5
-u20-d4-q16,Day 4 Fly,16,mc,We have three ____.,goose | geese,geese,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B6
-u20-d4-q17,Day 4 Fly,17,mc,I wear ____.,glass | glasses,glasses,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B7
-u20-d4-q18,Day 4 Fly,18,mc,They have four ____.,children | childs,children,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B8
-u20-d4-q19,Day 4 Fly,19,mc,We have twelve ____.,sheep | sheeps,sheep,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B9
-u20-d4-q20,Day 4 Fly,20,mc,I need ____.,pant | pants,pants,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B10
-u20-d5-q01,Day 5 Write,1,write,너는 사슴 한 마리를 보니? (deer),,Do you see a deer?,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 1
-u20-d5-q02,Day 5 Write,2,write,그들은 쌍둥이야. (twin),,They are twins.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 2
-u20-d5-q03,Day 5 Write,3,write,나는 동물원에서 늑대 두 마리를 본다. (wolf),,I see two wolves at the zoo.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 3
-u20-d5-q04,Day 5 Write,4,write,"그것들은 여우 두 마리지, 늑대들이 아니야. (fox, wolf)",,"They are two foxes, not wolves.",plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 4
-u20-d5-q05,Day 5 Write,5,write,으악! 나 쥐 세 마리 봤어! (mouse),,I saw three mice!,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 5
-u20-d5-q06,Day 5 Write,6,write,숲에 사슴 다섯 마리가 있어. (deer),,There are five deer in the forest.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 6
-u20-d5-q07,Day 5 Write,7,write,나는 시골에서 많은 나비들을 본다. (butterfly),,I see many butterflies in the countryside.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 7
-u20-d5-q08,Day 5 Write,8,write,저기 아기 두 명 좀 봐! (baby),,Look at the two babies!,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 8
-u20-d5-q09,Day 5 Write,9,write,공원에서 아이들이 뛴다. (child),,Children run in the park.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 9
-u20-d5-q10,Day 5 Write,10,write,"우리 집에는 세 명의 여자가 있는데, 나의 엄마, 언니, 그리고 나다. (woman)",,"There are three women in my house; my mother, my older sister and me.",plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 10
-u20-d5-q11,Day 5 Write,11,write,너를 위한 선물 하나가 있어. (present),,I have a present for you.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 11
-u20-d5-q12,Day 5 Write,12,write,그것은 진짜 짧은 다리를 가졌어! (leg),,It has really short legs!,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 12
-u20-d5-q13,Day 5 Write,13,write,냉장고에 오렌지 하나가 있어. (orange),,There is an orange in the refrigerator.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p14 · Practice 3 item 13
-u20-d5-q14,Day 5 Write,14,write,눈을 감아 봐. (eye),,Close your eyes.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 14
-u20-d5-q15,Day 5 Write,15,write,내 발가락들이 느껴지지 않아. (toe),,I don't feel my toes.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 15
-u20-d5-q16,Day 5 Write,16,write,나 결국 고양이 한 마리 생겼어! (cat),,I finally got a cat!,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 16
-u20-d5-q17,Day 5 Write,17,write,그게 내 바지 위에 오줌 쌌어. (pant),,It peed on my pants.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 17
-u20-d5-q18,Day 5 Write,18,write,"저는 바지 한 벌과 신발 두 켤레가 필요해요. (pant, shoe)",,I need a pair of pants and two pairs of shoes.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 18
-u20-d5-q19,Day 5 Write,19,write,캡틴 아메리카와 아이언 맨은 내가 가장 좋아하는 영웅들이야! (hero),,Captain America and Iron Man are my favorite heroes!,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 19
-u20-d5-q20,Day 5 Write,20,write,나는 안경을 쓴다. (glass),,I wear glasses.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 20
-u20-test-q01,Unit Test,1,mc,Which word is NOT a countable noun?,box | water | bag | day,water,plural nouns,ZAP Blue 1 · Unit 02 · Review 02 · 1
-u20-test-q02,Unit Test,2,mc,Choose the correct plural of woman.,women | womans,women,plural nouns,ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B2
-u20-test-q03,Unit Test,3,mc,Choose the correct plural of child.,childs | children,children,plural nouns,ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B3
-u20-test-q04,Unit Test,4,mc,Choose the correct plural of mouse.,mice | mouses,mice,plural nouns,ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B4
-u20-test-q05,Unit Test,5,mc,Choose the correct plural of sheep.,sheeps | sheep,sheep,plural nouns,ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B5
-u20-test-q06,Unit Test,6,mc,Choose the correct plural of foot.,feet | foots,feet,plural nouns,ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B6
-u20-test-q07,Unit Test,7,mc,Choose the correct plural of ox.,oxes | oxen,oxen,plural nouns,ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B7
-u20-test-q08,Unit Test,8,mc,Choose the correct plural of goose.,geese | gooses,geese,plural nouns,ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B8
-u20-test-q09,Unit Test,9,mc,Choose the correct plural of tooth.,teeth | toothes,teeth,plural nouns,ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B9
-u20-test-q10,Unit Test,10,mc,Choose the correct plural of deer.,deer | deers,deer,plural nouns,ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B10
-u20-test-q11,Unit Test,11,fill,I know four ____. (city),,cities,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B11
-u20-test-q12,Unit Test,12,fill,I have many ____. (leaf),,leaves,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B12
-u20-test-q13,Unit Test,13,fill,They have two ____. (child),,children,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B13
-u20-test-q14,Unit Test,14,fill,I see four ____. (man),,men,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B14
-u20-test-q15,Unit Test,15,fill,I see two ____. (wolf),,wolves,plural nouns,ZAP ·  · BLUE1 unit02 ·  · B15
-u20-test-q16,Unit Test,16,fill,They have two ____. (knife),,knives,plural nouns,ZAP Blue 1 · Unit 02 · Review 02 · 13
-u20-test-q17,Unit Test,17,fill,I have three ____. (goose),,geese,plural nouns,ZAP Blue 1 · Unit 02 · Review 02 · 14
-u20-test-q18,Unit Test,18,fill,We see two ____. (baby),,babies,plural nouns,ZAP Blue 1 · Unit 02 · Review 02 · 15
-u20-test-q19,Unit Test,19,fill,I wear ____. (glass),,glasses,plural nouns,ZAP Blue 1 · Unit 02 · Review 02 · 16
-u20-test-q20,Unit Test,20,fill,They have ten ____. (sheep),,sheep,plural nouns,ZAP Blue 1 · Unit 02 · Review 02 · 17
-u20-test-q21,Unit Test,21,write,Dad ate ____ this morning. (apple),,Dad ate an apple this morning.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp10 · Practice 2 item 2
-u20-test-q22,Unit Test,22,write,Do you want me to lend you ____? (umbrella),,Do you want me to lend you an umbrella?,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp10 · Practice 2 item 7
-u20-test-q23,Unit Test,23,write,There are seven ____ in a week. (day),,There are seven days in a week.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 9
-u20-test-q24,Unit Test,24,write,Would you put these two ____ out? (box),,Would you put these two boxes out?,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 12
-u20-test-q25,Unit Test,25,write,Can you sweep the fallen ____ in the yard? (leaf),,Can you sweep the fallen leaves in the yard?,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 13
-u20-test-q26,Unit Test,26,write,Please tell me some fun ____. (story),,Please tell me some fun stories.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 14
-u20-test-q27,Unit Test,27,write,Brush your ____ after eating chocolate! (tooth),,Brush your teeth after eating chocolate!,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 15
-u20-test-q28,Unit Test,28,write,"All ____ must choose between two ____. (man, path)",,All men must choose between two paths.,plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 16
-u20-test-q29,Unit Test,29,write,"____ are ____, not food. (fish, friend)",,"Fish are friends, not food.",plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 17
-u20-test-q30,Unit Test,30,write,"All our ____ can come true, if we have the courage to pursue them. (dream)",,"All our dreams can come true, if we have the courage to pursue them.",plural nouns,초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 20
+u20-d1-q01,Day 1 Walk,1,mc,More than one cat?,cat | cats,cats,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d1-q02,Day 1 Walk,2,mc,More than one dog?,dog | dogs,dogs,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d1-q03,Day 1 Walk,3,mc,More than one book?,book | books,books,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d1-q04,Day 1 Walk,4,mc,More than one pen?,pen | pens,pens,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d1-q05,Day 1 Walk,5,mc,More than one bag?,bag | bags,bags,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d1-q06,Day 1 Walk,6,mc,More than one apple?,apple | apples,apples,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d1-q07,Day 1 Walk,7,mc,More than one shoe?,shoe | shoes,shoes,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d1-q08,Day 1 Walk,8,mc,More than one flower?,flower | flowers,flowers,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d1-q09,Day 1 Walk,9,mc,More than one table?,table | tables,tables,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q10,Day 1 Walk,10,mc,More than one car?,car | cars,cars,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q11,Day 1 Walk,11,mc,Choose: I see one ____.,banana | bananas,banana,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q12,Day 1 Walk,12,mc,Choose: I see two ____.,friend | friends,friends,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q13,Day 1 Walk,13,mc,Choose: I see three ____.,student | students,students,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q14,Day 1 Walk,14,mc,Choose: I see four ____.,teacher | teachers,teachers,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q15,Day 1 Walk,15,mc,Choose: I see five ____.,bird | birds,birds,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q16,Day 1 Walk,16,mc,Choose: I see one ____.,chair | chairs,chair,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q17,Day 1 Walk,17,mc,Choose: I see two ____.,egg | eggs,eggs,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q18,Day 1 Walk,18,mc,Choose: I see three ____.,cup | cups,cups,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q19,Day 1 Walk,19,mc,Choose: I see four ____.,hat | hats,hats,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d1-q20,Day 1 Walk,20,mc,Choose: I see five ____.,bed | beds,beds,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q01,Day 2 Run,1,fill,I see one ____. (door),,door,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q02,Day 2 Run,2,fill,I see two ____. (window),,windows,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q03,Day 2 Run,3,fill,I see three ____. (tree),,trees,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q04,Day 2 Run,4,fill,I see four ____. (star),,stars,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q05,Day 2 Run,5,fill,I see five ____. (ball),,balls,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q06,Day 2 Run,6,fill,I see one ____. (doll),,doll,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q07,Day 2 Run,7,fill,I see two ____. (truck),,trucks,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q08,Day 2 Run,8,fill,I see three ____. (train),,trains,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q09,Day 2 Run,9,fill,I see four ____. (boat),,boats,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q10,Day 2 Run,10,fill,I see five ____. (plane),,planes,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q11,Day 2 Run,11,fill,I see one ____. (room),,room,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q12,Day 2 Run,12,fill,I see two ____. (building),,buildings,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q13,Day 2 Run,13,fill,I see three ____. (piano),,pianos,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q14,Day 2 Run,14,fill,I see four ____. (leg),,legs,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q15,Day 2 Run,15,fill,I see five ____. (eye),,eyes,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q16,Day 2 Run,16,fill,I see one ____. (toe),,toe,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q17,Day 2 Run,17,fill,I see two ____. (umbrella),,umbrellas,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q18,Day 2 Run,18,fill,I see three ____. (sock),,socks,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q19,Day 2 Run,19,fill,I see four ____. (toy),,toys,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d2-q20,Day 2 Run,20,fill,I see five ____. (key),,keys,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d3-q01,Day 3 Jump,1,fill,Fix the noun: I see two cat.,,cats,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q02,Day 3 Jump,2,fill,Fix the noun: I see three dog.,,dogs,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q03,Day 3 Jump,3,fill,Fix the noun: I see four book.,,books,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q04,Day 3 Jump,4,fill,Fix the noun: I see two pen.,,pens,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q05,Day 3 Jump,5,fill,Fix the noun: I see five bag.,,bags,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q06,Day 3 Jump,6,fill,Fix the noun: I see three apple.,,apples,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q07,Day 3 Jump,7,fill,Fix the noun: I see four flower.,,flowers,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q08,Day 3 Jump,8,fill,Fix the noun: I see two table.,,tables,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d3-q09,Day 3 Jump,9,fill,Fix the noun: I see three car.,,cars,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d3-q10,Day 3 Jump,10,fill,Fix the noun: I see five bird.,,birds,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d3-q11,Day 3 Jump,11,fill,Fix the noun: I see one cats.,,cat,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q12,Day 3 Jump,12,fill,Fix the noun: I see one dogs.,,dog,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q13,Day 3 Jump,13,fill,Fix the noun: I see one books.,,book,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q14,Day 3 Jump,14,fill,Fix the noun: I see one pens.,,pen,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q15,Day 3 Jump,15,fill,Fix the noun: I see one bags.,,bag,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q16,Day 3 Jump,16,fill,Fix the noun: I see one apples.,,apple,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q17,Day 3 Jump,17,fill,Fix the noun: I see one flowers.,,flower,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d3-q18,Day 3 Jump,18,fill,Fix the noun: I see one tables.,,table,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d3-q19,Day 3 Jump,19,fill,Fix the noun: I see one cars.,,car,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d3-q20,Day 3 Jump,20,fill,Fix the noun: I see one birds.,,bird,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q01,Day 4 Fly,1,mc,Which sentence is correct?,I see two cats. | I see one cats. | I see two cat.,I see two cats.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d4-q02,Day 4 Fly,2,mc,Which sentence is correct?,I see one dogs. | I see three dog. | I see three dogs.,I see three dogs.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d4-q03,Day 4 Fly,3,mc,Which sentence is correct?,I see four book. | I see four books. | I see one books.,I see four books.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d4-q04,Day 4 Fly,4,mc,Which sentence is correct?,I see two pens. | I see one pens. | I see two pen.,I see two pens.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d4-q05,Day 4 Fly,5,mc,Which sentence is correct?,I see one bags. | I see five bag. | I see five bags.,I see five bags.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d4-q06,Day 4 Fly,6,mc,Which sentence is correct?,I see three apple. | I see three apples. | I see one apples.,I see three apples.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d4-q07,Day 4 Fly,7,mc,Which sentence is correct?,I see four flowers. | I see one flowers. | I see four flower.,I see four flowers.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d4-q08,Day 4 Fly,8,mc,Which sentence is correct?,I see one tables. | I see two table. | I see two tables.,I see two tables.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q09,Day 4 Fly,9,mc,Which sentence is correct?,I see three car. | I see three cars. | I see one cars.,I see three cars.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q10,Day 4 Fly,10,mc,Which sentence is correct?,I see one bird. | I see two bird. | I see one birds.,I see one bird.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q11,Day 4 Fly,11,mc,Which sentence is NOT correct?,I see one chairs. | I see two chairs. | I see two chair.,I see two chair.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q12,Day 4 Fly,12,mc,Which sentence is NOT correct?,I see three eggs. | I see three egg. | I see one eggs.,I see three egg.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q13,Day 4 Fly,13,mc,Which sentence is NOT correct?,I see four cup. | I see one cups. | I see four cups.,I see four cup.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q14,Day 4 Fly,14,mc,Which sentence is NOT correct?,I see one hats. | I see two hats. | I see two hat.,I see two hat.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q15,Day 4 Fly,15,mc,Which sentence is NOT correct?,I see five beds. | I see five bed. | I see one beds.,I see five bed.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q16,Day 4 Fly,16,mc,Which sentence is NOT correct?,I see three door. | I see one doors. | I see three doors.,I see three door.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q17,Day 4 Fly,17,mc,Which sentence is NOT correct?,I see one windows. | I see four windows. | I see four window.,I see four window.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q18,Day 4 Fly,18,mc,Which sentence is NOT correct?,I see two trees. | I see two tree. | I see one trees.,I see two tree.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q19,Day 4 Fly,19,mc,Which sentence is NOT correct?,I see three star. | I see one stars. | I see three stars.,I see three star.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d4-q20,Day 4 Fly,20,mc,Which sentence is NOT correct?,I see two ball. | I see one ball. | I see one balls.,I see one balls.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q01,Day 5 Write,1,write,나는 고양이 두 마리를 본다. (cat),,I see two cats.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d5-q02,Day 5 Write,2,write,나는 강아지 세 마리를 본다. (dog),,I see three dogs.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d5-q03,Day 5 Write,3,write,나는 책 네 권을 본다. (book),,I see four books.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d5-q04,Day 5 Write,4,write,나는 펜 두 개를 본다. (pen),,I see two pens.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d5-q05,Day 5 Write,5,write,나는 가방 다섯 개를 본다. (bag),,I see five bags.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d5-q06,Day 5 Write,6,write,나는 사과 세 개를 본다. (apple),,I see three apples.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d5-q07,Day 5 Write,7,write,나는 꽃 네 송이를 본다. (flower),,I see four flowers.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-d5-q08,Day 5 Write,8,write,나는 탁자 두 개를 본다. (table),,I see two tables.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q09,Day 5 Write,9,write,나는 자동차 세 대를 본다. (car),,I see three cars.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q10,Day 5 Write,10,write,나는 새 한 마리를 본다. (bird),,I see one bird.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q11,Day 5 Write,11,write,나는 바나나 두 개를 본다. (banana),,I see two bananas.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q12,Day 5 Write,12,write,나는 친구 세 명을 본다. (friend),,I see three friends.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q13,Day 5 Write,13,write,나는 학생 네 명을 본다. (student),,I see four students.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q14,Day 5 Write,14,write,나는 선생님 두 명을 본다. (teacher),,I see two teachers.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q15,Day 5 Write,15,write,나는 의자 다섯 개를 본다. (chair),,I see five chairs.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q16,Day 5 Write,16,write,나는 달걀 세 개를 본다. (egg),,I see three eggs.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q17,Day 5 Write,17,write,나는 컵 네 개를 본다. (cup),,I see four cups.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q18,Day 5 Write,18,write,나는 모자 두 개를 본다. (hat),,I see two hats.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q19,Day 5 Write,19,write,나는 침대 한 개를 본다. (bed),,I see one bed.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-d5-q20,Day 5 Write,20,write,나는 인형 세 개를 본다. (doll),,I see three dolls.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q01,Unit Test,1,mc,Choose the correct word: I see two ____.,trucks | truck,trucks,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q02,Unit Test,2,mc,Choose the correct word: I see three ____.,train | trains,trains,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q03,Unit Test,3,mc,Choose the correct word: I see four ____.,boats | boat,boats,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q04,Unit Test,4,mc,Choose the correct word: I see two ____.,plane | planes,planes,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q05,Unit Test,5,mc,Choose the correct word: I see five ____.,rooms | room,rooms,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q06,Unit Test,6,mc,Which sentence is correct?,I see three cats. | I see three cat. | I see one cats.,I see three cats.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-test-q07,Unit Test,7,mc,Which sentence is correct?,I see four dog. | I see one dogs. | I see four dogs.,I see four dogs.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-test-q08,Unit Test,8,mc,Which sentence is correct?,I see one books. | I see two books. | I see two book.,I see two books.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-test-q09,Unit Test,9,mc,Which sentence is correct?,I see five pens. | I see five pen. | I see one pens.,I see five pens.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-test-q10,Unit Test,10,mc,Which sentence is correct?,I see one bags. | I see two bag. | I see one bag.,I see one bag.,regular plural -s,Lesson 20 slideshow / game show · regular -s only
+u20-test-q11,Unit Test,11,fill,I see five ____. (building),,buildings,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q12,Unit Test,12,fill,I see two ____. (piano),,pianos,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q13,Unit Test,13,fill,I see one ____. (leg),,leg,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q14,Unit Test,14,fill,I see three ____. (eye),,eyes,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q15,Unit Test,15,fill,I see four ____. (toe),,toes,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q16,Unit Test,16,fill,I see five ____. (umbrella),,umbrellas,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q17,Unit Test,17,fill,I see two ____. (sock),,socks,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q18,Unit Test,18,fill,I see three ____. (toy),,toys,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q19,Unit Test,19,fill,I see four ____. (key),,keys,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q20,Unit Test,20,fill,I see two ____. (monkey),,monkeys,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q21,Unit Test,21,write,나는 문 두 개를 본다. (door),,I see two doors.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q22,Unit Test,22,write,나는 창문 세 개를 본다. (window),,I see three windows.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q23,Unit Test,23,write,나는 나무 네 그루를 본다. (tree),,I see four trees.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q24,Unit Test,24,write,나는 별 두 개를 본다. (star),,I see two stars.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q25,Unit Test,25,write,나는 공 다섯 개를 본다. (ball),,I see five balls.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q26,Unit Test,26,write,나는 트럭 세 대를 본다. (truck),,I see three trucks.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q27,Unit Test,27,write,나는 기차 한 대를 본다. (train),,I see one train.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q28,Unit Test,28,write,나는 배 두 척을 본다. (boat),,I see two boats.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q29,Unit Test,29,write,나는 비행기 네 대를 본다. (plane),,I see four planes.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule
+u20-test-q30,Unit Test,30,write,나는 원숭이 세 마리를 본다. (monkey),,I see three monkeys.,regular plural -s,Lesson 20 regular -s word practice · slideshow rule

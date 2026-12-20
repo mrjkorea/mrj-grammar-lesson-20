@@ -299,7 +299,7 @@
         else if (!$("qcheck").hidden && !$("qcheck").disabled) { e.preventDefault(); checkCurrent(); }
       }
     });
-    fetch("unit-20-questions.json?v=20261218a").then(function (r) { return r.json(); }).then(function (data) {
+    fetch("unit-20-questions.json?v=20261220a").then(function (r) { return r.json(); }).then(function (data) {
       DATA = data;
       if (!pack.days) pack = emptyPack();
       markWho();

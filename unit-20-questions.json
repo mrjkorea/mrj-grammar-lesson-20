@@ -1,2912 +1,2897 @@
 {
   "unit": 20,
   "title": "one cat / two cats",
-  "subtitle": "Plural nouns: add -s, -es, or change the word",
-  "lessonJob": "plural nouns (GOLD book unit: plural forms)",
+  "subtitle": "Regular plural -s: add -s for more than one",
+  "lessonJob": "regular plural -s only (one cat / two cats)",
   "days": {
     "1": [
       {
         "id": "u20-d1-q01",
-        "day": 1,
-        "section": "Walk",
         "number": 1,
         "type": "mc",
-        "prompt": "Which word is the correct plural of house?",
+        "prompt": "More than one cat?",
+        "answer": "cats",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 1,
+        "section": "Walk",
         "options": [
-          "houses",
-          "housese"
-        ],
-        "answer": "houses",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A2"
+          "cat",
+          "cats"
+        ]
       },
       {
         "id": "u20-d1-q02",
-        "day": 1,
-        "section": "Walk",
         "number": 2,
         "type": "mc",
-        "prompt": "Which word is the correct plural of glass?",
-        "options": [
-          "glass",
-          "glasses"
-        ],
-        "answer": "glasses",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A3"
-      },
-      {
-        "id": "u20-d1-q03",
+        "prompt": "More than one dog?",
+        "answer": "dogs",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
         "day": 1,
         "section": "Walk",
-        "number": 3,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of building?",
-        "options": [
-          "buildings",
-          "buildinges"
-        ],
-        "answer": "buildings",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A4"
-      },
-      {
-        "id": "u20-d1-q04",
-        "day": 1,
-        "section": "Walk",
-        "number": 4,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of dish?",
-        "options": [
-          "dishs",
-          "dishes"
-        ],
-        "answer": "dishes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A5"
-      },
-      {
-        "id": "u20-d1-q05",
-        "day": 1,
-        "section": "Walk",
-        "number": 5,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of cap?",
-        "options": [
-          "caps",
-          "capes"
-        ],
-        "answer": "caps",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A6"
-      },
-      {
-        "id": "u20-d1-q06",
-        "day": 1,
-        "section": "Walk",
-        "number": 6,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of bus?",
-        "options": [
-          "buss",
-          "buses"
-        ],
-        "answer": "buses",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A7"
-      },
-      {
-        "id": "u20-d1-q07",
-        "day": 1,
-        "section": "Walk",
-        "number": 7,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of potato?",
-        "options": [
-          "potatos",
-          "potatoes"
-        ],
-        "answer": "potatoes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A8"
-      },
-      {
-        "id": "u20-d1-q08",
-        "day": 1,
-        "section": "Walk",
-        "number": 8,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of fox?",
-        "options": [
-          "foxs",
-          "foxes"
-        ],
-        "answer": "foxes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A9"
-      },
-      {
-        "id": "u20-d1-q09",
-        "day": 1,
-        "section": "Walk",
-        "number": 9,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of student?",
-        "options": [
-          "students",
-          "studentes"
-        ],
-        "answer": "students",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A10"
-      },
-      {
-        "id": "u20-d1-q10",
-        "day": 1,
-        "section": "Walk",
-        "number": 10,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of tomato?",
-        "options": [
-          "tomatos",
-          "tomatoes"
-        ],
-        "answer": "tomatoes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A11"
-      },
-      {
-        "id": "u20-d1-q11",
-        "day": 1,
-        "section": "Walk",
-        "number": 11,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of cat?",
-        "options": [
-          "cats",
-          "cates"
-        ],
-        "answer": "cats",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A12"
-      },
-      {
-        "id": "u20-d1-q12",
-        "day": 1,
-        "section": "Walk",
-        "number": 12,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of piano?",
-        "options": [
-          "pianos",
-          "pianoes"
-        ],
-        "answer": "pianos",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A13"
-      },
-      {
-        "id": "u20-d1-q13",
-        "day": 1,
-        "section": "Walk",
-        "number": 13,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of bench?",
-        "options": [
-          "benchs",
-          "benches"
-        ],
-        "answer": "benches",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A14"
-      },
-      {
-        "id": "u20-d1-q14",
-        "day": 1,
-        "section": "Walk",
-        "number": 14,
-        "type": "mc",
-        "prompt": "Which word is the correct plural of hero?",
-        "options": [
-          "heros",
-          "heroes"
-        ],
-        "answer": "heroes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · A15"
-      },
-      {
-        "id": "u20-d1-q15",
-        "day": 1,
-        "section": "Walk",
-        "number": 15,
-        "type": "mc",
-        "prompt": "I have a ____.",
-        "options": [
-          "book",
-          "books"
-        ],
-        "answer": "book",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
-      },
-      {
-        "id": "u20-d1-q16",
-        "day": 1,
-        "section": "Walk",
-        "number": 16,
-        "type": "mc",
-        "prompt": "I need two ____.",
-        "options": [
-          "dish",
-          "dishes"
-        ],
-        "answer": "dishes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
-      },
-      {
-        "id": "u20-d1-q17",
-        "day": 1,
-        "section": "Walk",
-        "number": 17,
-        "type": "mc",
-        "prompt": "We have three ____.",
         "options": [
           "dog",
           "dogs"
-        ],
-        "answer": "dogs",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
+        ]
       },
       {
-        "id": "u20-d1-q18",
+        "id": "u20-d1-q03",
+        "number": 3,
+        "type": "mc",
+        "prompt": "More than one book?",
+        "answer": "books",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
         "day": 1,
         "section": "Walk",
-        "number": 18,
-        "type": "mc",
-        "prompt": "I need an ____.",
         "options": [
-          "ax",
-          "axes"
-        ],
-        "answer": "ax",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
+          "book",
+          "books"
+        ]
       },
       {
-        "id": "u20-d1-q19",
+        "id": "u20-d1-q04",
+        "number": 4,
+        "type": "mc",
+        "prompt": "More than one pen?",
+        "answer": "pens",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
         "day": 1,
         "section": "Walk",
-        "number": 19,
-        "type": "mc",
-        "prompt": "They have two ____.",
         "options": [
-          "house",
-          "houses"
-        ],
-        "answer": "houses",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
+          "pen",
+          "pens"
+        ]
       },
       {
-        "id": "u20-d1-q20",
+        "id": "u20-d1-q05",
+        "number": 5,
+        "type": "mc",
+        "prompt": "More than one bag?",
+        "answer": "bags",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
         "day": 1,
         "section": "Walk",
-        "number": 20,
-        "type": "mc",
-        "prompt": "We need two ____.",
         "options": [
           "bag",
           "bags"
-        ],
-        "answer": "bags",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
+        ]
+      },
+      {
+        "id": "u20-d1-q06",
+        "number": 6,
+        "type": "mc",
+        "prompt": "More than one apple?",
+        "answer": "apples",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "apple",
+          "apples"
+        ]
+      },
+      {
+        "id": "u20-d1-q07",
+        "number": 7,
+        "type": "mc",
+        "prompt": "More than one shoe?",
+        "answer": "shoes",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "shoe",
+          "shoes"
+        ]
+      },
+      {
+        "id": "u20-d1-q08",
+        "number": 8,
+        "type": "mc",
+        "prompt": "More than one flower?",
+        "answer": "flowers",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "flower",
+          "flowers"
+        ]
+      },
+      {
+        "id": "u20-d1-q09",
+        "number": 9,
+        "type": "mc",
+        "prompt": "More than one table?",
+        "answer": "tables",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "table",
+          "tables"
+        ]
+      },
+      {
+        "id": "u20-d1-q10",
+        "number": 10,
+        "type": "mc",
+        "prompt": "More than one car?",
+        "answer": "cars",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "car",
+          "cars"
+        ]
+      },
+      {
+        "id": "u20-d1-q11",
+        "number": 11,
+        "type": "mc",
+        "prompt": "Choose: I see one ____.",
+        "answer": "banana",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "banana",
+          "bananas"
+        ]
+      },
+      {
+        "id": "u20-d1-q12",
+        "number": 12,
+        "type": "mc",
+        "prompt": "Choose: I see two ____.",
+        "answer": "friends",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "friend",
+          "friends"
+        ]
+      },
+      {
+        "id": "u20-d1-q13",
+        "number": 13,
+        "type": "mc",
+        "prompt": "Choose: I see three ____.",
+        "answer": "students",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "student",
+          "students"
+        ]
+      },
+      {
+        "id": "u20-d1-q14",
+        "number": 14,
+        "type": "mc",
+        "prompt": "Choose: I see four ____.",
+        "answer": "teachers",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "teacher",
+          "teachers"
+        ]
+      },
+      {
+        "id": "u20-d1-q15",
+        "number": 15,
+        "type": "mc",
+        "prompt": "Choose: I see five ____.",
+        "answer": "birds",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "bird",
+          "birds"
+        ]
+      },
+      {
+        "id": "u20-d1-q16",
+        "number": 16,
+        "type": "mc",
+        "prompt": "Choose: I see one ____.",
+        "answer": "chair",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "chair",
+          "chairs"
+        ]
+      },
+      {
+        "id": "u20-d1-q17",
+        "number": 17,
+        "type": "mc",
+        "prompt": "Choose: I see two ____.",
+        "answer": "eggs",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "egg",
+          "eggs"
+        ]
+      },
+      {
+        "id": "u20-d1-q18",
+        "number": 18,
+        "type": "mc",
+        "prompt": "Choose: I see three ____.",
+        "answer": "cups",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "cup",
+          "cups"
+        ]
+      },
+      {
+        "id": "u20-d1-q19",
+        "number": 19,
+        "type": "mc",
+        "prompt": "Choose: I see four ____.",
+        "answer": "hats",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "hat",
+          "hats"
+        ]
+      },
+      {
+        "id": "u20-d1-q20",
+        "number": 20,
+        "type": "mc",
+        "prompt": "Choose: I see five ____.",
+        "answer": "beds",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 1,
+        "section": "Walk",
+        "options": [
+          "bed",
+          "beds"
+        ]
       }
     ],
     "2": [
       {
         "id": "u20-d2-q01",
-        "day": 2,
-        "section": "Run",
         "number": 1,
         "type": "fill",
-        "prompt": "I have three ____. (bag)",
-        "answer": "bags",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
+        "prompt": "I see one ____. (door)",
+        "answer": "door",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q02",
-        "day": 2,
-        "section": "Run",
         "number": 2,
         "type": "fill",
-        "prompt": "I have twenty ____. (book)",
-        "answer": "books",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
+        "prompt": "I see two ____. (window)",
+        "answer": "windows",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q03",
-        "day": 2,
-        "section": "Run",
         "number": 3,
         "type": "fill",
-        "prompt": "I have seven ____. (friend)",
-        "answer": "friends",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
+        "prompt": "I see three ____. (tree)",
+        "answer": "trees",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q04",
-        "day": 2,
-        "section": "Run",
         "number": 4,
         "type": "fill",
-        "prompt": "They have two ____. (bear)",
-        "answer": "bears",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
+        "prompt": "I see four ____. (star)",
+        "answer": "stars",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q05",
-        "day": 2,
-        "section": "Run",
         "number": 5,
         "type": "fill",
-        "prompt": "We need five ____. (table)",
-        "answer": "tables",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
+        "prompt": "I see five ____. (ball)",
+        "answer": "balls",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q06",
-        "day": 2,
-        "section": "Run",
         "number": 6,
         "type": "fill",
-        "prompt": "They need two ____. (bench)",
-        "answer": "benches",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B7"
+        "prompt": "I see one ____. (doll)",
+        "answer": "doll",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q07",
-        "day": 2,
-        "section": "Run",
         "number": 7,
         "type": "fill",
-        "prompt": "They know three ____. (hero)",
-        "answer": "heroes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
+        "prompt": "I see two ____. (truck)",
+        "answer": "trucks",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q08",
-        "day": 2,
-        "section": "Run",
         "number": 8,
         "type": "fill",
-        "prompt": "I know ten ____. (teacher)",
-        "answer": "teachers",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B9"
+        "prompt": "I see three ____. (train)",
+        "answer": "trains",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q09",
-        "day": 2,
-        "section": "Run",
         "number": 9,
         "type": "fill",
-        "prompt": "We need eight ____. (potato)",
-        "answer": "potatoes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B10"
+        "prompt": "I see four ____. (boat)",
+        "answer": "boats",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q10",
-        "day": 2,
-        "section": "Run",
         "number": 10,
         "type": "fill",
-        "prompt": "I have six ____. (box)",
-        "answer": "boxes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B11"
+        "prompt": "I see five ____. (plane)",
+        "answer": "planes",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q11",
-        "day": 2,
-        "section": "Run",
         "number": 11,
         "type": "fill",
-        "prompt": "We have two ____. (piano)",
-        "answer": "pianos",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B12"
+        "prompt": "I see one ____. (room)",
+        "answer": "room",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q12",
-        "day": 2,
-        "section": "Run",
         "number": 12,
         "type": "fill",
-        "prompt": "They have four ____. (bus)",
-        "answer": "buses",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B13"
+        "prompt": "I see two ____. (building)",
+        "answer": "buildings",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q13",
-        "day": 2,
-        "section": "Run",
         "number": 13,
         "type": "fill",
-        "prompt": "I need five ____. (dish)",
-        "answer": "dishes",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B14"
+        "prompt": "I see three ____. (piano)",
+        "answer": "pianos",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q14",
-        "day": 2,
-        "section": "Run",
         "number": 14,
         "type": "fill",
-        "prompt": "They need ten ____. (glass)",
-        "answer": "glasses",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B15"
+        "prompt": "I see four ____. (leg)",
+        "answer": "legs",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q15",
-        "day": 2,
-        "section": "Run",
         "number": 15,
         "type": "fill",
-        "prompt": "It has snowed for three ____. (day)",
-        "answer": "days",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 3"
+        "prompt": "I see five ____. (eye)",
+        "answer": "eyes",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q16",
-        "day": 2,
-        "section": "Run",
         "number": 16,
         "type": "fill",
-        "prompt": "There are many ____ on the playground for a snowball fight. (child)",
-        "answer": "children",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 4"
+        "prompt": "I see one ____. (toe)",
+        "answer": "toe",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q17",
-        "day": 2,
-        "section": "Run",
         "number": 17,
         "type": "fill",
-        "prompt": "Crunch, crunch, crunch. His ____ sank into the snow. (foot)",
-        "answer": "feet",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 5"
+        "prompt": "I see two ____. (umbrella)",
+        "answer": "umbrellas",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q18",
-        "day": 2,
-        "section": "Run",
         "number": 18,
         "type": "fill",
-        "prompt": "It is raining now! I have two ____ in the classroom! (umbrella)",
-        "answer": "umbrellas",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 6"
+        "prompt": "I see three ____. (sock)",
+        "answer": "socks",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q19",
-        "day": 2,
-        "section": "Run",
         "number": 19,
         "type": "fill",
-        "prompt": "My ____ are wet! (sock)",
-        "answer": "socks",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 8"
+        "prompt": "I see four ____. (toy)",
+        "answer": "toys",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       },
       {
         "id": "u20-d2-q20",
-        "day": 2,
-        "section": "Run",
         "number": 20,
         "type": "fill",
-        "prompt": "I sleep for 10 ____ a day on weekends. It's heaven! (hour)",
-        "answer": "hours",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 10"
+        "prompt": "I see five ____. (key)",
+        "answer": "keys",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 2,
+        "section": "Run"
       }
     ],
     "3": [
       {
         "id": "u20-d3-q01",
-        "day": 3,
-        "section": "Jump",
         "number": 1,
         "type": "fill",
-        "prompt": "Fix the noun: I want two pen.",
-        "answer": "pens",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A2"
+        "prompt": "Fix the noun: I see two cat.",
+        "answer": "cats",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q02",
-        "day": 3,
-        "section": "Jump",
         "number": 2,
         "type": "fill",
-        "prompt": "Fix the noun: We have five dish.",
-        "answer": "dishes",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A3"
+        "prompt": "Fix the noun: I see three dog.",
+        "answer": "dogs",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q03",
-        "day": 3,
-        "section": "Jump",
         "number": 3,
         "type": "fill",
-        "prompt": "Fix the noun: They have two dog.",
-        "answer": "dogs",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A4"
+        "prompt": "Fix the noun: I see four book.",
+        "answer": "books",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q04",
-        "day": 3,
-        "section": "Jump",
         "number": 4,
         "type": "fill",
-        "prompt": "Fix the noun: I know five girl.",
-        "answer": "girls",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A5"
+        "prompt": "Fix the noun: I see two pen.",
+        "answer": "pens",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q05",
-        "day": 3,
-        "section": "Jump",
         "number": 5,
         "type": "fill",
-        "prompt": "Fix the noun: They need two benchs.",
-        "answer": "benches",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A6"
+        "prompt": "Fix the noun: I see five bag.",
+        "answer": "bags",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q06",
-        "day": 3,
-        "section": "Jump",
         "number": 6,
         "type": "fill",
-        "prompt": "Fix the noun: They have one sons.",
-        "answer": "son",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A7"
+        "prompt": "Fix the noun: I see three apple.",
+        "answer": "apples",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q07",
-        "day": 3,
-        "section": "Jump",
         "number": 7,
         "type": "fill",
-        "prompt": "Fix the noun: I have ten book.",
-        "answer": "books",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A8"
+        "prompt": "Fix the noun: I see four flower.",
+        "answer": "flowers",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q08",
-        "day": 3,
-        "section": "Jump",
         "number": 8,
         "type": "fill",
-        "prompt": "Fix the noun: I want two tomato.",
-        "answer": "tomatoes",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A9"
+        "prompt": "Fix the noun: I see two table.",
+        "answer": "tables",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q09",
-        "day": 3,
-        "section": "Jump",
         "number": 9,
         "type": "fill",
-        "prompt": "Fix the noun: We have one horses.",
-        "answer": "horse",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A10"
+        "prompt": "Fix the noun: I see three car.",
+        "answer": "cars",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q10",
-        "day": 3,
-        "section": "Jump",
         "number": 10,
         "type": "fill",
-        "prompt": "Fix the noun: I have three room.",
-        "answer": "rooms",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A11"
+        "prompt": "Fix the noun: I see five bird.",
+        "answer": "birds",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q11",
-        "day": 3,
-        "section": "Jump",
         "number": 11,
         "type": "fill",
-        "prompt": "Fix the noun: Give me one pencils.",
-        "answer": "pencil",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A12"
+        "prompt": "Fix the noun: I see one cats.",
+        "answer": "cat",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q12",
-        "day": 3,
-        "section": "Jump",
         "number": 12,
         "type": "fill",
-        "prompt": "Fix the noun: I need ten box.",
-        "answer": "boxes",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A13"
+        "prompt": "Fix the noun: I see one dogs.",
+        "answer": "dog",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q13",
-        "day": 3,
-        "section": "Jump",
         "number": 13,
         "type": "fill",
-        "prompt": "Fix the noun: I have two notebook.",
-        "answer": "notebooks",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A14"
+        "prompt": "Fix the noun: I see one books.",
+        "answer": "book",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q14",
-        "day": 3,
-        "section": "Jump",
         "number": 14,
         "type": "fill",
-        "prompt": "Fix the noun: They have two piano.",
-        "answer": "pianos",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A15"
+        "prompt": "Fix the noun: I see one pens.",
+        "answer": "pen",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q15",
-        "day": 3,
-        "section": "Jump",
         "number": 15,
         "type": "fill",
-        "prompt": "Fix the noun: We have twenty sheeps.",
-        "answer": "sheep",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A2"
+        "prompt": "Fix the noun: I see one bags.",
+        "answer": "bag",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q16",
-        "day": 3,
-        "section": "Jump",
         "number": 16,
         "type": "fill",
-        "prompt": "Fix the noun: I need new jean.",
-        "answer": "jeans",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A3"
+        "prompt": "Fix the noun: I see one apples.",
+        "answer": "apple",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q17",
-        "day": 3,
-        "section": "Jump",
         "number": 17,
         "type": "fill",
-        "prompt": "Fix the noun: I wear pant.",
-        "answer": "pants",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A4"
+        "prompt": "Fix the noun: I see one flowers.",
+        "answer": "flower",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q18",
-        "day": 3,
-        "section": "Jump",
         "number": 18,
         "type": "fill",
-        "prompt": "Fix the noun: Give me the scissor.",
-        "answer": "scissors",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A5"
+        "prompt": "Fix the noun: I see one tables.",
+        "answer": "table",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q19",
-        "day": 3,
-        "section": "Jump",
         "number": 19,
         "type": "fill",
-        "prompt": "Fix the noun: I see five mans.",
-        "answer": "men",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A6"
+        "prompt": "Fix the noun: I see one cars.",
+        "answer": "car",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 3,
+        "section": "Jump"
       },
       {
         "id": "u20-d3-q20",
-        "day": 3,
-        "section": "Jump",
         "number": 20,
         "type": "fill",
-        "prompt": "Fix the noun: They have ten gooses.",
-        "answer": "geese",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A7"
+        "prompt": "Fix the noun: I see one birds.",
+        "answer": "bird",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 3,
+        "section": "Jump"
       }
     ],
     "4": [
       {
         "id": "u20-d4-q01",
-        "day": 4,
-        "section": "Fly",
         "number": 1,
         "type": "mc",
-        "prompt": "Which word is a plural noun?",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see two cats.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "dish",
-          "mother",
-          "women",
-          "school"
-        ],
-        "answer": "women",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 2"
+          "I see two cats.",
+          "I see one cats.",
+          "I see two cat."
+        ]
       },
       {
         "id": "u20-d4-q02",
-        "day": 4,
-        "section": "Fly",
         "number": 2,
         "type": "mc",
-        "prompt": "Which singular–plural pair is wrong?",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see three dogs.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "boy – boys",
-          "bus – buses",
-          "leaf – leaves",
-          "city – citys"
-        ],
-        "answer": "city – citys",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 3"
+          "I see one dogs.",
+          "I see three dog.",
+          "I see three dogs."
+        ]
       },
       {
         "id": "u20-d4-q03",
-        "day": 4,
-        "section": "Fly",
         "number": 3,
         "type": "mc",
-        "prompt": "Which singular–plural pair is wrong?",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see four books.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "potato – potatoes",
-          "sheep – sheeps",
-          "man – men",
-          "country – countries"
-        ],
-        "answer": "sheep – sheeps",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 4"
+          "I see four book.",
+          "I see four books.",
+          "I see one books."
+        ]
       },
       {
         "id": "u20-d4-q04",
-        "day": 4,
-        "section": "Fly",
         "number": 4,
         "type": "mc",
-        "prompt": "Which singular–plural pair is wrong?",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see two pens.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "child – children",
-          "monkey – monkeys",
-          "foot – feets",
-          "fish – fish"
-        ],
-        "answer": "foot – feets",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 5"
+          "I see two pens.",
+          "I see one pens.",
+          "I see two pen."
+        ]
       },
       {
         "id": "u20-d4-q05",
-        "day": 4,
-        "section": "Fly",
         "number": 5,
         "type": "mc",
-        "prompt": "I need two tomatos.",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see five bags.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "tomato",
-          "tomatoes",
-          "tomatoen",
-          "tomatozes"
-        ],
-        "answer": "tomatoes",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 6"
+          "I see one bags.",
+          "I see five bag.",
+          "I see five bags."
+        ]
       },
       {
         "id": "u20-d4-q06",
-        "day": 4,
-        "section": "Fly",
         "number": 6,
         "type": "mc",
-        "prompt": "We have five puppy.",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see three apples.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "puppys",
-          "puppyes",
-          "puppies",
-          "puppyees"
-        ],
-        "answer": "puppies",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 7"
+          "I see three apple.",
+          "I see three apples.",
+          "I see one apples."
+        ]
       },
       {
         "id": "u20-d4-q07",
-        "day": 4,
-        "section": "Fly",
         "number": 7,
         "type": "mc",
-        "prompt": "They have ten gooses.",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see four flowers.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "goose",
-          "goosen",
-          "geeses",
-          "geese"
-        ],
-        "answer": "geese",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 8"
+          "I see four flowers.",
+          "I see one flowers.",
+          "I see four flower."
+        ]
       },
       {
         "id": "u20-d4-q08",
-        "day": 4,
-        "section": "Fly",
         "number": 8,
         "type": "mc",
-        "prompt": "They have two ( childs / children ).",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see two tables.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "childs",
-          "children"
-        ],
-        "answer": "children",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 9"
+          "I see one tables.",
+          "I see two table.",
+          "I see two tables."
+        ]
       },
       {
         "id": "u20-d4-q09",
-        "day": 4,
-        "section": "Fly",
         "number": 9,
         "type": "mc",
-        "prompt": "We need ten ( dishs / dishes ).",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see three cars.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "dishs",
-          "dishes"
-        ],
-        "answer": "dishes",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 10"
+          "I see three car.",
+          "I see three cars.",
+          "I see one cars."
+        ]
       },
       {
         "id": "u20-d4-q10",
-        "day": 4,
-        "section": "Fly",
         "number": 10,
         "type": "mc",
-        "prompt": "I need ( scissor / scissors ).",
+        "prompt": "Which sentence is correct?",
+        "answer": "I see one bird.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "scissor",
-          "scissors"
-        ],
-        "answer": "scissors",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 11"
+          "I see one bird.",
+          "I see two bird.",
+          "I see one birds."
+        ]
       },
       {
         "id": "u20-d4-q11",
-        "day": 4,
-        "section": "Fly",
         "number": 11,
         "type": "mc",
-        "prompt": "We have ten ( deer / deers ).",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see two chair.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "deer",
-          "deers"
-        ],
-        "answer": "deer",
-        "rule": "plural nouns",
-        "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 12"
+          "I see one chairs.",
+          "I see two chairs.",
+          "I see two chair."
+        ]
       },
       {
         "id": "u20-d4-q12",
-        "day": 4,
-        "section": "Fly",
         "number": 12,
         "type": "mc",
-        "prompt": "They have two ____.",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see three egg.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "baby",
-          "babies"
-        ],
-        "answer": "babies",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
+          "I see three eggs.",
+          "I see three egg.",
+          "I see one eggs."
+        ]
       },
       {
         "id": "u20-d4-q13",
-        "day": 4,
-        "section": "Fly",
         "number": 13,
         "type": "mc",
-        "prompt": "I need a ____.",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see four cup.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "knife",
-          "knives"
-        ],
-        "answer": "knife",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
+          "I see four cup.",
+          "I see one cups.",
+          "I see four cups."
+        ]
       },
       {
         "id": "u20-d4-q14",
-        "day": 4,
-        "section": "Fly",
         "number": 14,
         "type": "mc",
-        "prompt": "I have four ____.",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see two hat.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "leafs",
-          "leaves"
-        ],
-        "answer": "leaves",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
+          "I see one hats.",
+          "I see two hats.",
+          "I see two hat."
+        ]
       },
       {
         "id": "u20-d4-q15",
-        "day": 4,
-        "section": "Fly",
         "number": 15,
         "type": "mc",
-        "prompt": "I have two ____.",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see five bed.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "feet",
-          "foots"
-        ],
-        "answer": "feet",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
+          "I see five beds.",
+          "I see five bed.",
+          "I see one beds."
+        ]
       },
       {
         "id": "u20-d4-q16",
-        "day": 4,
-        "section": "Fly",
         "number": 16,
         "type": "mc",
-        "prompt": "We have three ____.",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see three door.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "goose",
-          "geese"
-        ],
-        "answer": "geese",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
+          "I see three door.",
+          "I see one doors.",
+          "I see three doors."
+        ]
       },
       {
         "id": "u20-d4-q17",
-        "day": 4,
-        "section": "Fly",
         "number": 17,
         "type": "mc",
-        "prompt": "I wear ____.",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see four window.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "glass",
-          "glasses"
-        ],
-        "answer": "glasses",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B7"
+          "I see one windows.",
+          "I see four windows.",
+          "I see four window."
+        ]
       },
       {
         "id": "u20-d4-q18",
-        "day": 4,
-        "section": "Fly",
         "number": 18,
         "type": "mc",
-        "prompt": "They have four ____.",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see two tree.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "children",
-          "childs"
-        ],
-        "answer": "children",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
+          "I see two trees.",
+          "I see two tree.",
+          "I see one trees."
+        ]
       },
       {
         "id": "u20-d4-q19",
-        "day": 4,
-        "section": "Fly",
         "number": 19,
         "type": "mc",
-        "prompt": "We have twelve ____.",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see three star.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "sheep",
-          "sheeps"
-        ],
-        "answer": "sheep",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B9"
+          "I see three star.",
+          "I see one stars.",
+          "I see three stars."
+        ]
       },
       {
         "id": "u20-d4-q20",
-        "day": 4,
-        "section": "Fly",
         "number": 20,
         "type": "mc",
-        "prompt": "I need ____.",
+        "prompt": "Which sentence is NOT correct?",
+        "answer": "I see one balls.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 4,
+        "section": "Fly",
         "options": [
-          "pant",
-          "pants"
-        ],
-        "answer": "pants",
-        "rule": "plural nouns",
-        "source": "ZAP ·  · BLUE1 unit02 ·  · B10"
+          "I see two ball.",
+          "I see one ball.",
+          "I see one balls."
+        ]
       }
     ],
     "5": [
       {
         "id": "u20-d5-q01",
-        "day": 5,
-        "section": "Write",
         "number": 1,
         "type": "write",
-        "prompt": "너는 사슴 한 마리를 보니? (deer)",
-        "answer": "Do you see a deer?",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 1"
+        "prompt": "나는 고양이 두 마리를 본다. (cat)",
+        "answer": "I see two cats.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q02",
-        "day": 5,
-        "section": "Write",
         "number": 2,
         "type": "write",
-        "prompt": "그들은 쌍둥이야. (twin)",
-        "answer": "They are twins.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 2"
+        "prompt": "나는 강아지 세 마리를 본다. (dog)",
+        "answer": "I see three dogs.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q03",
-        "day": 5,
-        "section": "Write",
         "number": 3,
         "type": "write",
-        "prompt": "나는 동물원에서 늑대 두 마리를 본다. (wolf)",
-        "answer": "I see two wolves at the zoo.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 3"
+        "prompt": "나는 책 네 권을 본다. (book)",
+        "answer": "I see four books.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q04",
-        "day": 5,
-        "section": "Write",
         "number": 4,
         "type": "write",
-        "prompt": "그것들은 여우 두 마리지, 늑대들이 아니야. (fox, wolf)",
-        "answer": "They are two foxes, not wolves.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 4"
+        "prompt": "나는 펜 두 개를 본다. (pen)",
+        "answer": "I see two pens.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q05",
-        "day": 5,
-        "section": "Write",
         "number": 5,
         "type": "write",
-        "prompt": "으악! 나 쥐 세 마리 봤어! (mouse)",
-        "answer": "I saw three mice!",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 5"
+        "prompt": "나는 가방 다섯 개를 본다. (bag)",
+        "answer": "I see five bags.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q06",
-        "day": 5,
-        "section": "Write",
         "number": 6,
         "type": "write",
-        "prompt": "숲에 사슴 다섯 마리가 있어. (deer)",
-        "answer": "There are five deer in the forest.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 6"
+        "prompt": "나는 사과 세 개를 본다. (apple)",
+        "answer": "I see three apples.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q07",
-        "day": 5,
-        "section": "Write",
         "number": 7,
         "type": "write",
-        "prompt": "나는 시골에서 많은 나비들을 본다. (butterfly)",
-        "answer": "I see many butterflies in the countryside.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 7"
+        "prompt": "나는 꽃 네 송이를 본다. (flower)",
+        "answer": "I see four flowers.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 slideshow / game show · regular -s only",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q08",
-        "day": 5,
-        "section": "Write",
         "number": 8,
         "type": "write",
-        "prompt": "저기 아기 두 명 좀 봐! (baby)",
-        "answer": "Look at the two babies!",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 8"
+        "prompt": "나는 탁자 두 개를 본다. (table)",
+        "answer": "I see two tables.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q09",
-        "day": 5,
-        "section": "Write",
         "number": 9,
         "type": "write",
-        "prompt": "공원에서 아이들이 뛴다. (child)",
-        "answer": "Children run in the park.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 9"
+        "prompt": "나는 자동차 세 대를 본다. (car)",
+        "answer": "I see three cars.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q10",
-        "day": 5,
-        "section": "Write",
         "number": 10,
         "type": "write",
-        "prompt": "우리 집에는 세 명의 여자가 있는데, 나의 엄마, 언니, 그리고 나다. (woman)",
-        "answer": "There are three women in my house; my mother, my older sister and me.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 10"
+        "prompt": "나는 새 한 마리를 본다. (bird)",
+        "answer": "I see one bird.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q11",
-        "day": 5,
-        "section": "Write",
         "number": 11,
         "type": "write",
-        "prompt": "너를 위한 선물 하나가 있어. (present)",
-        "answer": "I have a present for you.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 11"
+        "prompt": "나는 바나나 두 개를 본다. (banana)",
+        "answer": "I see two bananas.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q12",
-        "day": 5,
-        "section": "Write",
         "number": 12,
         "type": "write",
-        "prompt": "그것은 진짜 짧은 다리를 가졌어! (leg)",
-        "answer": "It has really short legs!",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 12"
+        "prompt": "나는 친구 세 명을 본다. (friend)",
+        "answer": "I see three friends.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q13",
-        "day": 5,
-        "section": "Write",
         "number": 13,
         "type": "write",
-        "prompt": "냉장고에 오렌지 하나가 있어. (orange)",
-        "answer": "There is an orange in the refrigerator.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p14 · Practice 3 item 13"
+        "prompt": "나는 학생 네 명을 본다. (student)",
+        "answer": "I see four students.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q14",
-        "day": 5,
-        "section": "Write",
         "number": 14,
         "type": "write",
-        "prompt": "눈을 감아 봐. (eye)",
-        "answer": "Close your eyes.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 14"
+        "prompt": "나는 선생님 두 명을 본다. (teacher)",
+        "answer": "I see two teachers.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q15",
-        "day": 5,
-        "section": "Write",
         "number": 15,
         "type": "write",
-        "prompt": "내 발가락들이 느껴지지 않아. (toe)",
-        "answer": "I don't feel my toes.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 15"
+        "prompt": "나는 의자 다섯 개를 본다. (chair)",
+        "answer": "I see five chairs.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q16",
-        "day": 5,
-        "section": "Write",
         "number": 16,
         "type": "write",
-        "prompt": "나 결국 고양이 한 마리 생겼어! (cat)",
-        "answer": "I finally got a cat!",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 16"
+        "prompt": "나는 달걀 세 개를 본다. (egg)",
+        "answer": "I see three eggs.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q17",
-        "day": 5,
-        "section": "Write",
         "number": 17,
         "type": "write",
-        "prompt": "그게 내 바지 위에 오줌 쌌어. (pant)",
-        "answer": "It peed on my pants.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 17"
+        "prompt": "나는 컵 네 개를 본다. (cup)",
+        "answer": "I see four cups.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q18",
-        "day": 5,
-        "section": "Write",
         "number": 18,
         "type": "write",
-        "prompt": "저는 바지 한 벌과 신발 두 켤레가 필요해요. (pant, shoe)",
-        "answer": "I need a pair of pants and two pairs of shoes.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 18"
+        "prompt": "나는 모자 두 개를 본다. (hat)",
+        "answer": "I see two hats.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q19",
-        "day": 5,
-        "section": "Write",
         "number": 19,
         "type": "write",
-        "prompt": "캡틴 아메리카와 아이언 맨은 내가 가장 좋아하는 영웅들이야! (hero)",
-        "answer": "Captain America and Iron Man are my favorite heroes!",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 19"
+        "prompt": "나는 침대 한 개를 본다. (bed)",
+        "answer": "I see one bed.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       },
       {
         "id": "u20-d5-q20",
-        "day": 5,
-        "section": "Write",
         "number": 20,
         "type": "write",
-        "prompt": "나는 안경을 쓴다. (glass)",
-        "answer": "I wear glasses.",
-        "rule": "plural nouns",
-        "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 20"
+        "prompt": "나는 인형 세 개를 본다. (doll)",
+        "answer": "I see three dolls.",
+        "rule": "regular plural -s",
+        "source": "Lesson 20 regular -s word practice · slideshow rule",
+        "day": 5,
+        "section": "Write"
       }
     ]
   },
   "test": [
     {
       "id": "u20-test-q01",
-      "part": "A",
       "number": 1,
       "type": "mc",
-      "prompt": "Which word is NOT a countable noun?",
+      "prompt": "Choose the correct word: I see two ____.",
+      "answer": "trucks",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
       "options": [
-        "box",
-        "water",
-        "bag",
-        "day"
-      ],
-      "answer": "water",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 1"
+        "trucks",
+        "truck"
+      ]
     },
     {
       "id": "u20-test-q02",
-      "part": "A",
       "number": 2,
       "type": "mc",
-      "prompt": "Choose the correct plural of woman.",
+      "prompt": "Choose the correct word: I see three ____.",
+      "answer": "trains",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
       "options": [
-        "women",
-        "womans"
-      ],
-      "answer": "women",
-      "rule": "plural nouns",
-      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B2"
+        "train",
+        "trains"
+      ]
     },
     {
       "id": "u20-test-q03",
-      "part": "A",
       "number": 3,
       "type": "mc",
-      "prompt": "Choose the correct plural of child.",
+      "prompt": "Choose the correct word: I see four ____.",
+      "answer": "boats",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
       "options": [
-        "childs",
-        "children"
-      ],
-      "answer": "children",
-      "rule": "plural nouns",
-      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B3"
+        "boats",
+        "boat"
+      ]
     },
     {
       "id": "u20-test-q04",
-      "part": "A",
       "number": 4,
       "type": "mc",
-      "prompt": "Choose the correct plural of mouse.",
+      "prompt": "Choose the correct word: I see two ____.",
+      "answer": "planes",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
       "options": [
-        "mice",
-        "mouses"
-      ],
-      "answer": "mice",
-      "rule": "plural nouns",
-      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B4"
+        "plane",
+        "planes"
+      ]
     },
     {
       "id": "u20-test-q05",
-      "part": "A",
       "number": 5,
       "type": "mc",
-      "prompt": "Choose the correct plural of sheep.",
+      "prompt": "Choose the correct word: I see five ____.",
+      "answer": "rooms",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
       "options": [
-        "sheeps",
-        "sheep"
-      ],
-      "answer": "sheep",
-      "rule": "plural nouns",
-      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B5"
+        "rooms",
+        "room"
+      ]
     },
     {
       "id": "u20-test-q06",
-      "part": "A",
       "number": 6,
       "type": "mc",
-      "prompt": "Choose the correct plural of foot.",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see three cats.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
       "options": [
-        "feet",
-        "foots"
-      ],
-      "answer": "feet",
-      "rule": "plural nouns",
-      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B6"
+        "I see three cats.",
+        "I see three cat.",
+        "I see one cats."
+      ]
     },
     {
       "id": "u20-test-q07",
-      "part": "A",
       "number": 7,
       "type": "mc",
-      "prompt": "Choose the correct plural of ox.",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see four dogs.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
       "options": [
-        "oxes",
-        "oxen"
-      ],
-      "answer": "oxen",
-      "rule": "plural nouns",
-      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B7"
+        "I see four dog.",
+        "I see one dogs.",
+        "I see four dogs."
+      ]
     },
     {
       "id": "u20-test-q08",
-      "part": "A",
       "number": 8,
       "type": "mc",
-      "prompt": "Choose the correct plural of goose.",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see two books.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
       "options": [
-        "geese",
-        "gooses"
-      ],
-      "answer": "geese",
-      "rule": "plural nouns",
-      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B8"
+        "I see one books.",
+        "I see two books.",
+        "I see two book."
+      ]
     },
     {
       "id": "u20-test-q09",
-      "part": "A",
       "number": 9,
       "type": "mc",
-      "prompt": "Choose the correct plural of tooth.",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see five pens.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
       "options": [
-        "teeth",
-        "toothes"
-      ],
-      "answer": "teeth",
-      "rule": "plural nouns",
-      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B9"
+        "I see five pens.",
+        "I see five pen.",
+        "I see one pens."
+      ]
     },
     {
       "id": "u20-test-q10",
-      "part": "A",
       "number": 10,
       "type": "mc",
-      "prompt": "Choose the correct plural of deer.",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see one bag.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
       "options": [
-        "deer",
-        "deers"
-      ],
-      "answer": "deer",
-      "rule": "plural nouns",
-      "source": "ZAP Red 1 · Unit 03 명사 (2) · Grammar Jump · B10"
+        "I see one bags.",
+        "I see two bag.",
+        "I see one bag."
+      ]
     },
     {
       "id": "u20-test-q11",
-      "part": "B",
       "number": 11,
       "type": "fill",
-      "prompt": "I know four ____. (city)",
-      "answer": "cities",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B11"
+      "prompt": "I see five ____. (building)",
+      "answer": "buildings",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q12",
-      "part": "B",
       "number": 12,
       "type": "fill",
-      "prompt": "I have many ____. (leaf)",
-      "answer": "leaves",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B12"
+      "prompt": "I see two ____. (piano)",
+      "answer": "pianos",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q13",
-      "part": "B",
       "number": 13,
       "type": "fill",
-      "prompt": "They have two ____. (child)",
-      "answer": "children",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B13"
+      "prompt": "I see one ____. (leg)",
+      "answer": "leg",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q14",
-      "part": "B",
       "number": 14,
       "type": "fill",
-      "prompt": "I see four ____. (man)",
-      "answer": "men",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B14"
+      "prompt": "I see three ____. (eye)",
+      "answer": "eyes",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q15",
-      "part": "B",
       "number": 15,
       "type": "fill",
-      "prompt": "I see two ____. (wolf)",
-      "answer": "wolves",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B15"
+      "prompt": "I see four ____. (toe)",
+      "answer": "toes",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q16",
-      "part": "B",
       "number": 16,
       "type": "fill",
-      "prompt": "They have two ____. (knife)",
-      "answer": "knives",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 13"
+      "prompt": "I see five ____. (umbrella)",
+      "answer": "umbrellas",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q17",
-      "part": "B",
       "number": 17,
       "type": "fill",
-      "prompt": "I have three ____. (goose)",
-      "answer": "geese",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 14"
+      "prompt": "I see two ____. (sock)",
+      "answer": "socks",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q18",
-      "part": "B",
       "number": 18,
       "type": "fill",
-      "prompt": "We see two ____. (baby)",
-      "answer": "babies",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 15"
+      "prompt": "I see three ____. (toy)",
+      "answer": "toys",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q19",
-      "part": "B",
       "number": 19,
       "type": "fill",
-      "prompt": "I wear ____. (glass)",
-      "answer": "glasses",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 16"
+      "prompt": "I see four ____. (key)",
+      "answer": "keys",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q20",
-      "part": "B",
       "number": 20,
       "type": "fill",
-      "prompt": "They have ten ____. (sheep)",
-      "answer": "sheep",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 · Review 02 · 17"
+      "prompt": "I see two ____. (monkey)",
+      "answer": "monkeys",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q21",
-      "part": "C",
       "number": 21,
       "type": "write",
-      "prompt": "Dad ate ____ this morning. (apple)",
-      "answer": "Dad ate an apple this morning.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp10 · Practice 2 item 2"
+      "prompt": "나는 문 두 개를 본다. (door)",
+      "answer": "I see two doors.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q22",
-      "part": "C",
       "number": 22,
       "type": "write",
-      "prompt": "Do you want me to lend you ____? (umbrella)",
-      "answer": "Do you want me to lend you an umbrella?",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp10 · Practice 2 item 7"
+      "prompt": "나는 창문 세 개를 본다. (window)",
+      "answer": "I see three windows.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q23",
-      "part": "C",
       "number": 23,
       "type": "write",
-      "prompt": "There are seven ____ in a week. (day)",
-      "answer": "There are seven days in a week.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 9"
+      "prompt": "나는 나무 네 그루를 본다. (tree)",
+      "answer": "I see four trees.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q24",
-      "part": "C",
       "number": 24,
       "type": "write",
-      "prompt": "Would you put these two ____ out? (box)",
-      "answer": "Would you put these two boxes out?",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 12"
+      "prompt": "나는 별 두 개를 본다. (star)",
+      "answer": "I see two stars.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q25",
-      "part": "C",
       "number": 25,
       "type": "write",
-      "prompt": "Can you sweep the fallen ____ in the yard? (leaf)",
-      "answer": "Can you sweep the fallen leaves in the yard?",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 13"
+      "prompt": "나는 공 다섯 개를 본다. (ball)",
+      "answer": "I see five balls.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q26",
-      "part": "C",
       "number": 26,
       "type": "write",
-      "prompt": "Please tell me some fun ____. (story)",
-      "answer": "Please tell me some fun stories.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp11 · Practice 2 item 14"
+      "prompt": "나는 트럭 세 대를 본다. (truck)",
+      "answer": "I see three trucks.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q27",
-      "part": "C",
       "number": 27,
       "type": "write",
-      "prompt": "Brush your ____ after eating chocolate! (tooth)",
-      "answer": "Brush your teeth after eating chocolate!",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 15"
+      "prompt": "나는 기차 한 대를 본다. (train)",
+      "answer": "I see one train.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q28",
-      "part": "C",
       "number": 28,
       "type": "write",
-      "prompt": "All ____ must choose between two ____. (man, path)",
-      "answer": "All men must choose between two paths.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 16"
+      "prompt": "나는 배 두 척을 본다. (boat)",
+      "answer": "I see two boats.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q29",
-      "part": "C",
       "number": 29,
       "type": "write",
-      "prompt": "____ are ____, not food. (fish, friend)",
-      "answer": "Fish are friends, not food.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 17"
+      "prompt": "나는 비행기 네 대를 본다. (plane)",
+      "answer": "I see four planes.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     },
     {
       "id": "u20-test-q30",
-      "part": "C",
       "number": 30,
       "type": "write",
-      "prompt": "All our ____ can come true, if we have the courage to pursue them. (dream)",
-      "answer": "All our dreams can come true, if we have the courage to pursue them.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp12 · Practice 2 item 20"
+      "prompt": "나는 원숭이 세 마리를 본다. (monkey)",
+      "answer": "I see three monkeys.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule"
     }
   ],
   "weekdays": [
     {
       "id": "u20-d1-q01",
-      "day": 1,
-      "section": "Walk",
       "number": 1,
       "type": "mc",
-      "prompt": "Which word is the correct plural of house?",
+      "prompt": "More than one cat?",
+      "answer": "cats",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 1,
+      "section": "Walk",
       "options": [
-        "houses",
-        "housese"
-      ],
-      "answer": "houses",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A2"
+        "cat",
+        "cats"
+      ]
     },
     {
       "id": "u20-d1-q02",
-      "day": 1,
-      "section": "Walk",
       "number": 2,
       "type": "mc",
-      "prompt": "Which word is the correct plural of glass?",
-      "options": [
-        "glass",
-        "glasses"
-      ],
-      "answer": "glasses",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A3"
-    },
-    {
-      "id": "u20-d1-q03",
+      "prompt": "More than one dog?",
+      "answer": "dogs",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
       "day": 1,
       "section": "Walk",
-      "number": 3,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of building?",
-      "options": [
-        "buildings",
-        "buildinges"
-      ],
-      "answer": "buildings",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A4"
-    },
-    {
-      "id": "u20-d1-q04",
-      "day": 1,
-      "section": "Walk",
-      "number": 4,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of dish?",
-      "options": [
-        "dishs",
-        "dishes"
-      ],
-      "answer": "dishes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A5"
-    },
-    {
-      "id": "u20-d1-q05",
-      "day": 1,
-      "section": "Walk",
-      "number": 5,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of cap?",
-      "options": [
-        "caps",
-        "capes"
-      ],
-      "answer": "caps",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A6"
-    },
-    {
-      "id": "u20-d1-q06",
-      "day": 1,
-      "section": "Walk",
-      "number": 6,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of bus?",
-      "options": [
-        "buss",
-        "buses"
-      ],
-      "answer": "buses",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A7"
-    },
-    {
-      "id": "u20-d1-q07",
-      "day": 1,
-      "section": "Walk",
-      "number": 7,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of potato?",
-      "options": [
-        "potatos",
-        "potatoes"
-      ],
-      "answer": "potatoes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A8"
-    },
-    {
-      "id": "u20-d1-q08",
-      "day": 1,
-      "section": "Walk",
-      "number": 8,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of fox?",
-      "options": [
-        "foxs",
-        "foxes"
-      ],
-      "answer": "foxes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A9"
-    },
-    {
-      "id": "u20-d1-q09",
-      "day": 1,
-      "section": "Walk",
-      "number": 9,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of student?",
-      "options": [
-        "students",
-        "studentes"
-      ],
-      "answer": "students",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A10"
-    },
-    {
-      "id": "u20-d1-q10",
-      "day": 1,
-      "section": "Walk",
-      "number": 10,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of tomato?",
-      "options": [
-        "tomatos",
-        "tomatoes"
-      ],
-      "answer": "tomatoes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A11"
-    },
-    {
-      "id": "u20-d1-q11",
-      "day": 1,
-      "section": "Walk",
-      "number": 11,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of cat?",
-      "options": [
-        "cats",
-        "cates"
-      ],
-      "answer": "cats",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A12"
-    },
-    {
-      "id": "u20-d1-q12",
-      "day": 1,
-      "section": "Walk",
-      "number": 12,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of piano?",
-      "options": [
-        "pianos",
-        "pianoes"
-      ],
-      "answer": "pianos",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A13"
-    },
-    {
-      "id": "u20-d1-q13",
-      "day": 1,
-      "section": "Walk",
-      "number": 13,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of bench?",
-      "options": [
-        "benchs",
-        "benches"
-      ],
-      "answer": "benches",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A14"
-    },
-    {
-      "id": "u20-d1-q14",
-      "day": 1,
-      "section": "Walk",
-      "number": 14,
-      "type": "mc",
-      "prompt": "Which word is the correct plural of hero?",
-      "options": [
-        "heros",
-        "heroes"
-      ],
-      "answer": "heroes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · A15"
-    },
-    {
-      "id": "u20-d1-q15",
-      "day": 1,
-      "section": "Walk",
-      "number": 15,
-      "type": "mc",
-      "prompt": "I have a ____.",
-      "options": [
-        "book",
-        "books"
-      ],
-      "answer": "book",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
-    },
-    {
-      "id": "u20-d1-q16",
-      "day": 1,
-      "section": "Walk",
-      "number": 16,
-      "type": "mc",
-      "prompt": "I need two ____.",
-      "options": [
-        "dish",
-        "dishes"
-      ],
-      "answer": "dishes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
-    },
-    {
-      "id": "u20-d1-q17",
-      "day": 1,
-      "section": "Walk",
-      "number": 17,
-      "type": "mc",
-      "prompt": "We have three ____.",
       "options": [
         "dog",
         "dogs"
-      ],
-      "answer": "dogs",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
+      ]
     },
     {
-      "id": "u20-d1-q18",
+      "id": "u20-d1-q03",
+      "number": 3,
+      "type": "mc",
+      "prompt": "More than one book?",
+      "answer": "books",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
       "day": 1,
       "section": "Walk",
-      "number": 18,
-      "type": "mc",
-      "prompt": "I need an ____.",
       "options": [
-        "ax",
-        "axes"
-      ],
-      "answer": "ax",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
+        "book",
+        "books"
+      ]
     },
     {
-      "id": "u20-d1-q19",
+      "id": "u20-d1-q04",
+      "number": 4,
+      "type": "mc",
+      "prompt": "More than one pen?",
+      "answer": "pens",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
       "day": 1,
       "section": "Walk",
-      "number": 19,
-      "type": "mc",
-      "prompt": "They have two ____.",
       "options": [
-        "house",
-        "houses"
-      ],
-      "answer": "houses",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
+        "pen",
+        "pens"
+      ]
     },
     {
-      "id": "u20-d1-q20",
+      "id": "u20-d1-q05",
+      "number": 5,
+      "type": "mc",
+      "prompt": "More than one bag?",
+      "answer": "bags",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
       "day": 1,
       "section": "Walk",
-      "number": 20,
-      "type": "mc",
-      "prompt": "We need two ____.",
       "options": [
         "bag",
         "bags"
-      ],
-      "answer": "bags",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
+      ]
+    },
+    {
+      "id": "u20-d1-q06",
+      "number": 6,
+      "type": "mc",
+      "prompt": "More than one apple?",
+      "answer": "apples",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "apple",
+        "apples"
+      ]
+    },
+    {
+      "id": "u20-d1-q07",
+      "number": 7,
+      "type": "mc",
+      "prompt": "More than one shoe?",
+      "answer": "shoes",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "shoe",
+        "shoes"
+      ]
+    },
+    {
+      "id": "u20-d1-q08",
+      "number": 8,
+      "type": "mc",
+      "prompt": "More than one flower?",
+      "answer": "flowers",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "flower",
+        "flowers"
+      ]
+    },
+    {
+      "id": "u20-d1-q09",
+      "number": 9,
+      "type": "mc",
+      "prompt": "More than one table?",
+      "answer": "tables",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "table",
+        "tables"
+      ]
+    },
+    {
+      "id": "u20-d1-q10",
+      "number": 10,
+      "type": "mc",
+      "prompt": "More than one car?",
+      "answer": "cars",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "car",
+        "cars"
+      ]
+    },
+    {
+      "id": "u20-d1-q11",
+      "number": 11,
+      "type": "mc",
+      "prompt": "Choose: I see one ____.",
+      "answer": "banana",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "banana",
+        "bananas"
+      ]
+    },
+    {
+      "id": "u20-d1-q12",
+      "number": 12,
+      "type": "mc",
+      "prompt": "Choose: I see two ____.",
+      "answer": "friends",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "friend",
+        "friends"
+      ]
+    },
+    {
+      "id": "u20-d1-q13",
+      "number": 13,
+      "type": "mc",
+      "prompt": "Choose: I see three ____.",
+      "answer": "students",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "student",
+        "students"
+      ]
+    },
+    {
+      "id": "u20-d1-q14",
+      "number": 14,
+      "type": "mc",
+      "prompt": "Choose: I see four ____.",
+      "answer": "teachers",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "teacher",
+        "teachers"
+      ]
+    },
+    {
+      "id": "u20-d1-q15",
+      "number": 15,
+      "type": "mc",
+      "prompt": "Choose: I see five ____.",
+      "answer": "birds",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "bird",
+        "birds"
+      ]
+    },
+    {
+      "id": "u20-d1-q16",
+      "number": 16,
+      "type": "mc",
+      "prompt": "Choose: I see one ____.",
+      "answer": "chair",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "chair",
+        "chairs"
+      ]
+    },
+    {
+      "id": "u20-d1-q17",
+      "number": 17,
+      "type": "mc",
+      "prompt": "Choose: I see two ____.",
+      "answer": "eggs",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "egg",
+        "eggs"
+      ]
+    },
+    {
+      "id": "u20-d1-q18",
+      "number": 18,
+      "type": "mc",
+      "prompt": "Choose: I see three ____.",
+      "answer": "cups",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "cup",
+        "cups"
+      ]
+    },
+    {
+      "id": "u20-d1-q19",
+      "number": 19,
+      "type": "mc",
+      "prompt": "Choose: I see four ____.",
+      "answer": "hats",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "hat",
+        "hats"
+      ]
+    },
+    {
+      "id": "u20-d1-q20",
+      "number": 20,
+      "type": "mc",
+      "prompt": "Choose: I see five ____.",
+      "answer": "beds",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 1,
+      "section": "Walk",
+      "options": [
+        "bed",
+        "beds"
+      ]
     },
     {
       "id": "u20-d2-q01",
-      "day": 2,
-      "section": "Run",
       "number": 1,
       "type": "fill",
-      "prompt": "I have three ____. (bag)",
-      "answer": "bags",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
+      "prompt": "I see one ____. (door)",
+      "answer": "door",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q02",
-      "day": 2,
-      "section": "Run",
       "number": 2,
       "type": "fill",
-      "prompt": "I have twenty ____. (book)",
-      "answer": "books",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
+      "prompt": "I see two ____. (window)",
+      "answer": "windows",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q03",
-      "day": 2,
-      "section": "Run",
       "number": 3,
       "type": "fill",
-      "prompt": "I have seven ____. (friend)",
-      "answer": "friends",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
+      "prompt": "I see three ____. (tree)",
+      "answer": "trees",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q04",
-      "day": 2,
-      "section": "Run",
       "number": 4,
       "type": "fill",
-      "prompt": "They have two ____. (bear)",
-      "answer": "bears",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
+      "prompt": "I see four ____. (star)",
+      "answer": "stars",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q05",
-      "day": 2,
-      "section": "Run",
       "number": 5,
       "type": "fill",
-      "prompt": "We need five ____. (table)",
-      "answer": "tables",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
+      "prompt": "I see five ____. (ball)",
+      "answer": "balls",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q06",
-      "day": 2,
-      "section": "Run",
       "number": 6,
       "type": "fill",
-      "prompt": "They need two ____. (bench)",
-      "answer": "benches",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B7"
+      "prompt": "I see one ____. (doll)",
+      "answer": "doll",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q07",
-      "day": 2,
-      "section": "Run",
       "number": 7,
       "type": "fill",
-      "prompt": "They know three ____. (hero)",
-      "answer": "heroes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
+      "prompt": "I see two ____. (truck)",
+      "answer": "trucks",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q08",
-      "day": 2,
-      "section": "Run",
       "number": 8,
       "type": "fill",
-      "prompt": "I know ten ____. (teacher)",
-      "answer": "teachers",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B9"
+      "prompt": "I see three ____. (train)",
+      "answer": "trains",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q09",
-      "day": 2,
-      "section": "Run",
       "number": 9,
       "type": "fill",
-      "prompt": "We need eight ____. (potato)",
-      "answer": "potatoes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B10"
+      "prompt": "I see four ____. (boat)",
+      "answer": "boats",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q10",
-      "day": 2,
-      "section": "Run",
       "number": 10,
       "type": "fill",
-      "prompt": "I have six ____. (box)",
-      "answer": "boxes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B11"
+      "prompt": "I see five ____. (plane)",
+      "answer": "planes",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q11",
-      "day": 2,
-      "section": "Run",
       "number": 11,
       "type": "fill",
-      "prompt": "We have two ____. (piano)",
-      "answer": "pianos",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B12"
+      "prompt": "I see one ____. (room)",
+      "answer": "room",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q12",
-      "day": 2,
-      "section": "Run",
       "number": 12,
       "type": "fill",
-      "prompt": "They have four ____. (bus)",
-      "answer": "buses",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B13"
+      "prompt": "I see two ____. (building)",
+      "answer": "buildings",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q13",
-      "day": 2,
-      "section": "Run",
       "number": 13,
       "type": "fill",
-      "prompt": "I need five ____. (dish)",
-      "answer": "dishes",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B14"
+      "prompt": "I see three ____. (piano)",
+      "answer": "pianos",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q14",
-      "day": 2,
-      "section": "Run",
       "number": 14,
       "type": "fill",
-      "prompt": "They need ten ____. (glass)",
-      "answer": "glasses",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B15"
+      "prompt": "I see four ____. (leg)",
+      "answer": "legs",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q15",
-      "day": 2,
-      "section": "Run",
       "number": 15,
       "type": "fill",
-      "prompt": "It has snowed for three ____. (day)",
-      "answer": "days",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 3"
+      "prompt": "I see five ____. (eye)",
+      "answer": "eyes",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q16",
-      "day": 2,
-      "section": "Run",
       "number": 16,
       "type": "fill",
-      "prompt": "There are many ____ on the playground for a snowball fight. (child)",
-      "answer": "children",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 4"
+      "prompt": "I see one ____. (toe)",
+      "answer": "toe",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q17",
-      "day": 2,
-      "section": "Run",
       "number": 17,
       "type": "fill",
-      "prompt": "Crunch, crunch, crunch. His ____ sank into the snow. (foot)",
-      "answer": "feet",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 5"
+      "prompt": "I see two ____. (umbrella)",
+      "answer": "umbrellas",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q18",
-      "day": 2,
-      "section": "Run",
       "number": 18,
       "type": "fill",
-      "prompt": "It is raining now! I have two ____ in the classroom! (umbrella)",
-      "answer": "umbrellas",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p10 · Practice 2 item 6"
+      "prompt": "I see three ____. (sock)",
+      "answer": "socks",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q19",
-      "day": 2,
-      "section": "Run",
       "number": 19,
       "type": "fill",
-      "prompt": "My ____ are wet! (sock)",
-      "answer": "socks",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 8"
+      "prompt": "I see four ____. (toy)",
+      "answer": "toys",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d2-q20",
-      "day": 2,
-      "section": "Run",
       "number": 20,
       "type": "fill",
-      "prompt": "I sleep for 10 ____ a day on weekends. It's heaven! (hour)",
-      "answer": "hours",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p11 · Practice 2 item 10"
+      "prompt": "I see five ____. (key)",
+      "answer": "keys",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 2,
+      "section": "Run"
     },
     {
       "id": "u20-d3-q01",
-      "day": 3,
-      "section": "Jump",
       "number": 1,
       "type": "fill",
-      "prompt": "Fix the noun: I want two pen.",
-      "answer": "pens",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A2"
+      "prompt": "Fix the noun: I see two cat.",
+      "answer": "cats",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q02",
-      "day": 3,
-      "section": "Jump",
       "number": 2,
       "type": "fill",
-      "prompt": "Fix the noun: We have five dish.",
-      "answer": "dishes",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A3"
+      "prompt": "Fix the noun: I see three dog.",
+      "answer": "dogs",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q03",
-      "day": 3,
-      "section": "Jump",
       "number": 3,
       "type": "fill",
-      "prompt": "Fix the noun: They have two dog.",
-      "answer": "dogs",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A4"
+      "prompt": "Fix the noun: I see four book.",
+      "answer": "books",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q04",
-      "day": 3,
-      "section": "Jump",
       "number": 4,
       "type": "fill",
-      "prompt": "Fix the noun: I know five girl.",
-      "answer": "girls",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A5"
+      "prompt": "Fix the noun: I see two pen.",
+      "answer": "pens",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q05",
-      "day": 3,
-      "section": "Jump",
       "number": 5,
       "type": "fill",
-      "prompt": "Fix the noun: They need two benchs.",
-      "answer": "benches",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A6"
+      "prompt": "Fix the noun: I see five bag.",
+      "answer": "bags",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q06",
-      "day": 3,
-      "section": "Jump",
       "number": 6,
       "type": "fill",
-      "prompt": "Fix the noun: They have one sons.",
-      "answer": "son",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A7"
+      "prompt": "Fix the noun: I see three apple.",
+      "answer": "apples",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q07",
-      "day": 3,
-      "section": "Jump",
       "number": 7,
       "type": "fill",
-      "prompt": "Fix the noun: I have ten book.",
-      "answer": "books",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A8"
+      "prompt": "Fix the noun: I see four flower.",
+      "answer": "flowers",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q08",
-      "day": 3,
-      "section": "Jump",
       "number": 8,
       "type": "fill",
-      "prompt": "Fix the noun: I want two tomato.",
-      "answer": "tomatoes",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A9"
+      "prompt": "Fix the noun: I see two table.",
+      "answer": "tables",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q09",
-      "day": 3,
-      "section": "Jump",
       "number": 9,
       "type": "fill",
-      "prompt": "Fix the noun: We have one horses.",
-      "answer": "horse",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A10"
+      "prompt": "Fix the noun: I see three car.",
+      "answer": "cars",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q10",
-      "day": 3,
-      "section": "Jump",
       "number": 10,
       "type": "fill",
-      "prompt": "Fix the noun: I have three room.",
-      "answer": "rooms",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A11"
+      "prompt": "Fix the noun: I see five bird.",
+      "answer": "birds",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q11",
-      "day": 3,
-      "section": "Jump",
       "number": 11,
       "type": "fill",
-      "prompt": "Fix the noun: Give me one pencils.",
-      "answer": "pencil",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A12"
+      "prompt": "Fix the noun: I see one cats.",
+      "answer": "cat",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q12",
-      "day": 3,
-      "section": "Jump",
       "number": 12,
       "type": "fill",
-      "prompt": "Fix the noun: I need ten box.",
-      "answer": "boxes",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A13"
+      "prompt": "Fix the noun: I see one dogs.",
+      "answer": "dog",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q13",
-      "day": 3,
-      "section": "Jump",
       "number": 13,
       "type": "fill",
-      "prompt": "Fix the noun: I have two notebook.",
-      "answer": "notebooks",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A14"
+      "prompt": "Fix the noun: I see one books.",
+      "answer": "book",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q14",
-      "day": 3,
-      "section": "Jump",
       "number": 14,
       "type": "fill",
-      "prompt": "Fix the noun: They have two piano.",
-      "answer": "pianos",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 01 Fly · A15"
+      "prompt": "Fix the noun: I see one pens.",
+      "answer": "pen",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q15",
-      "day": 3,
-      "section": "Jump",
       "number": 15,
       "type": "fill",
-      "prompt": "Fix the noun: We have twenty sheeps.",
-      "answer": "sheep",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A2"
+      "prompt": "Fix the noun: I see one bags.",
+      "answer": "bag",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q16",
-      "day": 3,
-      "section": "Jump",
       "number": 16,
       "type": "fill",
-      "prompt": "Fix the noun: I need new jean.",
-      "answer": "jeans",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A3"
+      "prompt": "Fix the noun: I see one apples.",
+      "answer": "apple",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q17",
-      "day": 3,
-      "section": "Jump",
       "number": 17,
       "type": "fill",
-      "prompt": "Fix the noun: I wear pant.",
-      "answer": "pants",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A4"
+      "prompt": "Fix the noun: I see one flowers.",
+      "answer": "flower",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q18",
-      "day": 3,
-      "section": "Jump",
       "number": 18,
       "type": "fill",
-      "prompt": "Fix the noun: Give me the scissor.",
-      "answer": "scissors",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A5"
+      "prompt": "Fix the noun: I see one tables.",
+      "answer": "table",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q19",
-      "day": 3,
-      "section": "Jump",
       "number": 19,
       "type": "fill",
-      "prompt": "Fix the noun: I see five mans.",
-      "answer": "men",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A6"
+      "prompt": "Fix the noun: I see one cars.",
+      "answer": "car",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d3-q20",
-      "day": 3,
-      "section": "Jump",
       "number": 20,
       "type": "fill",
-      "prompt": "Fix the noun: They have ten gooses.",
-      "answer": "geese",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Lesson 02 Fly · A7"
+      "prompt": "Fix the noun: I see one birds.",
+      "answer": "bird",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 3,
+      "section": "Jump"
     },
     {
       "id": "u20-d4-q01",
-      "day": 4,
-      "section": "Fly",
       "number": 1,
       "type": "mc",
-      "prompt": "Which word is a plural noun?",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see two cats.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "dish",
-        "mother",
-        "women",
-        "school"
-      ],
-      "answer": "women",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 2"
+        "I see two cats.",
+        "I see one cats.",
+        "I see two cat."
+      ]
     },
     {
       "id": "u20-d4-q02",
-      "day": 4,
-      "section": "Fly",
       "number": 2,
       "type": "mc",
-      "prompt": "Which singular–plural pair is wrong?",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see three dogs.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "boy – boys",
-        "bus – buses",
-        "leaf – leaves",
-        "city – citys"
-      ],
-      "answer": "city – citys",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 3"
+        "I see one dogs.",
+        "I see three dog.",
+        "I see three dogs."
+      ]
     },
     {
       "id": "u20-d4-q03",
-      "day": 4,
-      "section": "Fly",
       "number": 3,
       "type": "mc",
-      "prompt": "Which singular–plural pair is wrong?",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see four books.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "potato – potatoes",
-        "sheep – sheeps",
-        "man – men",
-        "country – countries"
-      ],
-      "answer": "sheep – sheeps",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 4"
+        "I see four book.",
+        "I see four books.",
+        "I see one books."
+      ]
     },
     {
       "id": "u20-d4-q04",
-      "day": 4,
-      "section": "Fly",
       "number": 4,
       "type": "mc",
-      "prompt": "Which singular–plural pair is wrong?",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see two pens.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "child – children",
-        "monkey – monkeys",
-        "foot – feets",
-        "fish – fish"
-      ],
-      "answer": "foot – feets",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 5"
+        "I see two pens.",
+        "I see one pens.",
+        "I see two pen."
+      ]
     },
     {
       "id": "u20-d4-q05",
-      "day": 4,
-      "section": "Fly",
       "number": 5,
       "type": "mc",
-      "prompt": "I need two tomatos.",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see five bags.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "tomato",
-        "tomatoes",
-        "tomatoen",
-        "tomatozes"
-      ],
-      "answer": "tomatoes",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 6"
+        "I see one bags.",
+        "I see five bag.",
+        "I see five bags."
+      ]
     },
     {
       "id": "u20-d4-q06",
-      "day": 4,
-      "section": "Fly",
       "number": 6,
       "type": "mc",
-      "prompt": "We have five puppy.",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see three apples.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "puppys",
-        "puppyes",
-        "puppies",
-        "puppyees"
-      ],
-      "answer": "puppies",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 7"
+        "I see three apple.",
+        "I see three apples.",
+        "I see one apples."
+      ]
     },
     {
       "id": "u20-d4-q07",
-      "day": 4,
-      "section": "Fly",
       "number": 7,
       "type": "mc",
-      "prompt": "They have ten gooses.",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see four flowers.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "goose",
-        "goosen",
-        "geeses",
-        "geese"
-      ],
-      "answer": "geese",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 8"
+        "I see four flowers.",
+        "I see one flowers.",
+        "I see four flower."
+      ]
     },
     {
       "id": "u20-d4-q08",
-      "day": 4,
-      "section": "Fly",
       "number": 8,
       "type": "mc",
-      "prompt": "They have two ( childs / children ).",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see two tables.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "childs",
-        "children"
-      ],
-      "answer": "children",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 9"
+        "I see one tables.",
+        "I see two table.",
+        "I see two tables."
+      ]
     },
     {
       "id": "u20-d4-q09",
-      "day": 4,
-      "section": "Fly",
       "number": 9,
       "type": "mc",
-      "prompt": "We need ten ( dishs / dishes ).",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see three cars.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "dishs",
-        "dishes"
-      ],
-      "answer": "dishes",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 10"
+        "I see three car.",
+        "I see three cars.",
+        "I see one cars."
+      ]
     },
     {
       "id": "u20-d4-q10",
-      "day": 4,
-      "section": "Fly",
       "number": 10,
       "type": "mc",
-      "prompt": "I need ( scissor / scissors ).",
+      "prompt": "Which sentence is correct?",
+      "answer": "I see one bird.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "scissor",
-        "scissors"
-      ],
-      "answer": "scissors",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 11"
+        "I see one bird.",
+        "I see two bird.",
+        "I see one birds."
+      ]
     },
     {
       "id": "u20-d4-q11",
-      "day": 4,
-      "section": "Fly",
       "number": 11,
       "type": "mc",
-      "prompt": "We have ten ( deer / deers ).",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see two chair.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "deer",
-        "deers"
-      ],
-      "answer": "deer",
-      "rule": "plural nouns",
-      "source": "ZAP Blue 1 · Unit 02 셀 수 있는 명사 · Review 02 · 12"
+        "I see one chairs.",
+        "I see two chairs.",
+        "I see two chair."
+      ]
     },
     {
       "id": "u20-d4-q12",
-      "day": 4,
-      "section": "Fly",
       "number": 12,
       "type": "mc",
-      "prompt": "They have two ____.",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see three egg.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "baby",
-        "babies"
-      ],
-      "answer": "babies",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B2"
+        "I see three eggs.",
+        "I see three egg.",
+        "I see one eggs."
+      ]
     },
     {
       "id": "u20-d4-q13",
-      "day": 4,
-      "section": "Fly",
       "number": 13,
       "type": "mc",
-      "prompt": "I need a ____.",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see four cup.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "knife",
-        "knives"
-      ],
-      "answer": "knife",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B3"
+        "I see four cup.",
+        "I see one cups.",
+        "I see four cups."
+      ]
     },
     {
       "id": "u20-d4-q14",
-      "day": 4,
-      "section": "Fly",
       "number": 14,
       "type": "mc",
-      "prompt": "I have four ____.",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see two hat.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "leafs",
-        "leaves"
-      ],
-      "answer": "leaves",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B4"
+        "I see one hats.",
+        "I see two hats.",
+        "I see two hat."
+      ]
     },
     {
       "id": "u20-d4-q15",
-      "day": 4,
-      "section": "Fly",
       "number": 15,
       "type": "mc",
-      "prompt": "I have two ____.",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see five bed.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "feet",
-        "foots"
-      ],
-      "answer": "feet",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B5"
+        "I see five beds.",
+        "I see five bed.",
+        "I see one beds."
+      ]
     },
     {
       "id": "u20-d4-q16",
-      "day": 4,
-      "section": "Fly",
       "number": 16,
       "type": "mc",
-      "prompt": "We have three ____.",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see three door.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "goose",
-        "geese"
-      ],
-      "answer": "geese",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B6"
+        "I see three door.",
+        "I see one doors.",
+        "I see three doors."
+      ]
     },
     {
       "id": "u20-d4-q17",
-      "day": 4,
-      "section": "Fly",
       "number": 17,
       "type": "mc",
-      "prompt": "I wear ____.",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see four window.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "glass",
-        "glasses"
-      ],
-      "answer": "glasses",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B7"
+        "I see one windows.",
+        "I see four windows.",
+        "I see four window."
+      ]
     },
     {
       "id": "u20-d4-q18",
-      "day": 4,
-      "section": "Fly",
       "number": 18,
       "type": "mc",
-      "prompt": "They have four ____.",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see two tree.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "children",
-        "childs"
-      ],
-      "answer": "children",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B8"
+        "I see two trees.",
+        "I see two tree.",
+        "I see one trees."
+      ]
     },
     {
       "id": "u20-d4-q19",
-      "day": 4,
-      "section": "Fly",
       "number": 19,
       "type": "mc",
-      "prompt": "We have twelve ____.",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see three star.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "sheep",
-        "sheeps"
-      ],
-      "answer": "sheep",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B9"
+        "I see three star.",
+        "I see one stars.",
+        "I see three stars."
+      ]
     },
     {
       "id": "u20-d4-q20",
-      "day": 4,
-      "section": "Fly",
       "number": 20,
       "type": "mc",
-      "prompt": "I need ____.",
+      "prompt": "Which sentence is NOT correct?",
+      "answer": "I see one balls.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 4,
+      "section": "Fly",
       "options": [
-        "pant",
-        "pants"
-      ],
-      "answer": "pants",
-      "rule": "plural nouns",
-      "source": "ZAP ·  · BLUE1 unit02 ·  · B10"
+        "I see two ball.",
+        "I see one ball.",
+        "I see one balls."
+      ]
     },
     {
       "id": "u20-d5-q01",
-      "day": 5,
-      "section": "Write",
       "number": 1,
       "type": "write",
-      "prompt": "너는 사슴 한 마리를 보니? (deer)",
-      "answer": "Do you see a deer?",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 1"
+      "prompt": "나는 고양이 두 마리를 본다. (cat)",
+      "answer": "I see two cats.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q02",
-      "day": 5,
-      "section": "Write",
       "number": 2,
       "type": "write",
-      "prompt": "그들은 쌍둥이야. (twin)",
-      "answer": "They are twins.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 2"
+      "prompt": "나는 강아지 세 마리를 본다. (dog)",
+      "answer": "I see three dogs.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q03",
-      "day": 5,
-      "section": "Write",
       "number": 3,
       "type": "write",
-      "prompt": "나는 동물원에서 늑대 두 마리를 본다. (wolf)",
-      "answer": "I see two wolves at the zoo.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 3"
+      "prompt": "나는 책 네 권을 본다. (book)",
+      "answer": "I see four books.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q04",
-      "day": 5,
-      "section": "Write",
       "number": 4,
       "type": "write",
-      "prompt": "그것들은 여우 두 마리지, 늑대들이 아니야. (fox, wolf)",
-      "answer": "They are two foxes, not wolves.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 4"
+      "prompt": "나는 펜 두 개를 본다. (pen)",
+      "answer": "I see two pens.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q05",
-      "day": 5,
-      "section": "Write",
       "number": 5,
       "type": "write",
-      "prompt": "으악! 나 쥐 세 마리 봤어! (mouse)",
-      "answer": "I saw three mice!",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 5"
+      "prompt": "나는 가방 다섯 개를 본다. (bag)",
+      "answer": "I see five bags.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q06",
-      "day": 5,
-      "section": "Write",
       "number": 6,
       "type": "write",
-      "prompt": "숲에 사슴 다섯 마리가 있어. (deer)",
-      "answer": "There are five deer in the forest.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp13 · Practice 3 item 6"
+      "prompt": "나는 사과 세 개를 본다. (apple)",
+      "answer": "I see three apples.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q07",
-      "day": 5,
-      "section": "Write",
       "number": 7,
       "type": "write",
-      "prompt": "나는 시골에서 많은 나비들을 본다. (butterfly)",
-      "answer": "I see many butterflies in the countryside.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 7"
+      "prompt": "나는 꽃 네 송이를 본다. (flower)",
+      "answer": "I see four flowers.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 slideshow / game show · regular -s only",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q08",
-      "day": 5,
-      "section": "Write",
       "number": 8,
       "type": "write",
-      "prompt": "저기 아기 두 명 좀 봐! (baby)",
-      "answer": "Look at the two babies!",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 8"
+      "prompt": "나는 탁자 두 개를 본다. (table)",
+      "answer": "I see two tables.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q09",
-      "day": 5,
-      "section": "Write",
       "number": 9,
       "type": "write",
-      "prompt": "공원에서 아이들이 뛴다. (child)",
-      "answer": "Children run in the park.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 9"
+      "prompt": "나는 자동차 세 대를 본다. (car)",
+      "answer": "I see three cars.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q10",
-      "day": 5,
-      "section": "Write",
       "number": 10,
       "type": "write",
-      "prompt": "우리 집에는 세 명의 여자가 있는데, 나의 엄마, 언니, 그리고 나다. (woman)",
-      "answer": "There are three women in my house; my mother, my older sister and me.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 10"
+      "prompt": "나는 새 한 마리를 본다. (bird)",
+      "answer": "I see one bird.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q11",
-      "day": 5,
-      "section": "Write",
       "number": 11,
       "type": "write",
-      "prompt": "너를 위한 선물 하나가 있어. (present)",
-      "answer": "I have a present for you.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 11"
+      "prompt": "나는 바나나 두 개를 본다. (banana)",
+      "answer": "I see two bananas.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q12",
-      "day": 5,
-      "section": "Write",
       "number": 12,
       "type": "write",
-      "prompt": "그것은 진짜 짧은 다리를 가졌어! (leg)",
-      "answer": "It has really short legs!",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · pp14 · Practice 3 item 12"
+      "prompt": "나는 친구 세 명을 본다. (friend)",
+      "answer": "I see three friends.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q13",
-      "day": 5,
-      "section": "Write",
       "number": 13,
       "type": "write",
-      "prompt": "냉장고에 오렌지 하나가 있어. (orange)",
-      "answer": "There is an orange in the refrigerator.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p14 · Practice 3 item 13"
+      "prompt": "나는 학생 네 명을 본다. (student)",
+      "answer": "I see four students.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q14",
-      "day": 5,
-      "section": "Write",
       "number": 14,
       "type": "write",
-      "prompt": "눈을 감아 봐. (eye)",
-      "answer": "Close your eyes.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 14"
+      "prompt": "나는 선생님 두 명을 본다. (teacher)",
+      "answer": "I see two teachers.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q15",
-      "day": 5,
-      "section": "Write",
       "number": 15,
       "type": "write",
-      "prompt": "내 발가락들이 느껴지지 않아. (toe)",
-      "answer": "I don't feel my toes.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 15"
+      "prompt": "나는 의자 다섯 개를 본다. (chair)",
+      "answer": "I see five chairs.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q16",
-      "day": 5,
-      "section": "Write",
       "number": 16,
       "type": "write",
-      "prompt": "나 결국 고양이 한 마리 생겼어! (cat)",
-      "answer": "I finally got a cat!",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 16"
+      "prompt": "나는 달걀 세 개를 본다. (egg)",
+      "answer": "I see three eggs.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q17",
-      "day": 5,
-      "section": "Write",
       "number": 17,
       "type": "write",
-      "prompt": "그게 내 바지 위에 오줌 쌌어. (pant)",
-      "answer": "It peed on my pants.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 17"
+      "prompt": "나는 컵 네 개를 본다. (cup)",
+      "answer": "I see four cups.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q18",
-      "day": 5,
-      "section": "Write",
       "number": 18,
       "type": "write",
-      "prompt": "저는 바지 한 벌과 신발 두 켤레가 필요해요. (pant, shoe)",
-      "answer": "I need a pair of pants and two pairs of shoes.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 18"
+      "prompt": "나는 모자 두 개를 본다. (hat)",
+      "answer": "I see two hats.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q19",
-      "day": 5,
-      "section": "Write",
       "number": 19,
       "type": "write",
-      "prompt": "캡틴 아메리카와 아이언 맨은 내가 가장 좋아하는 영웅들이야! (hero)",
-      "answer": "Captain America and Iron Man are my favorite heroes!",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 19"
+      "prompt": "나는 침대 한 개를 본다. (bed)",
+      "answer": "I see one bed.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     },
     {
       "id": "u20-d5-q20",
-      "day": 5,
-      "section": "Write",
       "number": 20,
       "type": "write",
-      "prompt": "나는 안경을 쓴다. (glass)",
-      "answer": "I wear glasses.",
-      "rule": "plural nouns",
-      "source": "초등영문법 3800제 1권 · ch01-u02 명사의 복수형 · p15 · Practice 3 item 20"
+      "prompt": "나는 인형 세 개를 본다. (doll)",
+      "answer": "I see three dolls.",
+      "rule": "regular plural -s",
+      "source": "Lesson 20 regular -s word practice · slideshow rule",
+      "day": 5,
+      "section": "Write"
     }
   ]
 }

@@ -55,8 +55,8 @@ pages.append('''<section class="page cover">
     <div class="badge">20</div>
     <h1>one cat<br><span>two cats</span></h1>
     <p class="subtitle">Plural nouns · more than one</p>
-    <div class="hero-line">Two <mark>cat<u>s</u></mark> sit on the sofa.</div>
-    <p class="cover-note">GOLD book questions from ZAP Blue 1, ZAP Red 1 and 초등영문법 3800제 1권.</p>
+    <div class="hero-line">Two <mark>cat<u>s</u></mark> drive a car.</div>
+    <p class="cover-note">Regular plural -s only. Questions match the Lesson 20 slideshow and game show.</p>
   </div>
   <div class="cover-bottom">
     <div><b>PACK 1 · BASIC</b><br>Lesson 20 of 200</div>
@@ -70,21 +70,21 @@ how = '''<section class="page">
   <div class="page-head"><div><div class="eyebrow">UNIT 20 · one cat / two cats</div><h2>How to use this week</h2></div><div class="score">Lesson map</div></div>
   <div class="how-grid">
     <div class="card"><h3>1 · Watch</h3><p>Watch the short video, read the comic and listen to the audio slideshow.</p></div>
-    <div class="card"><h3>2 · Learn the rule</h3><p>One thing: <b>no change</b>. More than one: use the plural form.</p></div>
+    <div class="card"><h3>2 · Learn the rule</h3><p>One thing: <b>no s</b>. More than one: <b>add -s</b>.</p></div>
     <div class="card"><h3>3 · One page a day</h3><p>Day 1 Walk → Day 2 Run → Day 3 Jump → Day 4 Fly → Day 5 Write.</p></div>
     <div class="card"><h3>4 · Test</h3><p>After Day 5, do the 30-question Unit Test. The answer key is at the back.</p></div>
   </div>
   <div class="rule-box">
-    <div class="rule-title">Plural patterns from the books</div>
-    <div class="rule-row"><div class="rule-chip"><b>one cat</b> → two cat<b>s</b></div><div class="rule-chip"><b>one bus</b> → two bus<b>es</b></div><div class="rule-chip"><b>one baby</b> → two bab<b>ies</b></div><div class="rule-chip"><b>one child</b> → two children</div></div>
-    <p>Regular nouns add <b>-s</b>. Some nouns need <b>-es</b>, <b>-ies</b>, or a special form. Match the noun to its book plural.</p>
+    <div class="rule-title">The rule: add -s for more than one</div>
+    <div class="rule-row"><div class="rule-chip"><b>one cat</b> → two cat<b>s</b></div><div class="rule-chip"><b>one dog</b> → two dog<b>s</b></div><div class="rule-chip"><b>one book</b> → three book<b>s</b></div><div class="rule-chip"><b>one apple</b> → four apple<b>s</b></div></div>
+    <p><b>One: no s. Two or more: add s.</b> The letter <b>s</b> at the end means more than one. Use only the words you learned in this lesson.</p>
   </div>
   <table class="week-table">
     <tr><th>Day</th><th>Section</th><th>Task</th><th>Questions</th><th>Score</th></tr>
-    <tr><td>1</td><td>Walk</td><td>Choose the plural form</td><td>20</td><td>___ / 20</td></tr>
-    <tr><td>2</td><td>Run</td><td>Fill in the plural in a sentence</td><td>20</td><td>___ / 20</td></tr>
+    <tr><td>1</td><td>Walk</td><td>Choose the correct word</td><td>20</td><td>___ / 20</td></tr>
+    <tr><td>2</td><td>Run</td><td>Fill in the missing word</td><td>20</td><td>___ / 20</td></tr>
     <tr><td>3</td><td>Jump</td><td>Find and fix the noun</td><td>20</td><td>___ / 20</td></tr>
-    <tr><td>4</td><td>Fly</td><td>Choose the correct form</td><td>20</td><td>___ / 20</td></tr>
+    <tr><td>4</td><td>Fly</td><td>Choose the correct sentence</td><td>20</td><td>___ / 20</td></tr>
     <tr><td>5</td><td>Write</td><td>Write the whole sentence</td><td>20</td><td>___ / 20</td></tr>
     <tr><td>Test</td><td>Unit Test</td><td>Mixed review</td><td>30</td><td>___ / 30</td></tr>
   </table>
