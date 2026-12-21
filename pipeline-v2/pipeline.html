@@ -1,0 +1,178 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MRJ Grammar Lesson Pipeline — LOCKED v2</title><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"><style>
+:root{--ink:#241d15;--muted:#6f6252;--cream:#fff8ea;--card:#fffdf7;--orange:#f26a1b;--orange-dark:#b34205;--green:#247a45;--green-soft:#def7d8;--red:#c8372d;--blue:#2f6f9e;--line:#eadbc2}
+*{box-sizing:border-box}
+body{margin:0;background:#fff8ea;color:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.5}
+a{color:#b34205}
+.top{background:#fffdf7;border-bottom:2px solid var(--line);position:sticky;top:0;z-index:5}
+.top .in{max-width:1120px;margin:0 auto;padding:12px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.top .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#6b4a24;text-decoration:none}
+.top .num{width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-weight:900;font-size:15px}
+.nav a{display:inline-block;margin-left:8px;padding:7px 14px;border:2px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;font-weight:800;color:#463a2e;font-size:14px}
+.nav a.p{background:var(--orange);border-color:var(--orange);color:#fff}
+main{max-width:1120px;margin:0 auto;padding:26px 22px 70px}
+.draft{display:inline-block;background:#fff4e5;border:2px solid #f3c98e;color:#8b4b16;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px;letter-spacing:.03em;text-transform:uppercase}
+h1{font-size:38px;line-height:1.12;margin:12px 0 6px;letter-spacing:-.02em}
+h2{font-size:24px;margin:30px 0 10px}
+h3{font-size:18px;margin:18px 0 6px}
+.meta{color:var(--muted);font-weight:700}
+.hero{background:linear-gradient(135deg,#fffdf7,#fff1d6);border:3px solid var(--line);border-radius:22px;padding:20px 24px;margin:18px 0}
+.hero .rule{font-size:27px;font-weight:900;color:var(--orange-dark);line-height:1.25}
+.hero .form{margin-top:10px;font-weight:800;color:#463a2e}
+.meaning{margin:6px 0 0;padding-left:20px}
+.meaning li{margin:4px 0;font-size:17px}
+.tablewrap{overflow-x:auto;margin:8px 0 4px}
+table{border-collapse:collapse;width:100%;background:#fffdf7;border:2px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th{background:#fff1d6;text-align:left;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:#6b4a24;padding:9px 11px;border-bottom:2px solid var(--line)}
+td{padding:9px 11px;border-bottom:1px solid #f0e4cf;vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.wrong{color:#9d2a22;font-weight:800}
+td.right{color:#1c6534;font-weight:800}
+.notes{display:grid;gap:12px;margin-top:10px}
+.note{background:#fffdf7;border:2px solid var(--line);border-radius:18px;padding:14px 18px;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.note .n{width:36px;height:36px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-weight:900}
+.note .t{font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:#8b4b16}
+.note .s{font-size:19px;font-weight:800;margin:1px 0 2px}
+.note .x{font-size:16px;color:#463a2e}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#fffdf7;border:2px solid var(--line);border-radius:18px;padding:14px 18px}
+.mist{background:#fff1ef;border:2px solid #efb2ac;border-radius:18px;padding:14px 18px;margin:10px 0}
+.mist .c{color:#1c6534;font-weight:800;margin-top:2px}
+.mist .w{color:#9d2a22;font-weight:900;text-decoration:line-through;text-decoration-thickness:2px}
+.tag{display:inline-block;background:#fff;border:2px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:800;margin:0 4px 4px 0}
+footer{max-width:1120px;margin:0 auto;padding:0 22px 40px;color:var(--muted);font-size:13px}
+@media (max-width:700px){.two{grid-template-columns:1fr}h1{font-size:30px}.hero .rule{font-size:22px}.note .s{font-size:17px}}
+@media print{.top{position:static}.nav{display:none}.note{break-inside:avoid}}
+
+.cards5{display:grid;gap:16px;margin:16px 0}
+.lcard{background:#fffdf7;border:3px solid var(--line);border-radius:22px;padding:18px 22px;display:grid;grid-template-columns:64px 1fr;gap:16px}
+.lcard .lnum{width:54px;height:54px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px;box-shadow:0 3px 0 #b34205}
+.lcard h3{margin:0;font-size:23px}
+.lcard .pack{color:var(--muted);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin:2px 0 6px}
+.lcard .rule{font-size:18px;font-weight:800;color:var(--orange-dark)}
+.lcard .job{color:#463a2e;margin-top:4px}
+.btns{margin-top:10px}
+.btns a{display:inline-block;margin:4px 8px 0 0;padding:8px 15px;border:2px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;font-weight:800;color:#463a2e;font-size:14px}
+.btns a.p{background:var(--orange);border-color:var(--orange);color:#fff}
+.banner{background:linear-gradient(135deg,#fffdf7,#fff1d6);border:3px solid var(--line);border-radius:22px;padding:18px 22px;margin:16px 0}
+pre{background:#241d15;color:#fff6e8;border-radius:14px;padding:14px 16px;overflow:auto;font-size:13px}
+code{background:#fff1d6;padding:1px 5px;border-radius:5px;font-size:.92em} pre code{background:none;padding:0}
+</style></head><body><div class="top"><div class="in"><a class="brand" href="index.html"><span class="num">MRJ</span><span>Grammar Pipeline v2</span></a><div class="nav"><a href="index.html">All 5 lessons</a><a href="pipeline.html">Locked pipeline</a></div></div></div><main><span class="draft">Locked 21 Dec 2026 · review draft of the five examples</span><h1>MRJ Grammar Lesson Pipeline — LOCKED v2</h1>
+<div class="banner"><p style="margin:8px 0 0">This is the exact pipeline used for these five example lessons. It is also stored as <code>LOCKED_PIPELINE.md</code> in the workspace and Google Drive, and enforced by <code>check_master.py</code>.</p></div>
+<h1>MRJ Grammar Lesson Pipeline — LOCKED v2 (21 Dec 2026, KST)</h1>
+<p><strong>Status:</strong> Locked working pipeline, approved by Jay on 21 Dec 2026 (15:31 KST message) and executed in the 19:00 review-draft run.</p>
+<p><strong>Scope:</strong> slideshow + explanation page for every MRJ grammar lesson. <strong>Comics are out</strong> (Gemini makes them separately).</p>
+<p><strong>One-line law:</strong> No lesson page is built from memory. Every rule, form, example and mistake must point to a provenance row that was actually opened and read.</p>
+<h2>Stage 0 — Preconditions (hard gates)</h2>
+<p>1. <strong>Lesson identity:</strong> take the lesson number, exact title and pack (A1/A2/B1/B2) from the locked list <code>docs/LESSONS_200.md</code> (200 lessons, locked 3 Oct 2026). Never invent a lesson or rename its job.</p>
+<p>2. <strong>One job per lesson:</strong> one grammar job only. No second tense, polarity, question form or spelling topic smuggled in.</p>
+<p>3. <strong>Review draft label:</strong> every example built under this pipeline is marked <code>REVIEW DRAFT — not yet approved</code> until Jay approves it.</p>
+<p>4. <strong>No comics, no game-show, no workbook, no questions</strong> in this pipeline&#x27;s build. Slideshow + explanation page only.</p>
+<h2>Stage 1 — Scope lock (write before any reading)</h2>
+<p>Write these six fields into the master&#x27;s header table:</p>
+<div class="tablewrap"><table><thead><tr><th>Field</th><th>What it must say</th></tr></thead><tbody>
+<tr><td><code>lesson_id</code></td><td>L + 3 digits, matching the locked list (e.g. L020)</td></tr>
+<tr><td><code>title</code></td><td>exact locked title</td></tr>
+<tr><td><code>pack</code></td><td>exact locked pack + level (e.g. Basic A1)</td></tr>
+<tr><td><code>grammar_job</code></td><td>one sentence: tense/polarity/form and the exact function</td></tr>
+<tr><td><code>scope</code></td><td>what students must learn and produce in this lesson, in plain words</td></tr>
+<tr><td><code>do_not_teach</code></td><td>a comma list of near-neighbour grammar that must not appear in any example, slide, question or explanation</td></tr>
+</tbody></table></div>
+<p>Fail if <code>do_not_teach</code> is empty. Fail if any student-facing sentence breaks it.</p>
+<h2>Stage 2 — GOLD book stack (all 21 books, not one book)</h2>
+<p>GOLD source of truth: Google Drive <code>My Drive/Hermes Memory/research/lessons/GOLD</code> (folder id <code>1Q532S1XmT5HWIXHQV5aV6dbe6AAlUwLg</code>). <code>books/</code> holds exactly <strong>21 books</strong>: <code>3800-b1</code>..<code>3800-b8</code>, <code>everybody</code>, <code>gateway</code>, <code>giu</code>, <code>zap-blue1</code>..<code>4</code>, <code>zap-green1</code>..<code>4</code>, <code>zap-red1</code>..<code>2</code>.</p>
+<p>1. <strong>Grep every book&#x27;s <code>UNITS.md</code></strong> for the lesson job. A unit a stack menu skipped still counts.</p>
+<p>2. <strong>Read the kept <code>explain.md</code></strong> for every matching unit, and <strong>look at the chart PNG(s)</strong> that carry the rule/form table (plain image read; never a caption tool).</p>
+<p>3. <strong>Record for each book</strong> in the master&#x27;s <code>GOLD coverage — all 21 books</code> table: <code>book id | unit id | PDF pages | rule/use/form/examples taken | status</code>. Status is <code>USED</code> or <code>NO PAGE FOR THIS JOB</code> (with a short reason: only negative/question, only other tense, special plural, etc.).</p>
+<p>4. <strong>Page numbers:</strong> cite the GOLD <strong>PDF page</strong> (the <code>pNNNN.png</code> chart number, 1-based). Add the printed page when visible (e.g. <code>PDF p.6 / printed p.10</code>). Never cite a page you did not open.</p>
+<p>5. <strong>Exact source row:</strong> every book point used gets a provenance row with <code>book id</code>, <code>unit id</code>, <code>PDF page</code>, and <code>what was taken</code>. No &quot;from the books&quot; claims.</p>
+<p>6. <strong>Deduplicate:</strong> keep what is clearest for children and what each book uniquely adds (a chart, a common-error note, a contrast, an example angle). Rewrite examples in our own words; never paste an exercise bank.</p>
+<p>7. <strong>Out-of-scope pages found in a matching unit</strong> (negative, question, spelling side topic) stay out of the student copy and are named in <code>do_not_teach</code>.</p>
+<h2>Stage 3 — Outside stack (ESL web pages + YouTube transcripts)</h2>
+<p>1. Use the mandatory search tool: <code>python3 ~/OpenBot/Shared/tools/search.py --query &quot;...&quot;</code> and <code>--fetch &quot;&lt;url&gt;&quot; --content</code>.</p>
+<p>2. Per lesson: <strong>at least one real ESL explanation page and at least one YouTube explanation video with its transcript actually read</strong> (download captions with <code>yt-dlp</code>; extract the text and read it). Strong sources only: British Council LearnEnglish, BBC Bitesize / BBC Learning English, Perfect English Grammar, a clear ESL video lesson.</p>
+<p>3. <strong>Record for every outside source</strong> in the provenance table: type (<code>WEB</code> / <code>YOUTUBE</code>), exact URL, title/site, date accessed (Asia/Seoul), and the <strong>specific fact, example angle or wording warning taken</strong>. For YouTube, give the video URL, title, and <code>TRANSCRIPT READ: yes</code>.</p>
+<p>4. <strong>Never copy publisher wording.</strong> Outside sources are reference only: confirm the rule, compare how another teacher frames it, catch an error. All student sentences and explanations are original.</p>
+<p>5. Save the fetched page text and transcript text under <code>outside/&lt;lesson&gt;/</code> so the next checker can re-open the exact evidence.</p>
+<p>6. Fail if a URL or transcript row claims a read that has no saved evidence file or cannot be found in the text.</p>
+<h2>Stage 4 — One English master file (single source of truth)</h2>
+<p>File: <code>lessons/L&lt;NNN&gt;_&lt;slug&gt;/MASTER.md</code>. Exact required sections, in this order:</p>
+<p>1. <code># Lesson &lt;id&gt; — &lt;title&gt;</code> + header strip <code>REVIEW DRAFT — not yet approved</code></p>
+<p>2. Header table: <code>lesson_id</code>, <code>number</code>, <code>title</code>, <code>pack</code>, <code>grammar_job</code>, <code>scope</code>, <code>do_not_teach</code>, <code>status</code></p>
+<p>3. <code>## Rule in one line</code> — one sentence a child can repeat.</p>
+<p>4. <code>## Meaning and use</code> — 2-4 short lines: when/why we use it, in plain child English.</p>
+<p>5. <code>## Form</code> — table <code>| Subject / pattern | Form | Example | source_ids |</code>. Full positive form set for the locked scope. Contractions only if the locked lesson owns them.</p>
+<p>6. <code>## Approved examples</code> — table <code>| # | Sentence | Fits because | source_ids |</code>, <strong>6 to 12 examples</strong>, every word inside scope, every row supported by at least one provenance row.</p>
+<p>7. <code>## Common mistakes</code> — table <code>| # | Wrong | Correct | Why | source_ids |</code>, <strong>2 or 3 mistakes</strong>, only mistakes a learner makes on this one job.</p>
+<p>8. <code>## Slides</code> — table <code>| n | slide_title | on_screen_text | voice_line |</code>, <strong>8 to 12 slides</strong>, voice line = what the narrator says and the subtitle shows; slide 1 voice line must open <code>In this lesson, we&#x27;re learning about ...</code>.</p>
+<p>9. <code>## Explanation page copy</code> — <code>Same words as the audio slideshow.</code> then a short header rule box (<code>Rule in one line</code>, <code>Form</code> pattern) — the page itself is generated from sections 3, 5, 6, 7 and the Slides voice lines; no second hand-written copy.</p>
+<p>10. <code>## Picture slots</code> — table <code>| slide | picture_brief |</code>, one per slide.</p>
+<p>11. <code>## Translation slots</code> — state the 15-language layer codes: <code>en, ko, zh-Hans, ja, es, hi, de, vi, pt-BR, id, fr, ar, tr, it, pl</code>; English master text stays clean; translated titles/subtitles come only from the layer.</p>
+<p>12. <code>## GOLD coverage — all 21 books</code> — table <code>| book | unit | PDF pages | what it adds | status |</code>, all 21 books, one row each.</p>
+<p>13. <code>## Provenance</code> — table <code>| ID | Type | Source (book+unit / site / video) | Locator (PDF page / URL / transcript) | What was taken | Accessed |</code>. IDs <code>B1..Bn</code> (GOLD book), <code>W1..Wn</code> (web), <code>Y1..Yn</code> (YouTube). Every fact/example/mistake row cites IDs.</p>
+<p><strong>Slide copy locks (Jay, Dec 2026):</strong></p>
+<ul>
+<li>Slide 1 opens <code>In this lesson, we&#x27;re learning about ...</code> (no &quot;today&#x27;s job&quot;).</li>
+<li>Never tell students to &quot;say&quot; a line (avoid the word &quot;say&quot; in student copy).</li>
+<li>Say <strong>&quot;the letter s&quot;</strong>, never bare <code>-s</code> in student-facing copy.</li>
+<li>8-12 slides, one job, one idea per slide, short on-screen text, warm clear voice line.</li>
+<li>Alternate <strong>female / male</strong> Fish Audio voices: odd slides female (POLO), even slides male (Dynamic Male Storyteller), model <code>s2.1-pro-free</code>.</li>
+<li>15-language subtitles only via the existing textbook layer; English master text stays clean.</li>
+</ul>
+<h2>Stage 5 — Build order (no skipping)</h2>
+<p>1. Master file (drafted by <strong>Cursor Grok 4.7 High</strong> from the source packs; <code>cursor_run.py --model grok-4.7-high --write</code>).</p>
+<p>2. <strong>Run <code>check_master.py</code></strong>. Every check must say PASS. A failed check stays FAILED and is reported as failed.</p>
+<p>3. Explanation page (<code>explanation.html</code>) generated from the master.</p>
+<p>4. Slideshow script + slides (<code>slideshow/</code>): 1470×754 slide pictures, player, audio <code>01..NN.mp3</code>, <code>slides.js</code> with 15-language titles/subtitles.</p>
+<p>5. Review site: one link listing the five lessons with Explanation, Slideshow, Exact sources.</p>
+<p>6. Upload pipeline doc, masters, source logs, pages and packages to Drive.</p>
+<p>7. Verify every live URL returns HTTP 200 and every audio/image asset returns HTTP 200 before reporting.</p>
+<p><strong>Who may do what:</strong> Cursor Grok 4.7 drafts the five masters from the source packs; the builder generates HTML/slides/audio from the masters; the verifier re-opens sources and runs the validator. No one cites a page or transcript they did not read. No one edits student copy outside the master.</p>
+<h2>Stage 6 — Cheat-proof quality gate</h2>
+<p><code>check_master.py</code> must test and report PASS/FAIL for:</p>
+<div class="tablewrap"><table><thead><tr><th>Code</th><th>Check</th><th>Fail condition</th></tr></thead><tbody>
+<tr><td>A</td><td>Required fields</td><td>Any header field or required section missing/empty</td></tr>
+<tr><td>B</td><td>Locked lesson</td><td><code>lesson_id</code> + <code>title</code> match <code>LESSONS_200.md</code>; 5 lessons are 5 different grammar jobs</td></tr>
+<tr><td>C</td><td>Scope leakage</td><td>Any banned pattern for that lesson appears in examples, mistakes (correct column), slide titles, on-screen text or voice lines</td></tr>
+<tr><td>D</td><td>Provenance rows</td><td>Every <code>source_ids</code> cell is non-empty and every ID exists in the provenance table; every provenance row is cited at least once</td></tr>
+<tr><td>E</td><td>Locator shape</td><td>Every B row has a book id in the 21-book set, a unit id, and a <code>PDF p.N</code>; every W/Y row has an <code>http(s)</code> URL + <code>2026-12-21</code> accessed date; every Y row says transcript read</td></tr>
+<tr><td>F</td><td>GOLD coverage</td><td>All 21 books appear exactly once in the coverage table; at least one USED book</td></tr>
+<tr><td>G</td><td>Copy locks</td><td>Slide 1 opens correctly; no &quot;today&#x27;s job&quot;, no <code>\bsay\b</code>, no bare <code>-s</code> in student-facing copy; slide count 8-12; examples 6-12; mistakes 2-3</td></tr>
+<tr><td>H</td><td>Evidence files</td><td>Every W/Y URL has a saved text file under <code>outside/&lt;lesson&gt;/</code> and its key quoted fact is findable there</td></tr>
+<tr><td>I</td><td>Page ↔ master match</td><td>Generated <code>explanation.html</code> and <code>slideshow/slides.js</code> contain the master&#x27;s voice lines verbatim (no drift); audio files exist for every slide; all images exist</td></tr>
+</tbody></table></div>
+<p><strong>Human-readable pass/fail checklist (must be reported as-is):</strong></p>
+<ul>
+<li>[ ] Scope locked with a non-empty do-not-teach list</li>
+<li>[ ] All 21 GOLD books searched and recorded (USED or NO PAGE with reason)</li>
+<li>[ ] Every used book point cites book + unit + PDF page actually read</li>
+<li>[ ] Every lesson has at least one web page and one YouTube transcript actually read, with dates</li>
+<li>[ ] No publisher wording copied; all examples original</li>
+<li>[ ] Every example/mistake inside locked scope (no unseen grammar)</li>
+<li>[ ] 6-12 examples, 2-3 mistakes</li>
+<li>[ ] Master is the only source; explanation page and slideshow match it verbatim</li>
+<li>[ ] Slide 1 opener correct; no &quot;today&#x27;s job&quot;; no student &quot;say&quot; instruction; &quot;the letter s&quot; not bare -s</li>
+<li>[ ] 15-language layer applied; English master clean</li>
+<li>[ ] Audio on every slide, female/male alternation, files exist and play</li>
+<li>[ ] Comics untouched</li>
+<li>[ ] Every link and asset returns HTTP 200</li>
+<li>[ ] All items marked REVIEW DRAFT, not approved</li>
+</ul>
+<h2>Source log template (copy into every master&#x27;s Provenance table)</h2>
+<div class="tablewrap"><table><thead><tr><th>ID</th><th>Type</th><th>Source (book+unit / site / video)</th><th>Locator (PDF page / URL / transcript)</th><th>What was taken</th><th>Accessed</th></tr></thead><tbody>
+<tr><td>B1</td><td>GOLD</td><td>3800-b1 ch05-u01</td><td>PDF p.144–145</td><td>am/is/are by subject; I am a genius; You are a star</td><td>2026-12-21</td></tr>
+<tr><td>W1</td><td>WEB</td><td>British Council LearnEnglish — Present simple: &#x27;to be&#x27;</td><td>https://...</td><td>affirmative table I am / you are / he is; state meaning</td><td>2026-12-21</td></tr>
+<tr><td>Y1</td><td>YOUTUBE</td><td>Title — channel</td><td>https://youtube.com/watch?v=...</td><td>transcript read; examples I am Adam / he is a police officer</td><td>2026-12-21</td></tr>
+</tbody></table></div>
+<h2>File layout</h2>
+<pre><code>
+work/grammar-pipeline-v2/
+  LOCKED_PIPELINE.md, check_master.py
+  source_packs/L001.md ... L086.md         # verified evidence handed to Cursor
+  research/L001/...                        # copied GOLD explain.md + map.md
+  outside/L001/...                         # fetched web text + YouTube transcript text
+  lessons/L001_be-am-are-is/
+    MASTER.md  SOURCE_LOG.md  explanation.html
+    slideshow/ index.html player.js player.css slides.js img/ audio/
+</code></pre>
+</main><footer>MRJ Grammar Pipeline v2 · locked 21 Dec 2026 · <a href="LOCKED_PIPELINE.md">raw Markdown</a></footer></body></html>
